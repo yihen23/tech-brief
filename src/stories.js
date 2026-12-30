@@ -34,8 +34,9 @@ const isSame = (story, item) => {
     && sameHeadline(story.words, item.words)
 }
 
+/** Votes help a reported story rise, but are capped so that a popular post alone stays below real reporting. */
 const scoreOf = ({ weight, points, also }) =>
-  Math.round(10 * (weight + 2 * Math.min(also.length, 3) + (points > 0 ? Math.log10(points) : 0))) / 10
+  Math.round(10 * (weight + 2 * Math.min(also.length, 3) + Math.min(Math.log10(points || 1) / 2, 1.5))) / 10
 
 const prepare = (item, now) => {
   const published = Math.min(Date.parse(item.publishedAt ?? now), now)

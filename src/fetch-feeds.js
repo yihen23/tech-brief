@@ -24,7 +24,7 @@ const request = async (source, { timeout, maxBytes }) => {
     }
     return await readText(response, maxBytes)
   } catch (error) {
-    if (error.name === 'TimeoutError') throw new Error('The site took too long to answer')
+    if (error.name === 'TimeoutError') throw Object.assign(new Error('The site took too long to answer'), { temporary: true })
     if (error instanceof TypeError) throw Object.assign(new Error('The site could not be reached'), { temporary: true })
     throw error
   }

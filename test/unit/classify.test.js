@@ -53,6 +53,17 @@ describe('classify: lessons from real feeds', () => {
   const lab = { id: 'o', name: 'OpenAI', topic: 'ai', fixed: true }
   const links = { id: 'hn', name: 'Hacker News', via: true, topic: 'ai' }
   it('counts a product that a lab introduces as a release', () => assert.equal(topicOf('Introducing OpenAI Voyager', lab), 'models'))
+  it('tells a launch from a story about a model', () => {
+    assert.equal(topicOf('Claude Opus 5 sabotaged a test project, study says'), 'ai')
+    assert.equal(topicOf('GPT-6 beats doctors in diagnosis trial'), 'ai')
+    assert.equal(topicOf('Hebbia gets the right answer in 40% fewer steps with GPT-6', lab), 'ai')
+  })
+  it('recognises launches that are worded in other ways', () => {
+    assert.equal(topicOf('Gemini gets live translation in 40 languages'), 'models')
+    assert.equal(topicOf('Qwen 4'), 'models')
+    assert.equal(topicOf('GPT-6 Cyber for defenders', lab), 'models')
+    assert.equal(topicOf('Phonon gets smaller: open-sourcing three Text-to-Speech models', lab), 'models')
+  })
   it('does not file laptop battery life under energy', () => assert.equal(topicOf('M4 Max on Linux: up to 2.8× the battery life'), null))
   it('still recognises short energy and AI headlines from general sources', () => {
     assert.equal(topicOf('Fusion reactor holds plasma for an hour'), 'energy')

@@ -11,6 +11,8 @@ let server, base, hits
 const routes = {
   '/space': (q, r) => r.end(feed('SpaceX lands Starship booster', 'https://news.example/1')),
   '/hn': (q, r) => r.end(feed('Neuralink shows new implant', 'https://www.paper.example/2')),
+  '/launch': (q, r) => r.end(feed('Introducing GPT-6', 'https://lab.example/1')),
+  '/customer': (q, r) => r.end(feed('How Brex reviews code with Codex', 'https://lab.example/2')),
   '/broken': (q, r) => { r.statusCode = 500; r.end() },
   '/missing': (q, r) => { r.statusCode = 404; r.end() },
   '/page': (q, r) => r.end('<html>Are you human?</html>'),
@@ -57,6 +59,11 @@ describe('runUpdate', () => {
   it('names the original site for stories found through Hacker News', async () => {
     const data = await runUpdate([source('/hn', { via: true, topic: undefined })], options)
     assert.equal(data.stories[0].publisher, 'paper.example')
+  })
+  it('ranks a lab’s launches high but its other posts, such as customer stories, low', async () => {
+    const lab = { topic: 'ai', fixed: true, weight: 1, launchWeight: 3 }
+    const data = await runUpdate([source('/launch', lab), source('/customer', lab)], options)
+    assert.deepEqual(Object.fromEntries(data.stories.map(s => [s.topic, s.score])), { models: 3, ai: 1 })
   })
   it('skips sources that are switched off', async () => {
     const data = await runUpdate([source('/space'), source('/hn', { enabled: false })], options)
