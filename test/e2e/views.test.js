@@ -32,20 +32,20 @@ describe('other views', () => {
 
 describe('settings', () => {
   it('drops a topic from the brief when it is switched off', async () => {
-    await reader.open({ hash: '#settings' })
+    await reader.open({ hash: '#setup' })
     await reader.page.getByLabel('Electrical industry and grid').uncheck()
     await reader.tab('Today').click()
     await reader.seesTitle('3 stories left')
     assert.equal(await reader.page.getByText('New high-voltage line approved').count(), 0)
   })
   it('says so when every topic is off', async () => {
-    await reader.open({ hash: '#settings' })
+    await reader.open({ hash: '#setup' })
     for (const box of await reader.page.getByRole('group', { name: 'Topics' }).getByRole('checkbox').all()) await box.uncheck()
     await reader.tab('Today').click()
     await reader.sees('Every topic is switched off')
   })
   it('shows which sources could not be read', async () => {
-    await reader.open({ hash: '#settings' })
+    await reader.open({ hash: '#setup' })
     await reader.sees('Bad source')
     await reader.sees('The site answered with error 403')
   })

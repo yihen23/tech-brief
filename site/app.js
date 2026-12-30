@@ -2,7 +2,7 @@ import { TOPICS, COMPANIES, LENGTHS, selectBrief, selectWeek, search, groupByTop
 import { createStore } from './store.js'
 
 const RECHECK_AFTER = 10 * 60_000
-const VIEWS = ['today', 'week', 'saved', 'search', 'settings']
+const VIEWS = ['today', 'week', 'saved', 'search', 'setup']
 
 const $ = id => document.getElementById(id)
 const deviceStorage = () => { try { return localStorage } catch { return null } }
@@ -66,7 +66,7 @@ const note = (title, text, ...more) => el('div', { class: 'note' }, el('p', { cl
 
 /* Views: each returns what the main column shows */
 
-const noTopics = () => note('Every topic is switched off', 'Turn on at least one topic in Settings to get a brief.', el('a', { class: 'button', href: '#settings' }, 'Open Settings'))
+const noTopics = () => note('Every topic is switched off', 'Turn on at least one topic in Settings to get a brief.', el('a', { class: 'button', href: '#setup' }, 'Open Settings'))
 
 const views = {
   today() {
@@ -97,7 +97,7 @@ const views = {
     show()
     return [el('div', { class: 'search' }, el('label', { for: 'search-box' }, 'Company, product or topic'), box), results]
   },
-  settings() {
+  setup() {
     const toggles = (key, options) => options.map(({ id, name }) => {
       const box = el('input', { type: 'checkbox', checked: store.settings[key].includes(id), onchange: () => store.updateSettings({ [key]: options.map(o => o.id).filter(o => o === id ? box.checked : store.settings[key].includes(o)) }) })
       return el('label', { class: 'option' }, box, el('span', {}, name))
@@ -136,7 +136,7 @@ const showReadout = () => {
   if (current === 'week') setReadout('This week', `The biggest stories of the past seven days. ${updated}`)
   if (current === 'saved') setReadout(plural(store.saved().length, 'saved story', 'saved stories'), 'Kept on this device until you remove them.')
   if (current === 'search') setReadout('Search', `${plural(news.stories.length, 'story', 'stories')} from the past seven days.`)
-  if (current === 'settings') setReadout('Settings', 'Changes apply straight away.')
+  if (current === 'setup') setReadout('Settings', 'Changes apply straight away.')
 }
 
 const showEnd = (brief, left) => {
@@ -162,7 +162,7 @@ const render = () => {
     else link.removeAttribute('aria-current')
   }
   if (!news) return
-  const needsNews = view() !== 'saved' && view() !== 'settings'
+  const needsNews = view() !== 'saved' && view() !== 'setup'
   $('gauge').hidden = true
   if (!news.generatedAt) setReadout(needsNews ? 'No news yet' : view() === 'saved' ? 'Saved stories' : 'Settings', '')
   $('main').replaceChildren(...(!news.generatedAt && needsNews
@@ -198,4 +198,5 @@ document.addEventListener('visibilitychange', () => {
 $('date').textContent = new Intl.DateTimeFormat(undefined, { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date())
 render()
 load()
-navigator.serviceWorker?.register('sw.js').catch(() => {})
+// Some embedded browsers refuse service workers outright; the page works without one.
+try { navigator.serviceWorker?.register('sw.js').catch(() => {}) } catch {}

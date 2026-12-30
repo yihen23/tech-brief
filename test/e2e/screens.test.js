@@ -11,7 +11,7 @@ describe('on every screen', () => {
       const news = makeNews()
       news.stories[0].title = 'Supercalifragilisticexpialidocious'.repeat(4)
       await reader.open({ news, viewport: { width, height: 800 } })
-      for (const view of ['#today', '#week', '#saved', '#search', '#settings']) {
+      for (const view of ['#today', '#week', '#saved', '#search', '#setup']) {
         await reader.page.goto(reader.base + view)
         await reader.page.getByRole('navigation').waitFor()
         assert.ok(await reader.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), view)

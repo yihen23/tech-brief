@@ -59,8 +59,10 @@ const merge = (story, item) => {
 
 /** Joins new items with the stories already known, so each event appears once and keeps its id between updates. */
 export const buildStories = (items, { now, previous = [] }) => {
+  const isRecent = story => now - Date.parse(story.publishedAt) <= KEEP_FOR
   const stories = []
-  for (const item of [...previous, ...items].map(raw => prepare(raw, now))) {
+  // Some feeds list years of posts, so old ones go before the pairwise comparison, not after it.
+  for (const item of [...previous, ...items].map(raw => prepare(raw, now)).filter(isRecent)) {
     const match = stories.findIndex(story => isSame(story, item))
     if (match >= 0) stories[match] = merge(stories[match], item)
     else {
@@ -69,7 +71,6 @@ export const buildStories = (items, { now, previous = [] }) => {
     }
   }
   return stories
-    .filter(story => now - Date.parse(story.publishedAt) <= KEEP_FOR)
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.id.localeCompare(b.id))
     .map(story => ({
       id: story.id, title: story.title, url: story.url, summary: story.summary, topic: story.topic, companies: story.companies,
