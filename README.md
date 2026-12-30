@@ -50,7 +50,8 @@ Edit `config/sources.json`. Each source has:
 | `url` | Address of its RSS or Atom feed |
 | `topic` | Topic to use when the headline doesn't settle it. Leave it out for general news sites, and only stories that match a topic are kept |
 | `fixed` | `true` keeps every story in that topic |
-| `weight` | 0 to 3. Higher ranks higher; official sources have 3 |
+| `weight` | 0 to 3. Higher ranks higher |
+| `launchWeight` | Weight for new models and features only. The AI labs have 3, so launches rank high and their customer stories don't |
 | `via` | `true` for link collections such as Hacker News, to show the original site's name |
 | `skip` | Headlines to leave out, as a pattern. NASA's leaves out daily photos and award notices |
 | `enabled` | `false` switches it off |
@@ -61,7 +62,7 @@ If a source fails, the rest carry on and Settings shows which one failed. If eve
 
 ## How stories are chosen
 
-A story scores higher when more outlets carry it, when the source is official, and, by a little, when many Hacker News readers voted for it. It also rises when it names a company you follow. Every topic gets up to two places before the rest are filled by score, and no outlet gets more than a fifth of the brief. The topic rules are word lists in `src/classify.js`, so a headline sometimes lands in the wrong topic.
+A story scores higher when more outlets carry it, when an AI lab announces a launch, and, by a little, when many Hacker News readers voted for it. It also rises when it names a company you follow. Every topic gets up to two places before the rest are filled by score, and no outlet gets more than a fifth of the brief. The topic rules are word lists in `src/classify.js`, so a headline sometimes lands in the wrong topic.
 
 ## Tests
 

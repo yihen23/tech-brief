@@ -16,9 +16,12 @@ const COMPANIES = {
   xAI: /\b(xAI|Grok)\b/, Nvidia: /\bNvidia\b/i, NASA: /\bNASA\b/
 }
 
-const RELEASE_WORD = /\b(introduc(es?|ing)|launch(es|ed|ing)?|releas(es?|ed|ing)|unveil(s|ed|ing)?|debuts?|roll(s|ed|ing)? out|now available|(is|are) here|open[- ]sourc(es?|ed|ing)|new features?|gets?|adds?|upgrades?|updates?)\b/i
-const MODEL_NAME = /\b(GPT-?\d[\w.]*|ChatGPT|Claude|Gemini|Gemma|Llama|Grok|Mistral|DeepSeek|Qwen|Kimi|Sora|Veo|Codex|Copilot|Midjourney|Stable Diffusion|Perplexity|(language|AI|reasoning|video|image|open|voice) models?|AI (assistant|agent|feature)s?)\b/
-const STARTS_WITH_MODEL = /^Introducing\b|^(GPT|Claude|Gemini|Gemma|Llama|Grok|Qwen|DeepSeek|Mistral|Kimi|Sora|Veo)[- ][\w. ]{0,14}\d/
+const MODEL = String.raw`\b(?:GPT-?\d[\w.]*|ChatGPT|Claude|Gemini|Gemma|Llama|Grok|Mistral|DeepSeek|Qwen|Kimi|Sora|Veo|Codex|Copilot|Midjourney|Stable Diffusion|Perplexity|(?:language|AI|reasoning|video|image|open|voice) models?|AI (?:assistant|agent|feature)s?)\b`
+const LAUNCH = /\b(introduc(es?|ing)|launch(es|ed|ing)?|releas(es?|ed|ing)|unveil(s|ed|ing)?|debuts?|roll(s|ed|ing)? out|now available|(is|are) here|open[- ]sourc(es?|ed|ing)|new features?)\b/i
+const MENTIONS_MODEL = new RegExp(MODEL)
+/** "Gemini gets translation" is a launch; "Hebbia gets answers with Gemini" is not, so the model must come first. */
+const MODEL_IMPROVES = new RegExp(String.raw`${MODEL}.{0,40}\b(?:gets?|adds?|upgrades?|updates?)\b`)
+const STARTS_WITH_MODEL = /^(GPT|Claude|Gemini|Gemma|Llama|Grok|Qwen|DeepSeek|Mistral|Kimi|Sora|Veo)[-‑ ][\w. ]{0,14}\d|^GPT[-‑]?\d/
 const NOT_A_RELEASE = /\b(sued?|sues|lawsuits?|court|probe|bans?|banned|investigat\w+)\b/i
 
 const NOT_NEWS = [/\bgreen deals?\b/i, /\bsave (up to )?[$€£]\d/i, /\d+% (off|discount)\b/i, /\bsponsored\b/i, /\bbest\b.{0,40}\bdeals\b/i, /\b(coupon|promo code|giveaway)\b/i, /^(Ask|Tell|Show|Launch) HN\b/]
@@ -27,6 +30,14 @@ const PERSONAL = /^(Why|How) (I|we|my)\b|^Why\b|\b(I|I['’](m|ve|d|ll)|[Mm]y)\b
 
 const strength = (patterns, text) => patterns.reduce((sum, [pattern, weight]) => sum + (pattern.test(text) ? weight : 0), 0)
 const isRepost = (title, now) => Number(title.match(/\(((?:19|20)\d\d)\)\s*(?:\[\w+\])?$/)?.[1] ?? Infinity) < now.getUTCFullYear()
+
+/** A lab's own blog names a model in the headline when it launches one; elsewhere only a bare name, such as "Qwen 4", means that. */
+const isLaunch = (title, source) => {
+  if (NOT_A_RELEASE.test(title)) return false
+  if (/^Introducing\b/.test(title) || MODEL_IMPROVES.test(title)) return true
+  if (LAUNCH.test(title) && (MENTIONS_MODEL.test(title) || (source.fixed && /\bmodels?\b/i.test(title)))) return true
+  return STARTS_WITH_MODEL.test(title) && (source.fixed || title.split(/\s+/).length <= 4)
+}
 
 const subjectOf = (title, summary, source) => {
   if (source.fixed) return source.topic
@@ -43,7 +54,6 @@ export const classify = ({ title, summary }, source, now = new Date()) => {
   if ((source.via && PERSONAL.test(title)) || (source.skip && new RegExp(source.skip, 'i').test(title))) return null
   const subject = subjectOf(title, summary, source)
   if (!subject) return null
-  const isRelease = subject === 'ai' && !NOT_A_RELEASE.test(title) && (STARTS_WITH_MODEL.test(title) || (RELEASE_WORD.test(title) && MODEL_NAME.test(title)))
   const companies = Object.keys(COMPANIES).filter(name => COMPANIES[name].test(title))
-  return { topic: isRelease ? 'models' : subject, companies }
+  return { topic: subject === 'ai' && isLaunch(title, source) ? 'models' : subject, companies }
 }
