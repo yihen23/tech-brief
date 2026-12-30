@@ -1,5 +1,7 @@
 # Tech Brief
 
+**[Open the site](https://yihen23.github.io/tech-brief/)**
+
 A short daily brief of technology news that ends. It collects headlines from official blogs and trade press, joins reports of the same event, and shows at most 10, 20 or 30 stories a day across eight topics:
 
 - New AI models and features

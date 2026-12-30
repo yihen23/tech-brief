@@ -23,6 +23,8 @@
 | Opinion posts, notices, stalled sites | `6448221`: 9 of 105 failed | 105 of 105 passed |
 | Launches against other posts | `b76ec90`: 3 of 135 failed | `8f6e5f4`: 135 of 135 passed |
 | No links to social media | 1 of 136 failed | `d702662`: 136 of 136 passed |
+| Adverts, false launches, short outages, quiet sources | `6c8aba7`: 18 of 153 failed | 153 of 153 passed |
+| No picture descriptions as summaries | `9ed2204`: 1 of 154 failed | `a853d6f`: 154 of 154 passed |
 
 The first RED of each new module ran against stubs that throw "not built yet", so every test ran and failed for its own reason. Where no commit is named, RED was run but not committed on its own.
 
@@ -49,9 +51,15 @@ One browser test was changed after the page was built: "opens the original artic
 
 Checked by hand on 30 December 2026 with real feeds: OpenAI, Hugging Face, NASA and three Hacker News searches were read, and `scripts/update.js` kept the last good file when every source was down.
 
+Checked on GitHub on 30 December 2026:
+
+- First full run (52847112458): 21 of 24 sources worked, and the site was deployed. All three Hacker News searches failed with error 502. The next run read them.
+- Second run (52862510751), after the fixes: 24 of 24 sources, 157 stories, deployed.
+
 Not checked:
 
-- The other 18 active sources. The build environment blocked their sites.
+- The live page in a browser. The build environment can't open that address, so the evidence is GitHub's own deployment result, plus pictures of the same page with the collected news.
+- The six-hourly schedule. Both runs were started by a push.
+- Whether SpaceNews is only quiet for the holidays. Its newest story was from 22 December.
 - The arXiv feed's items. It was reachable but empty that day. It is off by default.
-- The GitHub job in `.github/workflows/update.yml`. Its syntax was checked, but it has not run.
 - Safari. The browser tests use Chromium with an iPhone's screen size.
