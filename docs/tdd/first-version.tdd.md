@@ -25,6 +25,7 @@
 | No links to social media | 1 of 136 failed | `d702662`: 136 of 136 passed |
 | Adverts, false launches, short outages, quiet sources | `6c8aba7`: 18 of 153 failed | 153 of 153 passed |
 | No picture descriptions as summaries | `9ed2204`: 1 of 154 failed | `a853d6f`: 154 of 154 passed |
+| Repeated reports of one event, outlets with two names | 12 of 173 failed on the old rules (not committed on its own) | 174 of 174 passed |
 
 The first RED of each new module ran against stubs that throw "not built yet", so every test ran and failed for its own reason. Where no commit is named, RED was run but not committed on its own.
 
@@ -36,7 +37,7 @@ One browser test was changed after the page was built: "opens the original artic
 |---|---|---|---|---|
 | 1 | Reads RSS, Atom and RDF, and rejects a web page posing as a feed | `test/unit/parse-feed.test.js` | unit | PASS |
 | 2 | Sorts headlines into eight topics; drops adverts, old reposts and opinion posts | `test/unit/classify.test.js` | unit | PASS |
-| 3 | Shows an event once and lists the other outlets; ids survive updates | `test/unit/stories.test.js` | unit | PASS |
+| 3 | Joins reports of one event in a real week of 157 stories, keeps lookalike events apart, counts each outlet once; ids survive updates | `test/unit/stories.test.js` | unit | PASS |
 | 4 | Never shows more than the chosen length, and never refills as you read | `test/unit/brief.test.js` | unit | PASS |
 | 5 | Remembers read, saved and settings; survives damaged or refused storage | `test/unit/store.test.js` | unit | PASS |
 | 6 | The source list is valid and covers every topic | `test/unit/sources.test.js` | unit | PASS |

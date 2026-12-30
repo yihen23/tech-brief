@@ -1,5 +1,6 @@
 import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { buildStories, canonicalUrl } from '../../src/stories.js'
 
 const now = new Date('2026-12-30T12:00:00Z')
@@ -7,6 +8,8 @@ const item = (over = {}) => ({
   title: 'SpaceX lands Starship booster on first try', url: 'https://a.example/1', summary: 'S', points: 0,
   publishedAt: '2026-12-30T10:00:00.000Z', topic: 'space', companies: ['SpaceX'], publisher: 'A', weight: 1, ...over
 })
+/** All 157 stories on the site on 30 December 2026, before repeated reports were joined. */
+const week = JSON.parse(readFileSync(new URL('../fixtures/week.json', import.meta.url))).map(story => ({ companies: [], ...story }))
 const build = (items, previous = []) => buildStories(items, { now, previous })
 
 describe('canonicalUrl', () => {
@@ -44,6 +47,85 @@ describe('buildStories: one story, many outlets', () => {
   })
   it('keeps unrelated stories apart', () => {
     assert.equal(build([item(), item({ title: 'Tesla opens plant in Texas', url: 'https://b.example/2', publisher: 'B' })]).length, 2)
+  })
+})
+
+describe('buildStories: a real week', () => {
+  const evening = new Date('2026-12-30T23:31:00Z')
+  const stories = buildStories(week, { now: evening })
+  const urlsOf = story => [story.url, ...story.also.map(outlet => outlet.url)].sort()
+  const EVENTS = {
+    'SpaceX training Grok with Claude': ['electrek.co/2026/12/30/tesla-claude-access', 'nytimes.com/2026/12/30/technology/ai-elon-musk'],
+    'the recording of Meta\'s AI chief': ['techcrunch.com/2026/12/29/meta-has-been-selling', 'theverge.com/ai-artificial-intelligence/1063402'],
+    'the device check in Claude': ['github.com/LayoutXML/Umber-Finch-check', 'theverge.com/ai-artificial-intelligence/1063167'],
+    'the Anthropic engineer on lethal force': ['kotaku.com/anthropic-employee', 'zerohedge.com/ai/elite']
+  }
+  for (const [event, parts] of Object.entries(EVENTS)) {
+    it(`shows the reports of one event as one story: ${event}`, () => {
+      const urls = urlsOf(stories.find(story => urlsOf(story).some(url => url.includes(parts[0]))))
+      assert.equal(urls.length, parts.length)
+      for (const part of parts) assert.ok(urls.some(url => url.includes(part)), part)
+    })
+  }
+  it('leaves the other 149 stories on their own', () => {
+    assert.equal(stories.filter(story => !story.also.length).length, 149)
+  })
+  it('gives the same stories whatever order the reports come in', () => {
+    const key = list => list.map(story => urlsOf(story).join()).sort()
+    assert.deepEqual(key(buildStories([...week].reverse(), { now: evening })), key(stories))
+  })
+  it('changes nothing when the same feeds are read again', () => {
+    assert.deepEqual(buildStories(week, { now: evening, previous: stories }), stories)
+  })
+})
+
+describe('buildStories: same subject, separate events', () => {
+  const pairs = [
+    ['SpaceX launches Starlink satellites from Florida on Falcon 9 rocket', 'SpaceX launches Starlink satellites from California on Falcon 9 rocket'],
+    ['SpaceX Falcon 9 launches 29 Starlink satellites from Cape Canaveral', 'SpaceX to launch Starlink satellites from Vandenberg tonight'],
+    ['Astronauts complete second spacewalk outside the space station', 'Astronauts begin third spacewalk to replace space station pump'],
+    ['OpenAI launches GPT-6 for developers', 'OpenAI sued over GPT-6 training data'],
+    ['Nvidia unveils Rubin Ultra GPU for data centers', 'Nvidia faces antitrust probe over data center GPU sales'],
+    ['Rivian reports fourth quarter deliveries', 'Tesla reports fourth quarter deliveries'],
+    ['Neuralink implants brain chip in tenth patient', 'Neuralink wins FDA approval for speech brain chip trial']
+  ]
+  const report = (title, host) => item({ title, publisher: host, summary: '', url: `https://${host}.example/x/${title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}` })
+  for (const [one, other] of pairs) {
+    it(`keeps apart: ${one} / ${other}`, () => {
+      const stories = build([...week, report(one, 'one'), report(other, 'other')])
+      assert.equal(stories.filter(story => JSON.stringify(story).includes('.example/x/')).length, 2)
+    })
+  }
+  it('keeps a new launch apart from a real one at the same site', () => {
+    const [story] = build([...week, report('SpaceX to launch Starlink satellites from Vandenberg tonight', 'one')]).filter(story => JSON.stringify(story).includes('one.example'))
+    assert.deepEqual(story.also, [])
+  })
+  it('does not let a third story bring two such reports together', () => {
+    const [a, b] = ['Texas', 'Arizona'].map((state, i) => report(`${state} utility approves grid-scale battery storage project`, `h${i}`))
+    const between = item({ title: 'Utility approves battery storage project', url: 'https://c.example/3', publisher: 'C', summary: 'S' })
+    assert.ok(build([between, a, b]).every(story => ![a, b].every(({ url }) => [story.url, ...story.also.map(o => o.url)].includes(url))))
+  })
+  it('reads 3.7M and 3.7 million as the same number', () => {
+    assert.equal(build([report('NHTSA expands Tesla door handle probe to 3.7M cars', 'one'), report('NHTSA widens Tesla door handle probe to 3.7 million vehicles', 'other')]).length, 1)
+  })
+})
+
+describe('buildStories: outlets', () => {
+  it('counts an outlet once when it also arrives through a link collection', () => {
+    const own = item({ url: 'https://www.verge.example/1', publisher: 'The Verge', weight: 2 })
+    const [story] = build([own, item({ url: 'https://verge.example/1', publisher: 'verge.example', weight: 0 })])
+    assert.equal(story.publisher, 'The Verge')
+    assert.deepEqual(story.also, [])
+    assert.equal(story.score, build([own])[0].score)
+  })
+  it('drops an outlet counted twice by an earlier update', () => {
+    assert.deepEqual(build([], [item({ id: 'x', also: [{ name: 'a.example', url: 'https://a.example/1' }] })])[0].also, [])
+  })
+  it('joins two known stories, keeping every address', () => {
+    const known = [item({ id: 'x', also: [{ name: 'C', url: 'https://c.example/1' }] }), item({ id: 'y', url: 'https://b.example/1', publisher: 'B', also: [{ name: 'D', url: 'https://d.example/1' }] })]
+    const [story, ...rest] = build([item({ title: 'Another headline', url: 'https://d.example/1', publisher: 'D' })], known)
+    assert.equal(rest.length, 0)
+    assert.deepEqual(story.also.map(outlet => outlet.name), ['C', 'B', 'D'])
   })
 })
 
