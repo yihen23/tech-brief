@@ -1,176 +1,197 @@
 {
- "generatedAt": "2026-12-30T23:23:50.719Z",
+ "generatedAt": "2026-12-30T23:31:18.863Z",
  "sources": [
   {
    "id": "openai",
    "name": "OpenAI",
    "homepage": "https://openai.com/news/",
    "ok": true,
-   "count": 1492
+   "count": 1492,
+   "newest": "2026-12-23T00:00:00.000Z"
   },
   {
    "id": "deepmind",
    "name": "Google DeepMind",
    "homepage": "https://deepmind.google/blog/",
    "ok": true,
-   "count": 100
+   "count": 100,
+   "newest": "2026-12-27T14:50:31.000Z"
   },
   {
    "id": "google-ai",
    "name": "Google AI",
    "homepage": "https://blog.google/technology/ai/",
    "ok": true,
-   "count": 20
+   "count": 20,
+   "newest": "2026-12-29T15:00:00.000Z"
   },
   {
    "id": "huggingface",
    "name": "Hugging Face",
    "homepage": "https://huggingface.co/blog",
    "ok": true,
-   "count": 100
+   "count": 100,
+   "newest": "2026-12-21T18:12:39.000Z"
   },
   {
    "id": "techcrunch-ai",
    "name": "TechCrunch",
    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
    "ok": true,
-   "count": 20
+   "count": 20,
+   "newest": "2026-12-30T15:27:00.000Z"
   },
   {
    "id": "verge",
    "name": "The Verge",
    "homepage": "https://www.theverge.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T22:59:07.000Z"
   },
   {
    "id": "ars",
    "name": "Ars Technica",
    "homepage": "https://arstechnica.com/",
    "ok": true,
-   "count": 20
+   "count": 20,
+   "newest": "2026-12-30T21:07:58.000Z"
   },
   {
    "id": "tech-review",
    "name": "MIT Technology Review",
    "homepage": "https://www.technologyreview.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T10:00:00.000Z"
   },
   {
    "id": "hn-ai",
    "name": "Hacker News: AI",
    "homepage": "https://news.ycombinator.com/",
-   "ok": false,
-   "count": 0,
-   "error": "The site answered with error 502"
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-30T18:09:34.000Z"
   },
   {
    "id": "hn-companies",
    "name": "Hacker News: SpaceX, Tesla, Neuralink",
    "homepage": "https://news.ycombinator.com/",
-   "ok": false,
-   "count": 0,
-   "error": "The site answered with error 502"
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-30T18:09:34.000Z"
   },
   {
    "id": "hn-hardware",
    "name": "Hacker News: energy and chips",
    "homepage": "https://news.ycombinator.com/",
-   "ok": false,
-   "count": 0,
-   "error": "The site answered with error 502"
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-29T20:13:52.000Z"
   },
   {
    "id": "nasa",
    "name": "NASA",
    "homepage": "https://www.nasa.gov/news/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T20:20:27.000Z"
   },
   {
    "id": "spacenews",
    "name": "SpaceNews",
    "homepage": "https://spacenews.com/",
    "ok": true,
-   "count": 9
+   "count": 9,
+   "newest": "2026-12-22T17:24:28.000Z"
   },
   {
    "id": "spaceflight-now",
    "name": "Spaceflight Now",
    "homepage": "https://spaceflightnow.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-29T22:00:53.000Z"
   },
   {
    "id": "teslarati",
    "name": "Teslarati",
    "homepage": "https://www.teslarati.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T17:23:53.000Z"
   },
   {
    "id": "electrek",
    "name": "Electrek",
    "homepage": "https://electrek.co/",
    "ok": true,
-   "count": 150
+   "count": 150,
+   "newest": "2026-12-30T23:13:41.000Z"
   },
   {
    "id": "sciencedaily-brain",
    "name": "ScienceDaily: brain-computer interfaces",
    "homepage": "https://www.sciencedaily.com/news/mind_brain/brain-computer_interfaces/",
    "ok": true,
-   "count": 60
+   "count": 60,
+   "newest": "2026-12-10T04:01:19.000Z"
   },
   {
    "id": "pv-magazine",
    "name": "pv magazine",
    "homepage": "https://www.pv-magazine.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T16:50:00.000Z"
   },
   {
    "id": "energy-storage",
    "name": "Energy-Storage.news",
    "homepage": "https://www.energy-storage.news/",
    "ok": true,
-   "count": 300
+   "count": 300,
+   "newest": "2026-12-24T07:09:39.000Z"
   },
   {
    "id": "utility-dive",
    "name": "Utility Dive",
    "homepage": "https://www.utilitydive.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-24T14:52:44.000Z"
   },
   {
    "id": "power-mag",
    "name": "POWER Magazine",
    "homepage": "https://www.powermag.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T19:01:31.000Z"
   },
   {
    "id": "ieee-spectrum",
    "name": "IEEE Spectrum",
    "homepage": "https://spectrum.ieee.org/",
    "ok": true,
-   "count": 30
+   "count": 30,
+   "newest": "2026-12-30T15:00:03.000Z"
   },
   {
    "id": "electronics-weekly",
    "name": "Electronics Weekly",
    "homepage": "https://www.electronicsweekly.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T14:18:53.000Z"
   },
   {
    "id": "semiengineering",
    "name": "Semiconductor Engineering",
    "homepage": "https://semiengineering.com/",
    "ok": true,
-   "count": 10
+   "count": 10,
+   "newest": "2026-12-30T08:01:20.000Z"
   }
  ],
  "stories": [
@@ -197,20 +218,6 @@
    "companies": [],
    "publisher": "Electrek",
    "publishedAt": "2026-12-30T22:33:44.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "503a466b2d4d",
-   "title": "Podcast: our predictions in electrification in 2027",
-   "url": "https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027/",
-   "summary": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss our predictions in electrification in 2027. more…",
-   "topic": "grid",
-   "companies": [],
-   "publisher": "Electrek",
-   "publishedAt": "2026-12-30T22:07:08.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
@@ -289,32 +296,22 @@
    "score": 1
   },
   {
-   "id": "3ff22b65b530",
-   "title": "EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more",
-   "url": "https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger/",
-   "summary": "We’re closing out this year’s Green Deals with a mix of new and continuing deals alike, led by EcoFlow’s final 2026 flash sale with up to $1,183 savings on three power station bundles and the 500W Alternator Charger at a…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "publishedAt": "2026-12-30T19:00:00.000Z",
+   "id": "4ca3181cd777",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "SpaceX",
+    "Anthropic",
+    "xAI"
+   ],
+   "publisher": "nytimes.com",
+   "publishedAt": "2026-12-30T18:09:34.000Z",
    "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "2bd68fb92e1f",
-   "title": "An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026",
-   "url": "https://www.powermag.com/extraordinary-year-in-power-2026/",
-   "summary": "From the engineering intricacies of individual power plants to the transformation of the world’s electricity systems, POWER’s editors revisit some of the journalism that defined our coverage in an extraordinary year for…",
-   "topic": "grid",
-   "companies": [],
-   "publisher": "POWER Magazine",
-   "publishedAt": "2026-12-30T18:28:42.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
+   "weight": 0,
+   "points": 404,
+   "score": 1.3
   },
   {
    "id": "a373c8473f5c",
@@ -742,7 +739,7 @@
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
    "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
-   "topic": "models",
+   "topic": "ai",
    "companies": [
     "Google"
    ],
@@ -986,20 +983,6 @@
    "score": 2
   },
   {
-   "id": "048fb5afdeea",
-   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-   "topic": "ai",
-   "companies": [],
-   "publisher": "TechCrunch",
-   "publishedAt": "2026-12-29T23:23:56.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
    "id": "0a9626b2619c",
    "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
    "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
@@ -1088,20 +1071,6 @@
    "score": 2
   },
   {
-   "id": "aa36e6245d35",
-   "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
-   "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
-   "summary": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-   "topic": "space",
-   "companies": [],
-   "publisher": "Spaceflight Now",
-   "publishedAt": "2026-12-29T21:47:58.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
    "id": "c334ee9391e4",
    "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
    "url": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid/",
@@ -1130,46 +1099,18 @@
    "score": 2
   },
   {
-   "id": "e139e96dca91",
-   "title": "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027",
-   "url": "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/",
-   "summary": "Lucid is giving shoppers one last chance to save big on its electric vehicles before most of its current incentives disappear in 2027. more…",
-   "topic": "ev",
+   "id": "22e9edc52d7c",
+   "title": "5.4M Solar Panels",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "summary": "",
+   "topic": "energy",
    "companies": [],
-   "publisher": "Electrek",
-   "publishedAt": "2026-12-29T19:02:01.000Z",
+   "publisher": "tech.marksblogg.com",
+   "publishedAt": "2026-12-29T20:13:52.000Z",
    "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "4439ac56d274",
-   "title": "Teen Mentors Open the Door to STEM Research",
-   "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
-   "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "IEEE Spectrum",
-   "publishedAt": "2026-12-29T19:00:03.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "03edfcf04f76",
-   "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
-   "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/",
-   "summary": "Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "publishedAt": "2026-12-29T19:00:00.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
+   "weight": 0,
+   "points": 153,
+   "score": 1.1
   },
   {
    "id": "b96482e0ce68",
@@ -1309,7 +1250,7 @@
    "id": "3052b8aaf55f",
    "title": "60 of our biggest announcements in 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "summary": "",
    "topic": "ai",
    "companies": [],
    "publisher": "Google AI",
@@ -1323,7 +1264,7 @@
    "id": "6f487f3c94e0",
    "title": "The latest AI news we announced in December 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "summary": "",
    "topic": "ai",
    "companies": [],
    "publisher": "Google AI",
@@ -1378,18 +1319,36 @@
    "score": 2
   },
   {
-   "id": "3f9d2856c878",
-   "title": "Semiconductor Engineering’s Top Tech Videos",
-   "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
-   "summary": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufacturing, and test.",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "Semiconductor Engineering",
-   "publishedAt": "2026-12-29T08:01:00.000Z",
+   "id": "b7b0080ce1f3",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "theverge.com",
+   "publishedAt": "2026-12-29T11:12:53.000Z",
    "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
+   "weight": 0,
+   "points": 661,
+   "score": 1.4
+  },
+  {
+   "id": "fb33ed0ed830",
+   "title": "Anthropic has lost the plot",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "garymarcus.substack.com",
+   "publishedAt": "2026-12-29T10:49:54.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 198,
+   "score": 1.1
   },
   {
    "id": "521896937431",
@@ -1446,6 +1405,22 @@
    "weight": 1,
    "points": 0,
    "score": 1
+  },
+  {
+   "id": "b1d3cf61d801",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "support.claude.com",
+   "publishedAt": "2026-12-29T01:18:53.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 1122,
+   "score": 1.5
   },
   {
    "id": "202eb0c0a8f7",
@@ -1590,6 +1565,38 @@
    "score": 2
   },
   {
+   "id": "7e72f3a375f1",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "edison-land.github.io",
+   "publishedAt": "2026-12-28T20:39:57.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 535,
+   "score": 1.4
+  },
+  {
+   "id": "49163ac1425b",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "github.com",
+   "publishedAt": "2026-12-28T20:36:56.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 1150,
+   "score": 1.5
+  },
+  {
    "id": "a66954c91b74",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -1642,20 +1649,6 @@
    "companies": [],
    "publisher": "Electrek",
    "publishedAt": "2026-12-28T19:33:41.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "ea1e9aa02211",
-   "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
-   "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/",
-   "summary": "Anker is the headliner of today’s Green Deals, with the brand’s SOLIX Christmas Sales on power stations and E10 whole-home backup systems ending tonight alongside a one-day-only security deal. To start, we have the Anker…",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Electrek",
-   "publishedAt": "2026-12-28T19:00:00.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
@@ -1725,7 +1718,7 @@
    "id": "e31032ab48b7",
    "title": "6 ways to stick to your 2027 resolutions with Search",
    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-   "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+   "summary": "",
    "topic": "ai",
    "companies": [],
    "publisher": "Google AI",
@@ -1840,6 +1833,23 @@
    "score": 2
   },
   {
+   "id": "d254eee2ad97",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "summary": "",
+   "topic": "space",
+   "companies": [
+    "SpaceX",
+    "Starlink"
+   ],
+   "publisher": "events.ccc.de",
+   "publishedAt": "2026-12-28T13:07:00.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 321,
+   "score": 1.3
+  },
+  {
    "id": "e6dde0f045f2",
    "title": "2026 was the year that AI changed security forever",
    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
@@ -1852,6 +1862,38 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "0f1fa84b7a82",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "kotaku.com",
+   "publishedAt": "2026-12-28T01:04:18.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 160,
+   "score": 1.1
+  },
+  {
+   "id": "1d59e221e213",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "zerohedge.com",
+   "publishedAt": "2026-12-28T00:07:54.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 156,
+   "score": 1.1
   },
   {
    "id": "4d1c6e8a2822",
@@ -1890,20 +1932,6 @@
    "companies": [],
    "publisher": "Spaceflight Now",
    "publishedAt": "2026-12-27T21:16:14.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "efc09ff1a2b0",
-   "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-   "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
-   "topic": "space",
-   "companies": [],
-   "publisher": "Spaceflight Now",
-   "publishedAt": "2026-12-27T20:55:45.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
@@ -2022,10 +2050,15 @@
    ],
    "publisher": "Google DeepMind",
    "publishedAt": "2026-12-27T14:50:31.000Z",
-   "also": [],
+   "also": [
+    {
+     "name": "deepmind.google",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+   ],
    "weight": 1,
-   "points": 0,
-   "score": 1
+   "points": 183,
+   "score": 4.1
   },
   {
    "id": "b7c0995501a7",
@@ -2136,6 +2169,22 @@
    "score": 2
   },
   {
+   "id": "025ccedcfb36",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "summary": "",
+   "topic": "ai",
+   "companies": [
+    "OpenAI"
+   ],
+   "publisher": "futurism.com",
+   "publishedAt": "2026-12-26T15:20:23.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 278,
+   "score": 1.2
+  },
+  {
    "id": "5fd4f95d2347",
    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
    "url": "https://spectrum.ieee.org/analog-ai-chips",
@@ -2172,20 +2221,6 @@
    "companies": [],
    "publisher": "TechCrunch",
    "publishedAt": "2026-12-25T23:25:29.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "93e55f5aee09",
-   "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
-   "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
-   "summary": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "publishedAt": "2026-12-25T13:58:51.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
@@ -2236,20 +2271,6 @@
    "score": 2
   },
   {
-   "id": "bb1fcce86982",
-   "title": "IEEE Commemorates 150 Years of the Telephone",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "IEEE Spectrum",
-   "publishedAt": "2026-12-24T19:00:03.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
    "id": "14e268998977",
    "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
    "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
@@ -2262,6 +2283,22 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "e2749a92e3ee",
+   "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
+   "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
+   "summary": "",
+   "topic": "space",
+   "companies": [
+    "SpaceX"
+   ],
+   "publisher": "nbcnews.com",
+   "publishedAt": "2026-12-24T16:31:38.000Z",
+   "also": [],
+   "weight": 0,
+   "points": 81,
+   "score": 1
   },
   {
    "id": "72c7eb0da3a9",
@@ -2415,20 +2452,6 @@
    "companies": [],
    "publisher": "Energy-Storage.news",
    "publishedAt": "2026-12-24T07:09:39.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "d35bebbc378e",
-   "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
-   "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
-   "summary": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Energy-Storage.news",
-   "publishedAt": "2026-12-24T06:58:15.000Z",
    "also": [],
    "weight": 1,
    "points": 0,
