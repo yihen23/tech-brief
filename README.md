@@ -1,1 +1,75 @@
 # Tech Brief
+
+A short daily brief of technology news that ends. It collects headlines from official blogs and trade press, joins reports of the same event, and shows at most 10, 20 or 30 stories a day across eight topics:
+
+- New AI models and features
+- AI news and research
+- SpaceX, Starlink and space
+- Tesla, EVs and robots
+- Neuralink and brain tech
+- Solar, batteries and energy
+- Electrical industry and grid
+- Electronics and chips
+
+There are no accounts, adverts, images, notifications or endless scrolling. Read marks, saved stories and settings stay on your own device.
+
+## Put it online for free
+
+1. Put this folder in a **public** GitHub repository, on a branch called `main`. GitHub Pages is free for public repositories. Anyone with the address can see the page, but not what you read or save.
+2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Open **Actions → Update the brief → Run workflow**. The address of your site appears when the run ends.
+
+After that it updates every six hours by itself.
+
+**On an iPhone:** open the address in Safari, tap Share, then **Add to Home Screen**.
+
+## Try it on a computer
+
+You need Node.js 22.10 or later.
+
+```bash
+npm install
+```
+
+```bash
+npm run update
+```
+
+```bash
+npm start
+```
+
+Then open http://localhost:8080.
+
+## Change the sources
+
+Edit `config/sources.json`. Each source has:
+
+| Field | Meaning |
+|---|---|
+| `url` | Address of its RSS or Atom feed |
+| `topic` | Topic to use when the headline doesn't settle it. Leave it out for general news sites, and only stories that match a topic are kept |
+| `fixed` | `true` keeps every story in that topic |
+| `weight` | 0 to 3. Higher ranks higher; official sources have 3 |
+| `via` | `true` for link collections such as Hacker News, to show the original site's name |
+| `enabled` | `false` switches it off |
+
+The arXiv feed is off to begin with: it lists hundreds of papers a day with no sign of which matter.
+
+If a source fails, the rest carry on and Settings shows which one failed. If every source fails, the last good brief stays up.
+
+## How stories are chosen
+
+A story scores higher when more outlets carry it, when the source is official, when many Hacker News readers voted for it, and when it names a company you follow. Every topic gets up to two places before the rest are filled by score, and no outlet gets more than a fifth of the brief. The topic rules are word lists in `src/classify.js`, so a headline sometimes lands in the wrong topic.
+
+## Tests
+
+```bash
+npm test
+```
+
+```bash
+npm run test:coverage
+```
+
+`npm run test:e2e` drives the page in a real browser and needs [Playwright](https://playwright.dev) installed. What the tests prove is listed in `docs/tdd/first-version.tdd.md`.
