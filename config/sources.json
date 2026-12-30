@@ -20,8 +20,8 @@
   { "id": "energy-storage", "name": "Energy-Storage.news", "url": "https://www.energy-storage.news/feed/", "homepage": "https://www.energy-storage.news/", "topic": "energy", "weight": 1 },
   { "id": "utility-dive", "name": "Utility Dive", "url": "https://www.utilitydive.com/feeds/news/", "homepage": "https://www.utilitydive.com/", "topic": "grid", "weight": 2 },
   { "id": "power-mag", "name": "POWER Magazine", "url": "https://www.powermag.com/feed/", "homepage": "https://www.powermag.com/", "topic": "grid", "weight": 1 },
-  { "id": "ieee-spectrum", "name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/feed.rss", "homepage": "https://spectrum.ieee.org/", "topic": "chips", "weight": 2, "skip": "^IEEE\\b|\\bSTEM\\b" },
-  { "id": "electronics-weekly", "name": "Electronics Weekly", "url": "https://www.electronicsweekly.com/feed/", "homepage": "https://www.electronicsweekly.com/", "topic": "chips", "weight": 1 },
+  { "id": "ieee-spectrum", "name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/feed.rss", "homepage": "https://spectrum.ieee.org/", "topic": "chips", "mixed": true, "weight": 2, "skip": "^IEEE\\b|\\bSTEM\\b" },
+  { "id": "electronics-weekly", "name": "Electronics Weekly", "url": "https://www.electronicsweekly.com/feed/", "homepage": "https://www.electronicsweekly.com/", "topic": "chips", "mixed": true, "weight": 1 },
   { "id": "semiengineering", "name": "Semiconductor Engineering", "url": "https://semiengineering.com/feed/", "homepage": "https://semiengineering.com/", "topic": "chips", "weight": 1 },
   { "id": "arxiv-ai", "name": "arXiv: AI papers", "url": "https://export.arxiv.org/rss/cs.AI", "homepage": "https://arxiv.org/list/cs.AI/recent", "topic": "ai", "fixed": true, "weight": 0, "enabled": false }
 ]

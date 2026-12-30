@@ -1,13 +1,17 @@
+/** Names that make a story about AI, whoever prints it. */
+const AI_NAMES = /\b(OpenAI|Anthropic|DeepMind|xAI|Mistral|Hugging Face|DeepSeek|ChatGPT|GPT-?\d[\w.]*|Claude|Gemini|Gemma|Llama \d|Grok|Qwen|Copilot|Perplexity|Midjourney)\b/
+
 /** [pattern, weight] pairs. A headline match counts double a summary match. */
 const TOPICS = {
   ai: [[/\bAI\b|\bA\.I\.|artificial intelligence|machine learning|deep learning|neural network/i, 3], [/\b(LLMs?|chatbots?|generative|language models?|AGI|reasoning models?|AI agents?)\b/i, 3],
-    [/\b(OpenAI|Anthropic|DeepMind|xAI|Mistral|Hugging Face|DeepSeek|ChatGPT|GPT-?\d[\w.]*|Claude|Gemini|Gemma|Llama \d|Grok|Qwen|Copilot|Perplexity|Midjourney)\b/, 3]],
+    [AI_NAMES, 3]],
   space: [[/\b(SpaceX|Starship|Starlink|Falcon (9|Heavy)|Blue Origin|Rocket Lab|NASA|ESA|Artemis)\b/, 4], [/\b(rockets?|satellites?|orbit(al|er)?|astronauts?|spacecraft|space station|lunar|moon|mars|asteroid|telescope|solar (flares?|system|storms?|eclipse|wind|probe))\b/i, 3]],
-  ev: [[/(?<!Nikola )\bTesla\b(?! (coils?|valves?))/, 3], [/\b(Cybertruck|Cybercab|Optimus|Rivian|BYD|Waymo|Model [3SXY]|Robotaxis?)\b/i, 3], [/\b(EVs?|electric (cars?|vehicles?|trucks?|bus(es)?)|self-driving|humanoid robots?)\b/i, 3]],
+  ev: [[/(?<!Nikola )\bTesla\b(?! (coils?|valves?))/, 3], [/\b(Cybertruck|Cybercab|Optimus|Rivian|BYD|Waymo|Model [3SXY]|Robotaxis?)\b/i, 3], [/\b(EVs?|electric (cars?|vehicles?|trucks?|bus(es)?)|self-driving|humanoid robots?)\b/i, 3],
+    [/\b(battery[- ](electric|swap\w*)|electric (tugs?|boats?|ferr(y|ies)|ships?|aircraft|locomotives?|SUVs?)|e-bikes?|driverless)\b/i, 3]],
   neuro: [[/\bNeuralink\b/, 6], [/\b(brain[- ](computer|machine)|brain (chips?|implants?)|neural implants?|BCIs?|neurotech\w*|neuroprosthe\w+)\b/i, 5]],
-  energy: [[/\b(solar (cells?|panels?|farms?|power\w*|energy|modules?|plants?|generat\w+|projects?|roofs?)|photovoltaics?|perovskites?|PV)\b/i, 4], [/\b(Megapack|Powerwall|battery storage|energy storage|storage batteries|solid-state batter\w+|sodium-ion|lithium)\b/i, 4], [/\b(solar|wind (power|farms?|turbines?)|renewables?|fusion (reactor|power|energy|plant)s?|geothermal|nuclear (power|reactor|plant)s?)\b/i, 3], [/\b(batter(y|ies)|hydrogen)\b/i, 2]],
-  grid: [[/\b(high-voltage|HVDC|transmission lines?|substations?|switchgear|transformers? (shortage|factory|plant)|power grid|electric(al|ity)? grid|microgrids?|electrical (industry|engineer\w*|equipment)|circuit breakers?)\b/i, 4], [/\b(utilit(y|ies)|grid|electricity|power plants?|interconnection|electrification)\b/i, 2]],
-  chips: [[/\b(semiconductors?|transistors?|chipmak\w+|lithography|wafers?|microcontrollers?|FPGAs?|gallium nitride|silicon carbide|RISC-V|\d+(\.\d+)? ?nm)\b/i, 4], [/\b(TSMC|ASML|Nvidia|NVIDIA|AMD|Intel|Qualcomm|Arm|Micron)\b/, 3], [/\b(chips?|processors?|GPUs?|memory|electronics?|circuits?|sensors?|quantum comput\w+)\b/i, 2]]
+  energy: [[/\b(solar (cells?|panels?|farms?|power\w*|energy|modules?|plants?|generat\w+|projects?|roofs?)|photovoltaics?|perovskites?|PV)\b/i, 4], [/\b(Megapack|Powerwall|battery storage|energy storage|storage batteries|solid-state batter\w+|sodium-ion|lithium)\b/i, 4], [/\b(solar|wind (power|farms?|turbines?)|renewables?|fusion (reactor|power|energy|plant)s?|geothermal|nuclear (power|reactor|plant)s?)\b/i, 3], [/\b(batter(y|ies)(?![- ](electric|swap))|hydrogen|backup power)\b/i, 2]],
+  grid: [[/\b(high-voltage|HVDC|transmission lines?|substations?|switchgear|transformers? (shortage|factory|plant)|power grid|electric(al|ity)? grid|microgrids?|electrical (industry|engineer\w*|equipment)|circuit breakers?)\b/i, 4], [/\b(utilit(y|ies)|grid|electricity|power (plants?|generators?|generation)|generation assets|interconnection|electrification)\b/i, 2]],
+  chips: [[/\b(semiconductors?|transistors?|chipmak\w+|lithography|wafers?|microcontrollers?|FPGAs?|gallium nitride|silicon carbide|RISC-V|\d+(\.\d+)? ?nm)\b/i, 4], [/\b(TSMC|ASML|Nvidia|NVIDIA|AMD|Intel|Qualcomm|Arm|Micron|DRAM|NAND|HBM|ICs?)\b/, 3], [/\b(chips?|chiplets?|fabs?|fabless|neuromorphic|PCBs?|diodes?|capacitors?|amplifiers?|antennas?|processors?|GPUs?|memory|electronics?|circuits?|sensors?|quantum comput\w+)\b/i, 2]]
 }
 
 const COMPANIES = {
@@ -21,7 +25,7 @@ const LAUNCH = /\b(introduc(es?|ing)|(?<!\b(?:at|since|after) )launch(es|ed|ing)
 const MENTIONS_MODEL = new RegExp(MODEL)
 /** "Gemini gets translation" is a launch; "Hebbia gets answers with Gemini" is not, so the model must come first. */
 const MODEL_IMPROVES = new RegExp(String.raw`${MODEL}.{0,40}\b(?:gets?|adds?|upgrades?|updates?)\b`)
-const STARTS_WITH_MODEL = /^(GPT|Claude|Gemini|Gemma|Llama|Grok|Qwen|DeepSeek|Mistral|Kimi|Sora|Veo)[-‑ ][\w. ]{0,14}\d|^GPT[-‑]?\d/
+const STARTS_WITH_MODEL = /^(?!GPT[-‑][\d.]+ models\b)(?:(GPT|Claude|Gemini|Gemma|Llama|Grok|Qwen|DeepSeek|Mistral|Kimi|Sora|Veo)[-‑ ][\w. ]{0,14}\d|GPT[-‑]?\d)/
 const NOT_A_RELEASE = /\b(sued?|sues|lawsuits?|court|probe|bans?|banned|investigat\w+)\b/i
 
 const NOT_NEWS = [/\bgreen deals?\b/i, /\bsave (up to )?[$€£]\d/i, /\d+% (off|discount)\b/i, /\bsponsored\b/i, /\bbest\b.{0,40}\bdeals\b/i, /\b(coupon|promo code|giveaway)\b/i, /^(Ask|Tell|Show|Launch) HN\b/,
@@ -37,7 +41,9 @@ const isRepost = (title, now) => Number(title.match(/\(((?:19|20)\d\d)\)\s*(?:\[
 /** A lab's own blog names a model in the headline when it launches one; elsewhere only a bare name, such as "Qwen 4", means that. */
 const isLaunch = (title, source) => {
   if (NOT_A_RELEASE.test(title)) return false
-  if (/^Introducing\b/.test(title) || MODEL_IMPROVES.test(title)) return true
+  // "Introducing OpenAI for Chile" is a partnership. Hugging Face greets each new open model with "Welcome".
+  if (/^Introducing OpenAI for\b/.test(title)) return false
+  if (/^Introducing\b/.test(title) || (source.fixed && /^Welcome (?!to\b)/.test(title)) || MODEL_IMPROVES.test(title)) return true
   if (LAUNCH.test(title) && (MENTIONS_MODEL.test(title) || (source.fixed && /\bmodels?\b/i.test(title)))) return true
   return STARTS_WITH_MODEL.test(title) && (source.fixed || title.split(/\s+/).length <= 4)
 }
@@ -47,8 +53,13 @@ const subjectOf = (title, summary, source) => {
   const ranked = Object.entries(TOPICS)
     .map(([topic, patterns]) => [topic, 2 * strength(patterns, title) + strength(patterns, summary) + (topic === source.topic ? 2 : 0)])
     .sort((a, b) => b[1] - a[1])
+  const [best, score] = ranked[0]
+  // The trade press mentions AI as a customer or a tool, so there it takes a named lab or model to outweigh the paper's own subject.
+  const own = TOPICS[source.topic]
+  if (best === 'ai' && own && best !== source.topic && !AI_NAMES.test(title) && strength(own, `${title} ${summary}`) > 0) return source.topic
   // A general source must name the subject plainly; one loose word such as "battery" is not enough.
-  return ranked[0][1] >= (source.topic ? 1 : 5) ? ranked[0][0] : null
+  // A mixed source gets 2 for its own topic, so 3 means that at least one word places the story.
+  return score >= (!source.topic ? 5 : source.mixed ? 3 : 1) ? best : null
 }
 
 /** Decides where a story belongs. Returns null for adverts, old reposts and anything off-topic. */
