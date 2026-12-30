@@ -52,10 +52,11 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-un
 .read h3 { font-weight: 450; color: var(--soft); }
 .read .summary, .read .meta span { display: none; }
 .actions { display: flex; flex-direction: column; margin: -8px -10px 0 0; }
-.read .actions { flex-direction: row; }
+.read .actions { flex-direction: row-reverse; }
 .actions button { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border: 0; background: none; color: var(--soft); cursor: pointer; }
 .actions svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.actions button:hover, .actions button[aria-pressed=true] { color: var(--red); }
+.actions button[aria-pressed=true] { color: var(--red); }
+@media (hover: hover) { .actions button:hover { color: var(--red); } }
 .actions button[aria-pressed=true] use[href='#icon-save'] { fill: currentColor; }
 
 /* Notes and the end of the brief */

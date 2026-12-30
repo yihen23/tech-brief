@@ -35,6 +35,14 @@ describe('today’s brief', () => {
     await reader.button('Mark as read: Starship reaches orbit').click()
     await reader.seesTitle('4 stories left')
   })
+  it('keeps the read button in place when pressed, so a double tap never saves by accident', async () => {
+    await reader.open()
+    const check = reader.button('Mark as read: Starship reaches orbit')
+    const place = async () => { const { x } = await check.boundingBox(); return Math.round(x) }
+    const before = await place()
+    await check.click()
+    assert.equal(await place(), before)
+  })
   it('ends clearly, with a way back', async () => {
     await reader.open()
     await reader.button('Mark the rest as read').click()
