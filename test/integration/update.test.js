@@ -13,6 +13,8 @@ const routes = {
   '/hn': (q, r) => r.end(feed('Neuralink shows new implant', 'https://www.paper.example/2')),
   '/launch': (q, r) => r.end(feed('Introducing GPT-6', 'https://lab.example/1')),
   '/customer': (q, r) => r.end(feed('How Brex reviews code with Codex', 'https://lab.example/2')),
+  '/tweet': (q, r) => r.end(`<rss><channel>${['https://x.com/a/1', 'https://mobile.twitter.com/a/2', 'https://old.reddit.com/r/3', 'https://www.youtube.com/watch?v=4']
+    .map((url, i) => `<item><title>SpaceX post number ${i}</title><link>${url}</link></item>`).join('')}</channel></rss>`),
   '/broken': (q, r) => { r.statusCode = 500; r.end() },
   '/missing': (q, r) => { r.statusCode = 404; r.end() },
   '/page': (q, r) => r.end('<html>Are you human?</html>'),
@@ -64,6 +66,10 @@ describe('runUpdate', () => {
     const lab = { topic: 'ai', fixed: true, weight: 1, launchWeight: 3 }
     const data = await runUpdate([source('/launch', lab), source('/customer', lab)], options)
     assert.deepEqual(Object.fromEntries(data.stories.map(s => [s.topic, s.score])), { models: 3, ai: 1 })
+  })
+  it('never links to social media, whatever the source', async () => {
+    const data = await runUpdate([source('/space'), source('/tweet', { via: true })], options)
+    assert.deepEqual(data.stories.map(s => s.url), ['https://news.example/1'])
   })
   it('skips sources that are switched off', async () => {
     const data = await runUpdate([source('/space'), source('/hn', { enabled: false })], options)

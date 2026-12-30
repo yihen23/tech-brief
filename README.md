@@ -11,7 +11,7 @@ A short daily brief of technology news that ends. It collects headlines from off
 - Electrical industry and grid
 - Electronics and chips
 
-There are no accounts, adverts, images, notifications or endless scrolling. Read marks, saved stories and settings stay on your own device.
+There are no accounts, adverts, images, notifications or endless scrolling, and no story links to social media. Read marks, saved stories and settings stay on your own device.
 
 ## Put it online for free
 
@@ -21,7 +21,7 @@ There are no accounts, adverts, images, notifications or endless scrolling. Read
 
 After that it updates every six hours by itself.
 
-**On an iPhone:** open the address in Safari, tap Share, then **Add to Home Screen**.
+**On an iPhone:** open the address in Safari, tap Share, then **Add to Home Screen**. It needs iOS 17.5 or later to look right.
 
 ## Try it on a computer
 
