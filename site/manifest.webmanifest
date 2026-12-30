@@ -1,0 +1,14 @@
+{
+  "name": "Tech Brief",
+  "short_name": "Tech Brief",
+  "description": "A short daily brief of AI, space, energy and electronics news. It ends.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d5dbe0",
+  "theme_color": "#d5dbe0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

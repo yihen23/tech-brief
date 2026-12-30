@@ -6,7 +6,7 @@ import { makeNews } from '../helpers/news.js'
 const reader = useReader()
 
 describe('when things go wrong', () => {
-  it('shows feed text as text, never as reader.page code', async () => {
+  it('shows feed text as text, never as page code', async () => {
     const news = makeNews()
     news.stories[0].title = '<img src=x onerror="window.hacked=1"> GPT-6'
     await reader.open({ news })

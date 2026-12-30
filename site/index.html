@@ -1,1 +1,41 @@
-<!doctype html><html lang="en"><title>Tech Brief</title><p>Not built yet</p></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tech Brief</title>
+<meta name="claude:search" content="A short daily brief of technology news: new AI models, AI, SpaceX and space, Tesla, Neuralink, solar and energy, the electrical industry, and electronics. The reader works down a list that ends, marks stories read, saves some for later, searches the past week and picks topics. Steel-grey panel with a red gauge beside a white list of headlines. Like an RSS reader or news digest.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="A short daily brief of AI, space, energy and electronics news. It ends.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#d5dbe0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#23282d" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Tech Brief">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="icon-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="icon-save" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></symbol>
+</svg>
+<header>
+  <p class="top"><b>Tech Brief</b> <span id="date"></span></p>
+  <h1 id="readout" aria-live="polite">Loading the news</h1>
+  <div id="gauge" aria-hidden="true" hidden></div>
+  <p id="detail"></p>
+  <nav aria-label="Views">
+    <a href="#today">Today</a>
+    <a href="#week">Week</a>
+    <a href="#saved">Saved</a>
+    <a href="#search">Search</a>
+    <a href="#settings">Settings</a>
+  </nav>
+</header>
+<main id="main"></main>
+<noscript><p class="warning">This page needs JavaScript to show the news.</p></noscript>
+</body>
+</html>
