@@ -36,7 +36,9 @@ const headlines = {
     ['Scaling Solar: 4 Major Project Innovations Across the U.S.', 'energy'],
     ['Breaking Performance Barriers With 8th-Generation IGBT Modules', 'chips'],
     ['3-Phase GaN Devices for Humanoid Robots Wrists and Fingers', 'chips'],
-    ['2026 Editorial Standouts: The EEPower Team’s Must-Read Picks', null]
+    ['2026 Editorial Standouts: The EEPower Team’s Must-Read Picks', null],
+    ['Energy on Display: 2027 Tradeshow Previews', null],
+    ['Data Centers and Grid Modernization: Interviewing Experts in 2026', null]
   ],
   'all-about-circuits': [
     ['Nexperia Drops Idle Center Pin in 400 V, 650 V Recovery Rectifiers', 'chips'],

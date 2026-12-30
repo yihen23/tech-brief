@@ -7,7 +7,7 @@ const TOPICS = {
   neuro: [[/\bNeuralink\b/, 6], [/\b(brain[- ](computer|machine)|brain (chips?|implants?)|neural implants?|BCIs?|neurotech\w*|neuroprosthe\w+)\b/i, 5]],
   energy: [[/\b(solar (cells?|panels?|farms?|power\w*|energy|modules?|plants?|generat\w+|projects?|roofs?)|photovoltaics?|perovskites?|PV)\b/i, 4], [/\b(Megapack|Powerwall|battery storage|energy storage|storage batteries|solid-state batter\w+|sodium-ion|lithium)\b/i, 4], [/\b(solar|wind (power|farms?|turbines?)|renewables?|fusion (reactor|power|energy|plant)s?|geothermal|nuclear (power|reactor|plant)s?)\b/i, 3], [/\b(batter(y|ies)|hydrogen)\b/i, 2]],
   grid: [[/\b(high-voltage|HVDC|transmission lines?|substations?|switchgear|transformers? (shortage|factory|plant)|power grid|electric(al|ity)? grid|microgrids?|electrical (industry|engineer\w*|equipment)|circuit breakers?)\b/i, 4], [/\b(utilit(y|ies)|grid|electricity|power plants?|interconnection|electrification)\b/i, 2]],
-  chips: [[/\b(semiconductors?|transistors?|chipmak\w+|lithography|wafers?|microcontrollers?|FPGAs?|gallium nitride|silicon carbide|RISC-V|\d+(\.\d+)? ?nm)\b/i, 4], [/\b(TSMC|ASML|Nvidia|NVIDIA|AMD|Intel|Qualcomm|Arm|Micron)\b/, 3], [/\b(chips?|processors?|GPUs?|memory|electronics?|circuits?|sensors?|quantum comput\w+)\b/i, 2]]
+  chips: [[/\b(semiconductors?|transistors?|chipmak\w+|lithography|wafers?|microcontrollers?|FPGAs?|gallium nitride|silicon carbide|RISC-V|\d+(\.\d+)? ?nm)\b/i, 4], [/\b(SiC|GaN|IGBTs?|MOSFETs?)\b/, 4], [/\b(TSMC|ASML|Nvidia|NVIDIA|AMD|Intel|Qualcomm|Arm|Micron)\b/, 3], [/\b(chips?|processors?|GPUs?|memory|electronics?|circuits?|sensors?|quantum comput\w+)\b/i, 2]]
 }
 
 const COMPANIES = {
