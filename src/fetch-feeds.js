@@ -1,6 +1,6 @@
 import { parseFeed } from './parse-feed.js'
 
-const DEFAULTS = { timeout: 20_000, retryDelay: 3_000, pause: 1_000, maxBytes: 8_000_000 }
+const DEFAULTS = { timeout: 20_000, retryDelay: 5_000, pause: 1_000, maxBytes: 8_000_000 }
 const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; TechBrief/1.0; feed reader)', accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5' }
 const wait = ms => new Promise(done => setTimeout(done, ms))
 
@@ -30,15 +30,18 @@ const request = async (source, { timeout, maxBytes }) => {
   }
 }
 
+/** Tries a site that is down for a moment up to four times. Each wait is three times the last, about a minute in all. */
 export const fetchFeed = async (source, options = {}) => {
   const settings = { ...DEFAULTS, ...options }
-  try {
-    return parseFeed(await request(source, settings))
-  } catch (error) {
-    if (!error.temporary) throw error
-    await wait(settings.retryDelay)
-    return parseFeed(await request(source, settings))
+  for (const factor of [1, 3, 9]) {
+    try {
+      return parseFeed(await request(source, settings))
+    } catch (error) {
+      if (!error.temporary) throw error
+      await wait(settings.retryDelay * factor)
+    }
   }
+  return parseFeed(await request(source, settings))
 }
 
 /** Different sites are read at the same time; feeds from one site are read in turn, to be polite. */

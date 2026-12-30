@@ -14,7 +14,7 @@ try {
   // Written beside the old file and then swapped, so an interrupted run never leaves half a file.
   await writeFile(new URL('news.json.tmp', NEWS), JSON.stringify(news, null, 1) + '\n')
   await rename(new URL('news.json.tmp', NEWS), NEWS)
-  for (const { name, ok, count, error } of news.sources) console.log(ok ? `  ok    ${name}: ${count} items` : `  FAIL  ${name}: ${error}`)
+  for (const { name, ok, count, newest, error } of news.sources) console.log(ok ? `  ok    ${name}: ${count} items, newest ${newest?.slice(0, 10) ?? 'undated'}` : `  FAIL  ${name}: ${error}`)
   console.log(`${news.stories.length} stories from ${news.sources.filter(source => source.ok).length} of ${news.sources.length} sources`)
 } catch (error) {
   console.error(`The news was not updated: ${error.message}. The last good version is still in place.`)

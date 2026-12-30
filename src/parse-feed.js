@@ -29,7 +29,7 @@ const dateOf = entry => {
 const describe = entry => {
   const text = plainText(textOf(entry.description) || textOf(entry.summary) || textOf(entry.encoded) || textOf(entry.content))
   if (text.includes('Comments URL:')) return { summary: '', points: Number(text.match(/Points: (\d+)/)?.[1] ?? 0) }
-  return { summary: shorten(text.replace(/\s*The post .{1,300} appeared first on .*$/, ''), SUMMARY_LENGTH), points: 0 }
+  return { summary: shorten(text.replace(/\s*The post .{1,300} appeared first on .*$|\s*\bmore…$/, ''), SUMMARY_LENGTH), points: 0 }
 }
 
 /** Reads RSS, Atom or RDF. Throws when the text is not a feed, for example a "prove you are human" page. */

@@ -54,6 +54,7 @@ Edit `config/sources.json`. Each source has:
 | `launchWeight` | Weight for new models and features only. The AI labs have 3, so launches rank high and their customer stories don't |
 | `via` | `true` for link collections such as Hacker News, to show the original site's name |
 | `skip` | Headlines to leave out, as a pattern. NASA's leaves out daily photos and award notices |
+| `summary` | `false` to leave summaries out. Google's AI blog sends descriptions of its pictures instead |
 | `enabled` | `false` switches it off |
 
 The arXiv feed is off to begin with: it lists hundreds of papers a day with no sign of which matter.

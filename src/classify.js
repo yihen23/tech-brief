@@ -17,14 +17,17 @@ const COMPANIES = {
 }
 
 const MODEL = String.raw`\b(?:GPT-?\d[\w.]*|ChatGPT|Claude|Gemini|Gemma|Llama|Grok|Mistral|DeepSeek|Qwen|Kimi|Sora|Veo|Codex|Copilot|Midjourney|Stable Diffusion|Perplexity|(?:language|AI|reasoning|video|image|open|voice) models?|AI (?:assistant|agent|feature)s?)\b`
-const LAUNCH = /\b(introduc(es?|ing)|launch(es|ed|ing)?|releas(es?|ed|ing)|unveil(s|ed|ing)?|debuts?|roll(s|ed|ing)? out|now available|(is|are) here|open[- ]sourc(es?|ed|ing)|new features?)\b/i
+const LAUNCH = /\b(introduc(es?|ing)|(?<!\b(?:at|since|after) )launch(es|ed|ing)?|releas(es?|ed|ing)|unveil(s|ed|ing)?|debuts?|roll(s|ed|ing)? out|now available|(is|are) here|open[- ]sourc(es?|ed|ing)|new features?)\b/i
 const MENTIONS_MODEL = new RegExp(MODEL)
 /** "Gemini gets translation" is a launch; "Hebbia gets answers with Gemini" is not, so the model must come first. */
 const MODEL_IMPROVES = new RegExp(String.raw`${MODEL}.{0,40}\b(?:gets?|adds?|upgrades?|updates?)\b`)
 const STARTS_WITH_MODEL = /^(GPT|Claude|Gemini|Gemma|Llama|Grok|Qwen|DeepSeek|Mistral|Kimi|Sora|Veo)[-‑ ][\w. ]{0,14}\d|^GPT[-‑]?\d/
 const NOT_A_RELEASE = /\b(sued?|sues|lawsuits?|court|probe|bans?|banned|investigat\w+)\b/i
 
-const NOT_NEWS = [/\bgreen deals?\b/i, /\bsave (up to )?[$€£]\d/i, /\d+% (off|discount)\b/i, /\bsponsored\b/i, /\bbest\b.{0,40}\bdeals\b/i, /\b(coupon|promo code|giveaway)\b/i, /^(Ask|Tell|Show|Launch) HN\b/]
+const NOT_NEWS = [/\bgreen deals?\b/i, /\bsave (up to )?[$€£]\d/i, /\d+% (off|discount)\b/i, /\bsponsored\b/i, /\bbest\b.{0,40}\bdeals\b/i, /\b(coupon|promo code|giveaway)\b/i, /^(Ask|Tell|Show|Launch) HN\b/,
+  /\([$€£][\d,.]+ off\)/i, /\bup to [$€£][\d,.]+ off\b/i, /\bflash sale\b/i, /[$€£][\d,.]+ (new |all-time |record )?low\b/i,
+  // An outlet writing about its own work.
+  /\bpodcast:/i, /^As it happened:/i, /\b(stories|scoops|videos) we['’]re\b/i, /\bour favou?rite\b/i, /\bguest blogs?\b/i, /\btop (\w+ )?videos\b/i]
 /** Link collections mix news with personal essays and hobby projects, which are what this site is meant to spare the reader. */
 const PERSONAL = /^(Why|How) (I|we|my)\b|^Why\b|\b(I|I['’](m|ve|d|ll)|[Mm]y)\b/
 
