@@ -1,0 +1,20 @@
+{
+  "name": "tech-brief",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A short daily brief of AI, space, energy and electronics news that ends, so you don't need social media to keep up.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.10"
+  },
+  "scripts": {
+    "update": "node scripts/update.js",
+    "start": "node scripts/serve.js",
+    "test": "node --test \"test/unit/*.test.js\" \"test/integration/*.test.js\"",
+    "test:e2e": "node --test \"test/e2e/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/**\" --test-coverage-include=\"site/brief.js\" --test-coverage-include=\"site/store.js\" --test-coverage-lines=80 --test-coverage-branches=80 --test-coverage-functions=80 \"test/unit/*.test.js\" \"test/integration/*.test.js\""
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2"
+  }
+}
