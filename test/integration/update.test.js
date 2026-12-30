@@ -15,6 +15,7 @@ const routes = {
   '/customer': (q, r) => r.end(feed('How Brex reviews code with Codex', 'https://lab.example/2')),
   '/tweet': (q, r) => r.end(`<rss><channel>${['https://x.com/a/1', 'https://mobile.twitter.com/a/2', 'https://old.reddit.com/r/3', 'https://www.youtube.com/watch?v=4']
     .map((url, i) => `<item><title>SpaceX post number ${i}</title><link>${url}</link></item>`).join('')}</channel></rss>`),
+  '/described': (q, r) => r.end('<rss><channel><item><title>Rocket news of the month</title><link>https://news.example/5</link><description>Curved arc on light blue.</description></item></channel></rss>'),
   '/undated': (q, r) => r.end('<rss><channel><item><title>Rocket passes its test</title><link>https://news.example/7</link></item></channel></rss>'),
   '/shaky': (q, r) => { if (hits['/shaky'] < 4) { r.statusCode = 502; return r.end() } r.end(feed('Tesla opens plant', 'https://news.example/6')) },
   '/broken': (q, r) => { r.statusCode = 500; r.end() },
@@ -59,6 +60,12 @@ describe('runUpdate', () => {
     const previous = await runUpdate([source('/space')], options)
     const data = await runUpdate([source('/space', { url: base + '/missing' }), source('/flaky')], { ...options, previous })
     assert.equal(data.stories.length, 2)
+  })
+  it('leaves out summaries from a source that only describes its pictures', async () => {
+    const data = await runUpdate([source('/described', { summary: false })], options)
+    assert.equal(data.stories[0].summary, '')
+    const again = await runUpdate([source('/described', { summary: false })], { ...options, previous: { stories: [{ ...data.stories[0], summary: 'Curved arc on light blue.' }] } })
+    assert.equal(again.stories[0].summary, '')
   })
   it('says when a source has no dated items, so a source that has gone quiet can be noticed', async () => {
     const data = await runUpdate([source('/space'), source('/undated')], options)
