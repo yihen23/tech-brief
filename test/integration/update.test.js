@@ -15,6 +15,8 @@ const routes = {
   '/customer': (q, r) => r.end(feed('How Brex reviews code with Codex', 'https://lab.example/2')),
   '/tweet': (q, r) => r.end(`<rss><channel>${['https://x.com/a/1', 'https://mobile.twitter.com/a/2', 'https://old.reddit.com/r/3', 'https://www.youtube.com/watch?v=4']
     .map((url, i) => `<item><title>SpaceX post number ${i}</title><link>${url}</link></item>`).join('')}</channel></rss>`),
+  '/undated': (q, r) => r.end('<rss><channel><item><title>Rocket passes its test</title><link>https://news.example/7</link></item></channel></rss>'),
+  '/shaky': (q, r) => { if (hits['/shaky'] < 4) { r.statusCode = 502; return r.end() } r.end(feed('Tesla opens plant', 'https://news.example/6')) },
   '/broken': (q, r) => { r.statusCode = 500; r.end() },
   '/missing': (q, r) => { r.statusCode = 404; r.end() },
   '/page': (q, r) => r.end('<html>Are you human?</html>'),
@@ -40,7 +42,7 @@ describe('runUpdate', () => {
     assert.equal(data.generatedAt, now.toISOString())
     assert.equal(data.stories[0].title, 'SpaceX lands Starship booster')
     assert.equal(data.stories[0].publisher, 'space')
-    assert.deepEqual(data.sources, [{ id: 'space', name: 'space', homepage: base, ok: true, count: 1 }])
+    assert.deepEqual(data.sources, [{ id: 'space', name: 'space', homepage: base, ok: true, count: 1, newest: data.stories[0].publishedAt }])
   })
   it('carries on when some sources fail and says which', async () => {
     const data = await runUpdate(['/space', '/missing', '/page', '/slow'].map(p => source(p)), options)
@@ -57,6 +59,16 @@ describe('runUpdate', () => {
     const previous = await runUpdate([source('/space')], options)
     const data = await runUpdate([source('/space', { url: base + '/missing' }), source('/flaky')], { ...options, previous })
     assert.equal(data.stories.length, 2)
+  })
+  it('says when a source has no dated items, so a source that has gone quiet can be noticed', async () => {
+    const data = await runUpdate([source('/space'), source('/undated')], options)
+    assert.equal(data.sources[1].newest, null)
+  })
+  it('applies today’s sorting rules to stories collected earlier', async () => {
+    const { stories: [story], ...rest } = await runUpdate([source('/space')], options)
+    const earlier = [{ ...story, topic: 'ai' }, { ...story, id: 'advert', title: 'Podcast: our year in space', url: 'https://news.example/9' }, { ...story, id: 'gone', title: 'Rocket Lab opens a third pad', publisher: 'no-longer-listed', url: 'https://news.example/8' }]
+    const data = await runUpdate([source('/space')], { ...options, previous: { ...rest, stories: earlier } })
+    assert.deepEqual(data.stories.map(s => [s.id, s.topic]).sort(), [[story.id, 'space'], ['gone', 'space']].sort())
   })
   it('names the original site for stories found through Hacker News', async () => {
     const data = await runUpdate([source('/hn', { via: true, topic: undefined })], options)
@@ -88,9 +100,15 @@ describe('fetchFeed', () => {
     await assert.rejects(fetchFeed(source('/missing'), options))
     assert.equal(hits['/missing'], 1)
   })
-  it('gives up after the second fault', async () => {
+  it('keeps trying a site that is down for a moment, and gives up after the fourth fault', async () => {
+    assert.equal((await fetchFeed(source('/shaky'), options)).length, 1)
     await assert.rejects(fetchFeed(source('/broken'), options), /500/)
-    assert.equal(hits['/broken'], 2)
+    assert.equal(hits['/broken'], 4)
+  })
+  it('waits longer before each new try', async () => {
+    const started = performance.now()
+    await assert.rejects(fetchFeed(source('/broken'), { ...options, retryDelay: 10 }), /500/)
+    assert.ok(performance.now() - started >= 125, 'waits of 10, 30 and 90 milliseconds')
   })
   it('refuses a reply that is far too large', async () => {
     await assert.rejects(fetchFeed(source('/huge'), { ...options, maxBytes: 1000 }), /too large/)

@@ -36,6 +36,11 @@ describe('parseFeed', () => {
     assert.equal(item.summary, 'Hello world')
   })
 
+  it('removes the “more…” link that some sites add to a summary', () => {
+    const [item] = parseFeed(rss('<item><title>T</title><link>https://a.example/1</link><description><![CDATA[<p>It stores its own energy.</p> <a href="#">more…</a>]]></description></item>'))
+    assert.equal(item.summary, 'It stores its own energy.')
+  })
+
   it('shortens long summaries at a word boundary', () => {
     const [item] = parseFeed(rss(`<item><title>T</title><link>https://a.example/1</link><description>${'word '.repeat(200)}</description></item>`))
     assert.ok(item.summary.length <= 221)

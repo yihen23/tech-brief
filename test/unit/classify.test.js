@@ -44,6 +44,27 @@ describe('classify: adverts and old reposts', () => {
   for (const title of ['Green Deals: save $300 on a Tesla charger', 'Get 40% off this solar generator', 'Sponsored: AI for your grid', 'Best AI laptop deals this week', 'Ask HN: Which AI do you use?', 'How Tesla coils work (2014)']) {
     it(`drops “${title}”`, () => assert.equal(classify({ title, summary: '' }, general, now), null))
   }
+  // Real headlines from the first run with every source.
+  const adverts = [
+    'Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more',
+    'EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger',
+    'EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299',
+    'Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027'
+  ]
+  const aboutThemselves = [
+    'Podcast: our predictions in electrification in 2027', 'Wheel-E Podcast: Biggest electric bike-related stories of 2026',
+    'An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026', 'We dug, we pestered, we published: our favorite scoops of 2026',
+    'A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December', 'Semiconductor Engineering’s Top Tech Videos',
+    'As it happened: Third spacewalk to complete repairs to space station cooling system'
+  ]
+  const outlet = { ...general, topic: 'ev' }
+  for (const title of adverts) it(`drops the advert “${title.slice(0, 50)}…”`, () => assert.equal(topicOf(title, outlet), null))
+  for (const title of aboutThemselves) it(`drops an outlet’s post about itself: “${title.slice(0, 50)}…”`, () => assert.equal(topicOf(title, outlet), null))
+  it('keeps price changes and subsidies, which are news', () => {
+    assert.equal(topicOf('China revives EV subsidies of nearly $2,000 and cuts off gas cars', outlet), 'ev')
+    assert.equal(topicOf('Tesla takes $5,000 off the Model Y', outlet), 'ev')
+    assert.equal(topicOf('Live coverage: SpaceX to launch Starship from Texas', outlet), 'space')
+  })
   it('keeps business deals, which are news', () => {
     assert.ok(classify({ title: 'OpenAI signs $10bn chip deal with AMD', summary: '' }, general, now))
   })
@@ -57,6 +78,11 @@ describe('classify: lessons from real feeds', () => {
     assert.equal(topicOf('Claude Opus 5 sabotaged a test project, study says'), 'ai')
     assert.equal(topicOf('GPT-6 beats doctors in diagnosis trial'), 'ai')
     assert.equal(topicOf('Hebbia gets the right answer in 40% fewer steps with GPT-6', lab), 'ai')
+  })
+  it('does not take “at launch” or a withdrawal for a new release', () => {
+    assert.equal(topicOf('Google pulls yet another Pixel AI feature that it hyped at launch'), 'ai')
+    assert.equal(topicOf('Gemini has doubled its users since launch'), 'ai')
+    assert.equal(topicOf('Google launches an AI assistant for engineers'), 'models')
   })
   it('recognises launches that are worded in other ways', () => {
     assert.equal(topicOf('Gemini gets live translation in 40 languages'), 'models')
