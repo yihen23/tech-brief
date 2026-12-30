@@ -59,6 +59,12 @@ describe('buildStories: score', () => {
   })
 })
 
+describe('buildStories: popularity', () => {
+  it('never lets a popular post outrank reporting on votes alone', () => {
+    assert.ok(build([item({ weight: 0, points: 5000 })])[0].score < build([item({ weight: 2 })])[0].score)
+  })
+})
+
 describe('buildStories: over time', () => {
   it('keeps the id of a story seen before, so read marks survive', () => {
     const before = build([item()])

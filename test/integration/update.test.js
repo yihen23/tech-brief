@@ -15,6 +15,7 @@ const routes = {
   '/missing': (q, r) => { r.statusCode = 404; r.end() },
   '/page': (q, r) => r.end('<html>Are you human?</html>'),
   '/slow': () => {},
+  '/sleepy': (q, r) => { if (hits['/sleepy'] > 1) r.end(feed('Tesla opens plant', 'https://news.example/4')) },
   '/huge': (q, r) => r.end('x'.repeat(4000)),
   '/flaky': (q, r) => { if (hits['/flaky'] === 1) { r.statusCode = 503; return r.end() } r.end(feed('Tesla opens plant', 'https://news.example/3')) }
 }
@@ -69,6 +70,7 @@ describe('fetchFeed', () => {
     assert.equal((await fetchFeed(source('/flaky'), options)).length, 1)
     assert.equal(hits['/flaky'], 2)
   })
+  it('tries once more when a site stalls', async () => assert.equal((await fetchFeed(source('/sleepy'), options)).length, 1))
   it('does not repeat a request for a missing page', async () => {
     await assert.rejects(fetchFeed(source('/missing'), options))
     assert.equal(hits['/missing'], 1)

@@ -49,6 +49,26 @@ describe('classify: adverts and old reposts', () => {
   })
 })
 
+describe('classify: lessons from real feeds', () => {
+  const lab = { id: 'o', name: 'OpenAI', topic: 'ai', fixed: true }
+  const links = { id: 'hn', name: 'Hacker News', via: true, topic: 'ai' }
+  it('counts a product that a lab introduces as a release', () => assert.equal(topicOf('Introducing OpenAI Voyager', lab), 'models'))
+  it('does not file laptop battery life under energy', () => assert.equal(topicOf('M4 Max on Linux: up to 2.8× the battery life'), null))
+  it('still recognises short energy and AI headlines from general sources', () => {
+    assert.equal(topicOf('Fusion reactor holds plasma for an hour'), 'energy')
+    assert.equal(topicOf('Hospitals test AI triage'), 'ai')
+  })
+  for (const title of ['Why Claude is a bad idea', 'I’m starting to feel like I need a lawyer to talk to Claude', 'My month with Gemini', 'Show HN: An endless maze for AI agents']) {
+    it(`drops the opinion or hobby post “${title}” from link collections`, () => assert.equal(topicOf(title, links), null))
+  }
+  it('keeps a newspaper’s explainer, even when it starts with “Why”', () => assert.equal(topicOf('Why Tesla is building its own lithium refinery', { ...general, topic: 'ev' }), 'ev'))
+  it('drops headlines that match a source’s own skip rule', () => {
+    const nasa = { id: 'n', name: 'NASA', topic: 'space', fixed: true, skip: '^APOD|Honor Awards' }
+    assert.equal(topicOf('APOD: 2026 December 30 – Geminids', nasa), null)
+    assert.equal(topicOf('Artemis III tanking test explained', nasa), 'space')
+  })
+})
+
 describe('classify: companies', () => {
   it('lists the companies a headline names', () => {
     assert.deepEqual(classify({ title: 'SpaceX launches 23 Starlink satellites', summary: '' }, general).companies, ['SpaceX', 'Starlink'])
