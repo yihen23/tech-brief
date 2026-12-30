@@ -1,0 +1,83 @@
+import { describe, it, before, after, beforeEach } from 'node:test'
+import assert from 'node:assert/strict'
+import http from 'node:http'
+import { runUpdate } from '../../src/update.js'
+import { fetchFeed } from '../../src/fetch-feeds.js'
+
+const now = new Date('2026-12-30T12:00:00Z')
+const feed = (title, link) => `<rss version="2.0"><channel><item><title>${title}</title><link>${link}</link>
+  <pubDate>Wed, 30 Dec 2026 10:00:00 GMT</pubDate><description>Summary</description></item></channel></rss>`
+let server, base, hits
+const routes = {
+  '/space': (q, r) => r.end(feed('SpaceX lands Starship booster', 'https://news.example/1')),
+  '/hn': (q, r) => r.end(feed('Neuralink shows new implant', 'https://www.paper.example/2')),
+  '/broken': (q, r) => { r.statusCode = 500; r.end() },
+  '/missing': (q, r) => { r.statusCode = 404; r.end() },
+  '/page': (q, r) => r.end('<html>Are you human?</html>'),
+  '/slow': () => {},
+  '/huge': (q, r) => r.end('x'.repeat(4000)),
+  '/flaky': (q, r) => { if (hits['/flaky'] === 1) { r.statusCode = 503; return r.end() } r.end(feed('Tesla opens plant', 'https://news.example/3')) }
+}
+before(async () => {
+  server = http.createServer((q, r) => { hits[q.url] = (hits[q.url] ?? 0) + 1; routes[q.url](q, r) })
+  await new Promise(done => server.listen(0, '127.0.0.1', done))
+  base = `http://127.0.0.1:${server.address().port}`
+})
+after(() => { server.closeAllConnections(); server.close() })
+beforeEach(() => { hits = {} })
+
+const source = (path, over = {}) => ({ id: path.slice(1), name: path.slice(1), url: base + path, homepage: base, topic: 'space', weight: 2, ...over })
+const options = { now, previous: null, retryDelay: 1, pause: 0, timeout: 150 }
+
+describe('runUpdate', () => {
+  it('turns feeds into stories with a report for each source', async () => {
+    const data = await runUpdate([source('/space')], options)
+    assert.equal(data.generatedAt, now.toISOString())
+    assert.equal(data.stories[0].title, 'SpaceX lands Starship booster')
+    assert.equal(data.stories[0].publisher, 'space')
+    assert.deepEqual(data.sources, [{ id: 'space', name: 'space', homepage: base, ok: true, count: 1 }])
+  })
+  it('carries on when some sources fail and says which', async () => {
+    const data = await runUpdate(['/space', '/missing', '/page', '/slow'].map(p => source(p)), options)
+    assert.equal(data.stories.length, 1)
+    assert.deepEqual(data.sources.map(s => s.ok), [true, false, false, false])
+    assert.match(data.sources[1].error, /404/)
+    assert.match(data.sources[2].error, /not a news feed/)
+    assert.match(data.sources[3].error, /took too long/)
+  })
+  it('refuses to publish when every source fails, so the last good brief stays up', async () => {
+    await assert.rejects(runUpdate([source('/missing'), source('/page')], options), /No source could be read/)
+  })
+  it('keeps earlier stories from a source that is down now', async () => {
+    const previous = await runUpdate([source('/space')], options)
+    const data = await runUpdate([source('/space', { url: base + '/missing' }), source('/flaky')], { ...options, previous })
+    assert.equal(data.stories.length, 2)
+  })
+  it('names the original site for stories found through Hacker News', async () => {
+    const data = await runUpdate([source('/hn', { via: true, topic: undefined })], options)
+    assert.equal(data.stories[0].publisher, 'paper.example')
+  })
+  it('skips sources that are switched off', async () => {
+    const data = await runUpdate([source('/space'), source('/hn', { enabled: false })], options)
+    assert.equal(data.sources.length, 1)
+    assert.equal(hits['/hn'], undefined)
+  })
+})
+
+describe('fetchFeed', () => {
+  it('tries once more after a temporary fault', async () => {
+    assert.equal((await fetchFeed(source('/flaky'), options)).length, 1)
+    assert.equal(hits['/flaky'], 2)
+  })
+  it('does not repeat a request for a missing page', async () => {
+    await assert.rejects(fetchFeed(source('/missing'), options))
+    assert.equal(hits['/missing'], 1)
+  })
+  it('gives up after the second fault', async () => {
+    await assert.rejects(fetchFeed(source('/broken'), options), /500/)
+    assert.equal(hits['/broken'], 2)
+  })
+  it('refuses a reply that is far too large', async () => {
+    await assert.rejects(fetchFeed(source('/huge'), { ...options, maxBytes: 1000 }), /too large/)
+  })
+})
