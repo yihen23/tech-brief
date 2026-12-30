@@ -16,5 +16,8 @@
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
   }
 }

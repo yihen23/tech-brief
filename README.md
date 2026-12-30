@@ -77,4 +77,9 @@ npm test
 npm run test:coverage
 ```
 
-`npm run test:e2e` drives the page in a real browser and needs [Playwright](https://playwright.dev) installed. What the tests prove is listed in `docs/tdd/first-version.tdd.md`.
+```bash
+npx playwright install --only-shell chromium
+npm run test:e2e
+```
+
+The last pair drives the page in a real browser; the first line downloads that browser and is only needed once. Every automatic update runs these tests too, and publishes nothing if one fails. What the tests prove is listed in `docs/tdd/first-version.tdd.md`.

@@ -32,6 +32,9 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run test:coverage
+      # A failure here ends the run before anything is saved or published, so the last good version stays online.
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm run test:e2e
       - name: Collect the news
         run: npm run update
       # Keeping the news in the repository also stops GitHub from pausing the schedule after 60 quiet days.
