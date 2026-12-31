@@ -21,6 +21,8 @@ describe('pictureOf', () => {
   for (const [what, html] of Object.entries({
     'a stock photo, by file name': img('https://a.example/AdobeStock_282704684.jpeg'),
     'a stock photo, by caption': `<figure>${img('https://a.example/1.jpg')}<figcaption>Photo: Shutterstock</figcaption></figure>`,
+    'a stock photo whose name is wrapped in base64': img(`https://proxy.example/abc/${Buffer.from('gs://storage/GettyImages-2272402520.jpg').toString('base64')}.webp`),
+    'The Verge’s own stock artwork': img('https://a.example/uploads/STK255_Google_Gemini_B.jpg'),
     'a generated picture': `<figure>${img('https://a.example/1.jpg')}<figcaption>AI-generated image</figcaption></figure>`,
     'a drawing': img('https://a.example/1.jpg', 'alt="Stylized rocket"'),
     'an address that is not secure': img('http://a.example/1.jpg'),
