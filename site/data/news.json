@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:12:06.460Z",
+ "generatedAt": "2026-12-31T00:19:41.911Z",
  "sources": [
   {
    "id": "openai",
@@ -170,6 +170,22 @@
    "newest": "2026-12-30T19:01:31.000Z"
   },
   {
+   "id": "td-world",
+   "name": "T&D World",
+   "homepage": "https://www.tdworld.com/",
+   "ok": true,
+   "count": 25,
+   "newest": "2026-12-29T19:49:55.000Z"
+  },
+  {
+   "id": "eepower",
+   "name": "EEPower",
+   "homepage": "https://eepower.com/",
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-30T18:00:00.000Z"
+  },
+  {
    "id": "ieee-spectrum",
    "name": "IEEE Spectrum",
    "homepage": "https://spectrum.ieee.org/",
@@ -181,9 +197,10 @@
    "id": "electronics-weekly",
    "name": "Electronics Weekly",
    "homepage": "https://www.electronicsweekly.com/",
-   "ok": true,
-   "count": 10,
-   "newest": "2026-12-30T14:18:53.000Z"
+   "ok": false,
+   "count": 0,
+   "newest": null,
+   "error": "The site answered with error 403"
   },
   {
    "id": "semiengineering",
@@ -192,9 +209,63 @@
    "ok": true,
    "count": 10,
    "newest": "2026-12-30T08:01:20.000Z"
+  },
+  {
+   "id": "all-about-circuits",
+   "name": "All About Circuits",
+   "homepage": "https://www.allaboutcircuits.com/",
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-30T08:00:00.000Z"
+  },
+  {
+   "id": "edn",
+   "name": "EDN",
+   "homepage": "https://www.edn.com/",
+   "ok": true,
+   "count": 10,
+   "newest": "2026-12-30T17:52:27.000Z"
+  },
+  {
+   "id": "power-electronics-news",
+   "name": "Power Electronics News",
+   "homepage": "https://www.powerelectronicsnews.com/",
+   "ok": true,
+   "count": 10,
+   "newest": "2026-12-30T13:00:00.000Z"
+  },
+  {
+   "id": "embedded",
+   "name": "Embedded.com",
+   "homepage": "https://www.embedded.com/",
+   "ok": true,
+   "count": 10,
+   "newest": "2026-12-30T20:00:00.000Z"
+  },
+  {
+   "id": "cnx-software",
+   "name": "CNX Software",
+   "homepage": "https://www.cnx-software.com/",
+   "ok": true,
+   "count": 32,
+   "newest": "2026-12-31T00:00:50.000Z"
   }
  ],
  "stories": [
+  {
+   "id": "e1a41fab95bf",
+   "title": "CamThink EK410 – A fully integrated ESP32-C61-based 7.09-inch color e-paper display",
+   "url": "https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/",
+   "summary": "CamThink is better known for its NeoEyes Edge AI cameras, but the company has now launched the EK410, a fully integrated 7.09-inch six-color e-paper display that offers WiFi 6 and Bluetooth 5.0 LE connectivity through an…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-31T00:00:50.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
   {
    "id": "5f8f662d8249",
    "title": "China just rolled out a massive 25 MW offshore wind turbine",
@@ -266,6 +337,20 @@
    "score": 2
   },
   {
+   "id": "d593b0ee40af",
+   "title": "SK Hynix Starts Mass Production of 8-High HBM4E Memory",
+   "url": "https://www.embedded.com/sk-hynix-starts-mass-production-of-8-high-hbm4e-memory/",
+   "summary": "SK hynix has completed development of its next-generation HBM4E memory and begun mass production, initially focusing on the 8-High configuration with a 32-GB capacity. The company is aligning its production strategy with…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-30T20:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "f62ea096fad1",
    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
@@ -326,6 +411,76 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "89dafd01ea95",
+   "title": "SK hynix ramps up 32-GB HBM4E production",
+   "url": "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/",
+   "summary": "SK hynix has begun early mass production of a 32-GB 8-high HBM4E stack for AI accelerators and data center GPUs.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T17:52:27.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "4d51d0b1b7c9",
+   "title": "MCUs use layered defenses to protect software",
+   "url": "https://www.edn.com/mcus-use-layered-defenses-to-protect-software/",
+   "summary": "Now entering mass production, Toshiba’s TXZ+ Series M4V Group of standard MCUs enables secure IoT and industrial system design.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T17:51:06.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "b1037f29cee6",
+   "title": "Memory module makes LPDDR RAM pluggable",
+   "url": "https://www.edn.com/memory-module-makes-lpddr-ram-pluggable/",
+   "summary": "Longsys’ LPDIMM is a pluggable LPDDR5/5X memory module in a SODIMM-like form factor for laptops, mini PCs, and edge AI inference devices.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T17:50:25.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "19b4ffe98f78",
+   "title": "Supermicro packs 20 PB of storage into 4U",
+   "url": "https://www.edn.com/supermicro-packs-20-pb-of-storage-into-4u/",
+   "summary": "Supermicro’s all-flash storage server supports up to 160 U.2 NVMe SSDs and 20 PB of raw storage capacity in a compact 4U form factor.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T17:49:27.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "90d332a90e0a",
+   "title": "AI agent automates ZSP DSP code optimization",
+   "url": "https://www.edn.com/ai-agent-automates-zsp-dsp-code-optimization/",
+   "summary": "ZSPAgent, an AI agent from VeriSilicon, automatically generates optimized code for the company’s fifth-generation ZSP DSP IP.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T17:48:31.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "e34ce16def37",
@@ -551,6 +706,20 @@
    "score": 2
   },
   {
+   "id": "a0a28fa920ff",
+   "title": "Is “black pad” syndrome sabotaging your multi-die interconnects?",
+   "url": "https://www.edn.com/is-black-pad-syndrome-sabotaging-your-multi-die-interconnects/",
+   "summary": "Electroless nickel immersion gold (ENIG) finishes for PCBs may be a threat to semiconductor innovation.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T13:35:33.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "88da9cbb2300",
    "title": "Washington’s 2027 Power Agenda: Faster Permits, State Control, and Shorter Lawsuit Windows",
    "url": "https://www.powermag.com/washingtons-2027-power-agenda-faster-permits-state-control-and-shorter-lawsuit-windows/",
@@ -591,6 +760,34 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "6b6c9a6c0031",
+   "title": "Quadruple digital pot control knob resolution",
+   "url": "https://www.edn.com/quadruple-digital-pot-control-knob-resolution/",
+   "summary": "This cute chip compounds the incremental encoder resolution by a 4x factor. Take that, unnatural-feeling pushbuttons!",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-30T13:00:21.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "9ee294fa1ce6",
+   "title": "How AI Is Changing the Economics of Embedded Systems Development in 2027",
+   "url": "https://www.embedded.com/how-ai-is-changing-the-economics-of-embedded-systems-development-in-2027/",
+   "summary": "Dojo Five explores the growing importance of code verification, embedded DevOps, and reusable platforms in reducing costs and accelerating time to market.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-30T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "baf079c85a65",
@@ -751,6 +948,20 @@
    "score": 2
   },
   {
+   "id": "5446c9c74fca",
+   "title": "Firefly Rockchip RK3572 hardware: 38×38 mm SoM with carrier board, and compact Edge AI SBC",
+   "url": "https://www.cnx-software.com/2026/12/30/firefly-rockchip-rk3572-hardware-38x38-mm-som-with-carrier-board-and-compact-edge-ai-sbc/",
+   "summary": "About six months ago, we wrote about the Forlinx FET3572-C, the first SoM and dev board based on the Rockchip RK3572 mid-range HMI SoC, followed by the Mekotronics R52 fanless embedded PC earlier this month. Now, Firefly…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-30T09:29:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "89e32fd1ddc7",
    "title": "Europe’s solar sector faces tougher cyber rules and faster AI attacks",
    "url": "https://www.pv-magazine.com/2026/12/30/europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-attacks/",
@@ -823,6 +1034,20 @@
    "score": 2
   },
   {
+   "id": "bb3781ba3f95",
+   "title": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
+   "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/",
+   "summary": "In February 2026, Olimex introduced the ESP32-P4-PC SBC powered by an ESP32-P4 dual-core RISC-V microcontroller with HDMI video output, Ethernet, four USB 2.0 ports, a 3.5mm audio jack, and more. Basically everything you…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-30T07:37:57.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "e8b4d4e901ca",
    "title": "SpaceX plans 605 satellites for the Moon",
    "url": "https://www.electronicsweekly.com/news/business/spacex-files-for-605-satellites-to-orbit-the-moon-2026-12/",
@@ -891,6 +1116,20 @@
    "companies": [],
    "publisher": "Electronics Weekly",
    "publishedAt": "2026-12-30T06:08:09.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "d367fddb30f6",
+   "title": "Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32S3 platforms",
+   "url": "https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/",
+   "summary": "Oshri Almig’s HaLowRouter is an open-source Wi-Fi HaLow router firmware for the Heltec RC32-68 ESP32-S3 + MM6108 devices, or the Seeed Studio XIAO ESP32S3 board with a compatible Wi-Fi HaLow Module. Two RC32s make a…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-30T04:02:35.000Z",
    "also": [],
    "weight": 1,
    "points": 0,
@@ -1085,6 +1324,34 @@
    "score": 1.1
   },
   {
+   "id": "f5c6deebe23b",
+   "title": "ST Unveils 50-W GaN Flyback Reference Design for LED SMPS",
+   "url": "https://www.embedded.com/st-unveils-50-w-gan-flyback-reference-design-for-led-smps/",
+   "summary": "STMicroelectronics has introduced the EVL101G50FLT, a 50-W LED SMPS reference design built around the HVLED101 flyback controller. The design combines current shaping, GaN switching with lossless current sensing, and a…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-29T20:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "e3b868891851",
+   "title": "National Grid Proposes $423 Million in Upstate New York Grid Investments",
+   "url": "https://www.tdworld.com/reliability-and-resiliency/news/55427522/national-grid-proposes-423-million-in-upstate-new-york-grid-investments",
+   "summary": "Components of the proposal include: Upgrading substations, transmission equipment and poles, and advancing technologies intended to reduce outages and improve restoration times. The investments would also support…",
+   "topic": "grid",
+   "companies": [],
+   "publisher": "T&D World",
+   "publishedAt": "2026-12-29T19:49:55.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
    "id": "b96482e0ce68",
    "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
    "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
@@ -1277,6 +1544,62 @@
    "score": 2
   },
   {
+   "id": "a383a0b27653",
+   "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
+   "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+   "summary": "Hiwonder WonderDuck is a 15-DOF bipedal robot duck based on a Rockchip RK3566 quad-core Cortex-A55 processor and an AT32 microcontroller, designed for reinforcement learning (RL), computer vision, and robotics education…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-29T13:15:44.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "9602624e8f43",
+   "title": "A Medieval Checksum",
+   "url": "https://www.edn.com/a-medieval-checksum/",
+   "summary": "da Vinci's arithmetic checks out...like we had any doubt? This engineer did, or maybe his curiosity just got the better of him.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-29T13:00:03.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "10083cc21443",
+   "title": "Microamp-Hour Positioning: A New Metric for IoT Location",
+   "url": "https://www.embedded.com/microamp-hour-positioning-a-new-metric-for-iot-location/",
+   "summary": "Centimeter-level accuracy receives much of the attention in positioning. Real-time kinematic (RTK) GNSS achieves it by tracking the carrier phase of satellite signals and correcting the result with data from a nearby…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-29T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "eb654abd4c16",
+   "title": "High-Current Motor Drives in Compact Humanoid Joints",
+   "url": "https://www.powerelectronicsnews.com/high-current-motor-drives-in-compact-humanoid-joints/",
+   "summary": "Shrinking inverters doesn’t reduce phase current, so humanoid joint drives must manage concentrated losses and heat.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "publishedAt": "2026-12-29T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "b7b0080ce1f3",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -1309,6 +1632,48 @@
    "score": 1.1
   },
   {
+   "id": "3ce8bd31df72",
+   "title": "Where waveguides and their designs stand in 2026",
+   "url": "https://www.edn.com/where-waveguides-and-their-designs-stand-in-2026/",
+   "summary": "Although less well known than coaxial cables, waveguides are energy-transfer conduits with a long track record and very attractive attributes.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-29T09:08:10.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "7e2872d667d1",
+   "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
+   "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/",
+   "summary": "Near Field Supply’s Logic Boole 16 is a 16-channel USB 3.0 logic analyzer that offers an alternative to solutions like the Sipeed SLogic16U3 and the WeAct V2. It’s a pricier but still affordable USB 3.0 logic analyzer…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-29T08:00:54.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "ecf71468b80c",
+   "title": "Nexperia Drops Idle Center Pin in 400 V, 650 V Recovery Rectifiers",
+   "url": "https://www.allaboutcircuits.com/news/nexperia-drops-idle-center-pin-in-400-v-650-v-recovery-rectifiers/",
+   "summary": "The 48 ultrafast and hyperfast diodes give PFC designers a silicon option between commodity rectifiers and SiC Schottky diodes.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "All About Circuits",
+   "publishedAt": "2026-12-29T08:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "521896937431",
    "title": "Pentagon takes CXMT off military list",
    "url": "https://www.electronicsweekly.com/news/business/pentagon-takes-cxmt-off-military-list-2026-12/",
@@ -1331,6 +1696,20 @@
    "companies": [],
    "publisher": "Electronics Weekly",
    "publishedAt": "2026-12-29T06:11:37.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "f1df08e1f110",
+   "title": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485",
+   "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/",
+   "summary": "Wireless-Tag WT32S31-86S is an 86-type Smart Home control panel based on the new Espressif ESP32-S31 MCU/MPU with a 3.95-inch 480×480 IPS capacitive touchscreen display, WiFi 6, Bluetooth 5.4 LE, and 100Mbps Ethernet…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-29T04:00:44.000Z",
    "also": [],
    "weight": 1,
    "points": 0,
@@ -1379,6 +1758,20 @@
    "weight": 0,
    "points": 1125,
    "score": 1.5
+  },
+  {
+   "id": "6ccc4efb0e84",
+   "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
+   "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/",
+   "summary": "Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-29T00:00:29.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "202eb0c0a8f7",
@@ -1599,6 +1992,22 @@
    "score": 2
   },
   {
+   "id": "b9af3f6f33d9",
+   "title": "Aptiv, Nvidia Expand Collaboration for Physical AI",
+   "url": "https://www.embedded.com/aptiv-nvidia-expand-collaboration-for-physical-ai/",
+   "summary": "Aptiv has expanded its collaboration with Nvidia to support the commercial deployment of physical AI systems, introducing new Wind River Linux board support packages (BSPs) for Nvidia Jetson platforms and a global…",
+   "topic": "chips",
+   "companies": [
+    "Nvidia"
+   ],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-28T20:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "be55ccddc117",
    "title": "The UK’s largest offshore wind turbines just came online",
    "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
@@ -1643,6 +2052,20 @@
    "score": 1
   },
   {
+   "id": "aaf9d755b74a",
+   "title": "DOE Proposes Rule to Address Foreign Threats to Electric Grid",
+   "url": "https://www.tdworld.com/policy/news/55427246/doe-proposes-rule-to-address-foreign-threats-to-electric-grid",
+   "summary": "The proposed rule would establish a risk-based process for identifying and reviewing transactions involving bulk-power system electric equipment manufactured by foreign entities that could pose national security risks…",
+   "topic": "grid",
+   "companies": [],
+   "publisher": "T&D World",
+   "publishedAt": "2026-12-28T18:18:21.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
    "id": "3c8f59e1c681",
    "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
    "url": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
@@ -1655,6 +2078,20 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "3f792ab84bef",
+   "title": "InnoPhase IoT Claims ‘World’s Smallest’ Tri-Band Wi-Fi 7 Connected MCU",
+   "url": "https://www.allaboutcircuits.com/news/innophase-iot-claims-worlds-smallest-tri-band-wi-fi-7-connected-mcu/",
+   "summary": "The new chip family brings together tri-band Wi-Fi 7, Bluetooth 6.3, Thread, Zigbee, Matter, and software GNSS in a package suitable for the battery powered Internet of Things.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "All About Circuits",
+   "publishedAt": "2026-12-28T17:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "26f4b4cb1e6d",
@@ -1822,6 +2259,104 @@
    "score": 2
   },
   {
+   "id": "a6f31f55c320",
+   "title": "Disassembling an SFP module tailored for long haul",
+   "url": "https://www.edn.com/disassembling-a-sfp-module-tailored-for-the-long-haul/",
+   "summary": "Multi-Gbps data transmission as far as 120 km. “Boggles the mind,” so says this engineer. What say the readers?",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "publishedAt": "2026-12-28T13:00:28.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "6673b89954b2",
+   "title": "Renesas Acquires Aras to Connect Design and Manufacturing Data",
+   "url": "https://www.powerelectronicsnews.com/renesas-acquires-aras-to-connect-design-and-manufacturing-data/",
+   "summary": "Renesas plans to acquire Aras for $2.25 billion, expanding its PLM portfolio and connecting design, engineering and manufacturing data.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "publishedAt": "2026-12-28T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "6b2b6b35a7bd",
+   "title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?",
+   "url": "https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/",
+   "summary": "RISC-V MCUs promise greater flexibility and customization for automotive MCUs, but safety-critical applications require more than an open architecture.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-28T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "c7f08db2db27",
+   "title": "Optimizing Power Density and Robustness in a Flying Capacitor Multi-level Converter",
+   "url": "https://www.powerelectronicsnews.com/optimizing-power-density-and-robustness-in-a-flying-capacitor-multi-level-converter/",
+   "summary": "Flying capacitor multilevel converters gain power density through low-voltage GaN switches, active balancing, and sandwich layouts.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "publishedAt": "2026-12-28T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "63c00cc1e21f",
+   "title": "BIOSTAR BIWCL-IHT – An industrial-grade Wildcat Lake thin Mini-ITX motherboard with dual 2.5GbE, six COM ports",
+   "url": "https://www.cnx-software.com/2026/12/28/biostar-biwcl-iht-an-industrial-grade-wildcat-lake-thin-mini-itx-motherboard-with-dual-2-5gbe-six-com-ports/",
+   "summary": "We just wrote about the Congatec conga-PC300 Wildcat Lake pico-ITX SBC, but the Core Series 3 processors are now found in another form factor through the BIOSTAR BIWCL-IHT thin Mini-ITX industrial motherboard, offered…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-28T09:00:23.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "7cb0f9fcae0c",
+   "title": "Nordic’s Smart Modem Modules Bring Cellular to Any Host MCU",
+   "url": "https://www.allaboutcircuits.com/news/nordics-smart-modem-modules-bring-cellular-to-any-host-mcu/",
+   "summary": "The nRF93M1 and nRF91M1 are now in mass production, nine months after their MWC debut.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "All About Circuits",
+   "publishedAt": "2026-12-28T08:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "ba1e03d0766b",
+   "title": "Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)",
+   "url": "https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/",
+   "summary": "Ketibry is a portable accessory for any smartphone that combines a detachable 64-key Bluetooth keyboard with a foldable magnetic aluminum alloy stand, turning an Android smartphone or iPhone into a small, laptop-like…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-28T04:00:29.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "0f1fa84b7a82",
    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
@@ -1852,6 +2387,20 @@
    "weight": 0,
    "points": 156,
    "score": 1.1
+  },
+  {
+   "id": "38cc4370db3e",
+   "title": "Congatec conga-PC300 – A Pico-ITX Wildcat Lake SBC for industrial automation, HMI, and edge computing",
+   "url": "https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/",
+   "summary": "Congatec has introduced the conga-PC300, a Pico-ITX SBC based on Wildcat Lake processors from the five-core Intel Core 3 304 to the six-core Core 7 350, with up to 48GB of onboard LPDDR5X memory and up to 1TB of UFS 3.1…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-28T00:00:50.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "4d1c6e8a2822",
@@ -1936,6 +2485,20 @@
    ],
    "publisher": "Teslarati",
    "publishedAt": "2026-12-27T18:39:05.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "fc2869555f10",
+   "title": "Push-Pull and Full Bridge Transformer Driver EMC Filtering",
+   "url": "https://eepower.com/technical-articles/push-pull-and-full-bridge-transformer-driver-emc-filtering/",
+   "summary": "Push-pull or full bridge topologies are ideal solutions for low power discrete DC-DC power supplies. They just need some EMI filtering in order to meet Class A or Class B emission limits.",
+   "topic": "grid",
+   "companies": [],
+   "publisher": "EEPower",
+   "publishedAt": "2026-12-27T18:00:00.000Z",
    "also": [],
    "weight": 1,
    "points": 0,
@@ -2029,6 +2592,20 @@
    ],
    "publisher": "Teslarati",
    "publishedAt": "2026-12-27T08:23:11.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "10a69eaf0bfd",
+   "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
+   "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+   "summary": "Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPIOs, a native USB-C port, battery voltage monitoring, and…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-27T04:58:37.000Z",
    "also": [],
    "weight": 1,
    "points": 0,
@@ -2157,6 +2734,20 @@
    "score": 2
   },
   {
+   "id": "931524397be5",
+   "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
+   "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+   "summary": "After introducing one of the first ESP32-S31-based display development boards, VIEWE has now launched the DeskNob, a battery-powered programmable rotary knob also based on the Espressif ESP32-S31. It features a 2.1-inch…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-26T04:00:46.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "cc01c77e04ba",
    "title": "2026 was the year AI pace-quitting became a thing",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -2169,6 +2760,48 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "5dd723c92ba1",
+   "title": "Grid of the Future? It’s Child’s Play—and a World Record",
+   "url": "https://eepower.com/news/grid-of-the-future-its-childs-playand-a-world-record/",
+   "summary": "Boston schoolchildren teamed up with GE Vernova engineers to build “The Next Gen Grid” from toys. The nearly half-mile circuit set a Guinness World Record.",
+   "topic": "grid",
+   "companies": [],
+   "publisher": "EEPower",
+   "publishedAt": "2026-12-25T18:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "998362822fbd",
+   "title": "Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC Devices for Higher Efficiency: Power Electronics Week Insights",
+   "url": "https://www.powerelectronicsnews.com/diodes-expands-into-semiconductor-testing-with-elevate-st-on-gan-and-sic-for-800-v-ai-data-centers-semi-superjunction-sic-devices-for-higher-efficiency-power-electronics-week-insights/",
+   "summary": "Here’s a RoundUp of this week’s must-read articles – we’ll delve into the latest developments on Diodes Expands into Semiconductor Testing with ElevATE, ST on GaN and SiC for 800-V AI Data Centers, Semi-Superjunction SiC…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "publishedAt": "2026-12-25T15:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "ecd679d35d88",
+   "title": "Why DC-Link Capacitor Film Is Becoming a Limit in SiC and GaN Converters",
+   "url": "https://www.powerelectronicsnews.com/why-dc-link-capacitor-film-is-becoming-a-limit-in-sic-and-gan-converters/",
+   "summary": "Peak Nano argues that high-voltage SiC and GaN converters strain BOPP DC-link films, favoring nanolayered alternatives.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "f35ba70534db",
@@ -2301,6 +2934,20 @@
    "score": 2
   },
   {
+   "id": "3030234dfc0f",
+   "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
+   "url": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/",
+   "summary": "NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "publishedAt": "2026-12-24T15:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "74049cd3f658",
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
@@ -2374,6 +3021,48 @@
    "score": 2
   },
   {
+   "id": "8651158a19be",
+   "title": "Avalue RIPAC-1039 – An Intel N150 mini POS terminal with dual display, built-in thermal printer",
+   "url": "https://www.cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer/",
+   "summary": "Avalue Technology RIPAC-1039 is a fanless all-in-one mini POS (Point-of-Sale) terminal built around an Intel N150 quad-core “Twin Lake” processor. The system features a 10.1-inch touchscreen, an adjustable 5-inch…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-24T13:00:59.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "93d15094c77b",
+   "title": "Synaptics Launches Ultra-Low-Power Dual-Frequency GNSS IC",
+   "url": "https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/",
+   "summary": "Synaptics Inc. has introduced the SYN4780, a dual-frequency global navigation satellite system (GNSS) IC designed for wearables and other battery-powered devices. Manufactured using a 5-nm process, the device combines L1…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "publishedAt": "2026-12-24T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "da599f7b62ec",
+   "title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
+   "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+   "summary": "Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years. His latest project, called Thames, brings an open-source NPU driver to the 4 TOPS…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-24T10:13:22.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "b061f8be3a7c",
    "title": "AI is giving people an extreme case of future shock",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -2386,6 +3075,20 @@
    "weight": 2,
    "points": 0,
    "score": 2
+  },
+  {
+   "id": "152d67bdb827",
+   "title": "Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system",
+   "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
+   "summary": "Creality sent us a review sample of the Falcon T1C desktop laser engraver featuring dual laser technology: a 15W blue diode laser for cutting and engraving non-metal materials such as wood, paper, leather, and acrylic…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-24T07:50:15.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
   },
   {
    "id": "9cd66c343033",
@@ -2410,6 +3113,20 @@
    "companies": [],
    "publisher": "Energy-Storage.news",
    "publishedAt": "2026-12-24T06:07:40.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "9b7c258fc701",
+   "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
+   "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/",
+   "summary": "Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "publishedAt": "2026-12-24T03:39:49.000Z",
    "also": [],
    "weight": 1,
    "points": 0,
