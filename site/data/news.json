@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:19:41.911Z",
+ "generatedAt": "2026-12-31T00:21:14.140Z",
  "sources": [
   {
    "id": "openai",
@@ -197,10 +197,9 @@
    "id": "electronics-weekly",
    "name": "Electronics Weekly",
    "homepage": "https://www.electronicsweekly.com/",
-   "ok": false,
-   "count": 0,
-   "newest": null,
-   "error": "The site answered with error 403"
+   "ok": true,
+   "count": 10,
+   "newest": "2026-12-30T14:18:53.000Z"
   },
   {
    "id": "semiengineering",
@@ -381,24 +380,6 @@
    "score": 1
   },
   {
-   "id": "4ca3181cd777",
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "summary": "",
-   "topic": "ai",
-   "companies": [
-    "SpaceX",
-    "Anthropic",
-    "xAI"
-   ],
-   "publisher": "nytimes.com",
-   "publishedAt": "2026-12-30T18:09:34.000Z",
-   "also": [],
-   "weight": 0,
-   "points": 417,
-   "score": 1.3
-  },
-  {
    "id": "a373c8473f5c",
    "title": "Ford’s Fiesta ST could make a comeback as an electric hot hatch",
    "url": "https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch/",
@@ -527,7 +508,7 @@
    "score": 1
   },
   {
-   "id": "e5450888c7d9",
+   "id": "4ca3181cd777",
    "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
    "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
    "summary": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train…",
@@ -540,10 +521,15 @@
    ],
    "publisher": "Electrek",
    "publishedAt": "2026-12-30T16:08:42.000Z",
-   "also": [],
+   "also": [
+    {
+     "name": "nytimes.com",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ],
    "weight": 2,
-   "points": 0,
-   "score": 2
+   "points": 417,
+   "score": 5.3
   },
   {
    "id": "7ac42cc48ad8",
@@ -1178,22 +1164,6 @@
    "score": 1
   },
   {
-   "id": "4c4342721f9b",
-   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-   "topic": "ai",
-   "companies": [
-    "Meta"
-   ],
-   "publisher": "TechCrunch",
-   "publishedAt": "2026-12-30T00:02:26.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
    "id": "0a9626b2619c",
    "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
    "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
@@ -1238,34 +1208,25 @@
    "score": 2
   },
   {
-   "id": "6ead18ef7300",
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point…",
+   "id": "4c4342721f9b",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
    "topic": "ai",
    "companies": [
     "Meta"
    ],
-   "publisher": "The Verge",
+   "publisher": "TechCrunch",
    "publishedAt": "2026-12-29T22:44:41.000Z",
-   "also": [],
+   "also": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    }
+   ],
    "weight": 2,
    "points": 0,
-   "score": 2
-  },
-  {
-   "id": "b0534886331a",
-   "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
-   "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
-   "summary": "Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an…",
-   "topic": "grid",
-   "companies": [],
-   "publisher": "POWER Magazine",
-   "publishedAt": "2026-12-29T22:31:39.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
+   "score": 4
   },
   {
    "id": "68f49b134f49",
@@ -1600,22 +1561,6 @@
    "score": 1
   },
   {
-   "id": "b7b0080ce1f3",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "summary": "",
-   "topic": "ai",
-   "companies": [
-    "Anthropic"
-   ],
-   "publisher": "theverge.com",
-   "publishedAt": "2026-12-29T11:12:53.000Z",
-   "also": [],
-   "weight": 0,
-   "points": 661,
-   "score": 1.4
-  },
-  {
    "id": "fb33ed0ed830",
    "title": "Anthropic has lost the plot",
    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
@@ -1932,20 +1877,25 @@
    "score": 1.4
   },
   {
-   "id": "49163ac1425b",
-   "title": "Check if Claude Desktop's hidden device check ran on your computer",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "id": "b7b0080ce1f3",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "summary": "",
    "topic": "ai",
    "companies": [
     "Anthropic"
    ],
-   "publisher": "github.com",
+   "publisher": "theverge.com",
    "publishedAt": "2026-12-28T20:36:56.000Z",
-   "also": [],
+   "also": [
+    {
+     "name": "github.com",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+   ],
    "weight": 0,
    "points": 1150,
-   "score": 1.5
+   "score": 3.5
   },
   {
    "id": "a66954c91b74",
@@ -2052,7 +2002,7 @@
    "score": 1
   },
   {
-   "id": "aaf9d755b74a",
+   "id": "b0534886331a",
    "title": "DOE Proposes Rule to Address Foreign Threats to Electric Grid",
    "url": "https://www.tdworld.com/policy/news/55427246/doe-proposes-rule-to-address-foreign-threats-to-electric-grid",
    "summary": "The proposed rule would establish a risk-based process for identifying and reviewing transactions involving bulk-power system electric equipment manufactured by foreign entities that could pose national security risks…",
@@ -2060,10 +2010,15 @@
    "companies": [],
    "publisher": "T&D World",
    "publishedAt": "2026-12-28T18:18:21.000Z",
-   "also": [],
+   "also": [
+    {
+     "name": "POWER Magazine",
+     "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/"
+    }
+   ],
    "weight": 2,
    "points": 0,
-   "score": 2
+   "score": 4
   },
   {
    "id": "3c8f59e1c681",
@@ -2366,27 +2321,16 @@
     "Anthropic"
    ],
    "publisher": "kotaku.com",
-   "publishedAt": "2026-12-28T01:04:18.000Z",
-   "also": [],
+   "publishedAt": "2026-12-28T00:07:54.000Z",
+   "also": [
+    {
+     "name": "zerohedge.com",
+     "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+    }
+   ],
    "weight": 0,
    "points": 160,
-   "score": 1.1
-  },
-  {
-   "id": "1d59e221e213",
-   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-   "summary": "",
-   "topic": "ai",
-   "companies": [
-    "Anthropic"
-   ],
-   "publisher": "zerohedge.com",
-   "publishedAt": "2026-12-28T00:07:54.000Z",
-   "also": [],
-   "weight": 0,
-   "points": 156,
-   "score": 1.1
+   "score": 3.1
   },
   {
    "id": "38cc4370db3e",
@@ -2557,15 +2501,10 @@
    ],
    "publisher": "Google DeepMind",
    "publishedAt": "2026-12-27T14:50:31.000Z",
-   "also": [
-    {
-     "name": "deepmind.google",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-    }
-   ],
+   "also": [],
    "weight": 1,
    "points": 183,
-   "score": 4.1
+   "score": 2.1
   },
   {
    "id": "b7c0995501a7",
