@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:31:18.863Z",
+ "generatedAt": "2026-12-31T00:07:48.649Z",
  "sources": [
   {
    "id": "openai",
@@ -69,9 +69,10 @@
    "id": "hn-ai",
    "name": "Hacker News: AI",
    "homepage": "https://news.ycombinator.com/",
-   "ok": true,
-   "count": 20,
-   "newest": "2026-12-30T18:09:34.000Z"
+   "ok": false,
+   "count": 0,
+   "newest": null,
+   "error": "The site took too long to answer"
   },
   {
    "id": "hn-companies",
@@ -85,9 +86,10 @@
    "id": "hn-hardware",
    "name": "Hacker News: energy and chips",
    "homepage": "https://news.ycombinator.com/",
-   "ok": true,
-   "count": 20,
-   "newest": "2026-12-29T20:13:52.000Z"
+   "ok": false,
+   "count": 0,
+   "newest": null,
+   "error": "The site answered with error 502"
   },
   {
    "id": "nasa",
@@ -310,7 +312,7 @@
    "publishedAt": "2026-12-30T18:09:34.000Z",
    "also": [],
    "weight": 0,
-   "points": 404,
+   "points": 416,
    "score": 1.3
   },
   {
