@@ -52,6 +52,7 @@ Edit `config/sources.json`. Each source has:
 | `url` | Address of its RSS or Atom feed |
 | `topic` | Topic to use when the headline doesn't settle it. Leave it out for general news sites, and only stories that match a topic are kept |
 | `fixed` | `true` keeps every story in that topic |
+| `mixed` | `true` for a specialist source that also prints other things. A story is dropped when no word places it, instead of falling back to `topic` |
 | `weight` | 0 to 3. Higher ranks higher |
 | `launchWeight` | Weight for new models and features only. The AI labs have 3, so launches rank high and their customer stories don't |
 | `via` | `true` for link collections such as Hacker News, to show the original site's name |
@@ -77,4 +78,9 @@ npm test
 npm run test:coverage
 ```
 
-`npm run test:e2e` drives the page in a real browser and needs [Playwright](https://playwright.dev) installed. What the tests prove is listed in `docs/tdd/first-version.tdd.md`.
+```bash
+npx playwright install --only-shell chromium
+npm run test:e2e
+```
+
+The last pair drives the page in a real browser; the first line downloads that browser and is only needed once. Every automatic update runs these tests too, and publishes nothing if one fails. What the tests prove is listed in `docs/tdd/first-version.tdd.md`.

@@ -107,6 +107,48 @@ describe('classify: lessons from real feeds', () => {
   })
 })
 
+describe('classify: stories found under the wrong topic on 30 December 2026', () => {
+  const powerMag = { id: 'power-mag', name: 'POWER Magazine', topic: 'grid' }
+  const weekly = { id: 'electronics-weekly', name: 'Electronics Weekly', topic: 'chips', mixed: true }
+  const spectrum = { id: 'ieee-spectrum', name: 'IEEE Spectrum', topic: 'chips', mixed: true }
+  const semi = { id: 'semiengineering', name: 'Semiconductor Engineering', topic: 'chips' }
+  const electrek = { id: 'electrek', name: 'Electrek', topic: 'ev' }
+  const cases = [
+    // The trade press writes about its own subject, even when AI is the customer or the tool.
+    [powerMag, 'NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas', 'Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in…', 'grid'],
+    [powerMag, 'AI Changing O&M for Operators of Generation Assets', 'The use of artificial intelligence (AI) is supporting new ways for power generators to identify problems and take a proactive approach to operations and maintenance (O&M).', 'grid'],
+    [weekly, 'Moore Threads presents ICs for AI training and inference', 'Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday.', 'chips'],
+    [spectrum, 'AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause', 'Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs.', 'chips'],
+    [semi, 'Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)', '', 'chips'],
+    [semi, 'Variable-Granularity HBM For More Efficient LLM Decoding (SNU)', '', 'chips'],
+    // Unless the story really is about AI.
+    [weekly, 'Italy passes on AI', 'Italy will not bid for EU funding to build a datacentre because the consortium involved is not convinced there will be enough demand to make it profitable.', 'ai'],
+    [{ id: 'teslarati', name: 'Teslarati', topic: 'ev' }, 'Tesla lost access to Claude after SpaceX used it to train Grok: report', 'Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train…', 'ai'],
+    // Magazines that also print other things: a story needs a word that places it.
+    [weekly, 'Kitchen Costs', 'Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them.', null],
+    [weekly, 'New Year’s Resolutions', 'Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey.', null],
+    [spectrum, 'A Flying Wing Jet Speeds Toward a 2027 First Flight', 'A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert.', null],
+    [weekly, 'Q1 contract price price up 3-8% for DRAM down 3-8% for Flash', '', 'chips'],
+    [weekly, 'Pentagon takes CXMT off military list', 'Yesterday the Pentagon took CXMT, the Chinese DRAM supplier, off its 1260H list of designated military suppliers.', 'chips'],
+    [spectrum, 'Brain-Like Computing Is Coming to Consumers in 2027', 'Neuromorphic computers have so far remained largely in the domain of research.', 'chips'],
+    // A battery that drives something is a vehicle story.
+    [electrek, '300 XCMG autonomous, battery-swapping haul trucks get trucks to work', 'Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes.', 'ev'],
+    [electrek, 'Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery', 'Its 6 MWh battery pack would be impressive in just about anything.', 'ev'],
+    [electrek, 'Give your parents BLUETTI backup power this Christmas – and yourself peace of mind', 'If your parents have ever told you the power’s out and then hung up to save their battery, they gave you a clue.', 'energy']
+  ]
+  for (const [source, title, summary, topic] of cases) it(`${title.slice(0, 60)} → ${topic}`, () => assert.equal(topicOf(title, source, summary), topic))
+})
+
+describe('classify: launches in the labs’ own blogs', () => {
+  const lab = { id: 'l', name: 'Lab', topic: 'ai', fixed: true }
+  for (const title of ['Welcome Qwen 4: Cutting-edge intelligence on-device', 'Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup', 'Introducing GPT‑6.3 Astra', 'The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra']) {
+    it(`“${title}” is a launch`, () => assert.equal(topicOf(title, lab), 'models'))
+  }
+  for (const title of ['GPT-6 models demonstrate intrinsic protein-design capabilities', 'Introducing OpenAI for Chile', 'The latest AI news we announced in December 2026', '60 of our biggest announcements in 2026', 'Dedicated cryptanalysis safeguards for Gemini']) {
+    it(`“${title}” is not`, () => assert.equal(topicOf(title, lab), 'ai'))
+  }
+})
+
 describe('classify: companies', () => {
   it('lists the companies a headline names', () => {
     assert.deepEqual(classify({ title: 'SpaceX launches 23 Starlink satellites', summary: '' }, general).companies, ['SpaceX', 'Starlink'])
