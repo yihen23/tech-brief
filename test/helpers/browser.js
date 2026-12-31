@@ -21,7 +21,7 @@ export const useReader = () => {
     const { defaultBrowserType, ...phone } = devices['iPhone 13']
     const context = reader.context = await browser.newContext({ ...phone, serviceWorkers: 'block', ...options })
     context.setDefaultTimeout(3000)
-    await context.route('https://**', route => route.fulfill({ contentType: 'text/html', body: 'Article' }))
+    await context.route(/^https:/, route => route.fulfill({ contentType: 'text/html', body: 'Article' }))
     if (news) await context.route('**/data/news.json', route => route.fulfill({ json: news }))
     const page = reader.page = await context.newPage()
     reader.errors = []

@@ -35,7 +35,8 @@ after(() => { server.closeAllConnections(); server.close() })
 beforeEach(() => { hits = {} })
 
 const source = (path, over = {}) => ({ id: path.slice(1), name: path.slice(1), url: base + path, homepage: base, topic: 'space', weight: 2, ...over })
-const options = { now, previous: null, retryDelay: 1, pause: 0, timeout: 150 }
+const trusted = [{ host: 'paper.example', name: 'The Paper', kind: 'news' }]
+const options = { now, previous: null, trusted, retryDelay: 1, pause: 0, timeout: 150 }
 
 describe('runUpdate', () => {
   it('turns feeds into stories with a report for each source', async () => {
@@ -73,13 +74,34 @@ describe('runUpdate', () => {
   })
   it('applies today’s sorting rules to stories collected earlier', async () => {
     const { stories: [story], ...rest } = await runUpdate([source('/space')], options)
-    const earlier = [{ ...story, topic: 'ai' }, { ...story, id: 'advert', title: 'Podcast: our year in space', url: 'https://news.example/9' }, { ...story, id: 'gone', title: 'Rocket Lab opens a third pad', publisher: 'no-longer-listed', url: 'https://news.example/8' }]
+    const earlier = [{ ...story, topic: 'ai' }, { ...story, id: 'advert', title: 'Podcast: our year in space', url: 'https://news.example/9' }, { ...story, id: 'gone', title: 'Rocket Lab opens a third pad', publisher: 'no-longer-listed', url: 'https://paper.example/8' }]
     const data = await runUpdate([source('/space')], { ...options, previous: { ...rest, stories: earlier } })
     assert.deepEqual(data.stories.map(s => [s.id, s.topic]).sort(), [[story.id, 'space'], ['gone', 'space']].sort())
   })
-  it('names the original site for stories found through Hacker News', async () => {
+  it('names the original outlet for stories found through Hacker News', async () => {
     const data = await runUpdate([source('/hn', { via: true, topic: undefined })], options)
-    assert.equal(data.stories[0].publisher, 'paper.example')
+    assert.deepEqual([data.stories[0].publisher, data.stories[0].kind], ['The Paper', 'news'])
+  })
+  it('leaves out Hacker News links to a site that is on neither list', async () => {
+    const data = await runUpdate([source('/hn', { via: true, topic: undefined }), source('/space')], { ...options, trusted: [] })
+    assert.deepEqual(data.stories.map(s => s.publisher), ['space'])
+  })
+  it('does not mistake a look-alike address for a trusted one', async () => {
+    const data = await runUpdate([source('/hn', { via: true, topic: undefined }), source('/space')], { ...options, trusted: [{ host: 'aper.example', name: 'A', kind: 'news' }] })
+    assert.deepEqual(data.stories.map(s => s.publisher), ['space'])
+  })
+  it('drops earlier stories and mentions from sites that are on neither list', async () => {
+    const { stories: [story], ...rest } = await runUpdate([source('/space')], options)
+    const also = [{ name: 'The Paper', url: 'https://paper.example/1' }, { name: 'blog.example', url: 'https://blog.example/1' }]
+    const earlier = [{ ...story, also }, { ...story, id: 'blog', title: 'Rocket Lab opens a third pad', publisher: 'blog.example', url: 'https://blog.example/8' }]
+    const data = await runUpdate([source('/space')], { ...options, previous: { ...rest, stories: earlier } })
+    assert.deepEqual(data.stories.map(s => [s.id, s.also.map(o => o.name)]), [[story.id, ['The Paper']]])
+  })
+  it('gives each story its key points and keeps them once it has left the feed', async () => {
+    const first = await runUpdate([source('/space')], options)
+    assert.deepEqual(first.stories[0].brief.points, ['Summary'])
+    const later = await runUpdate([source('/space', { url: `${base}/undated` })], { ...options, previous: first })
+    assert.deepEqual(later.stories.find(s => s.id === first.stories[0].id).brief, first.stories[0].brief)
   })
   it('ranks a lab’s launches high but its other posts, such as customer stories, low', async () => {
     const lab = { topic: 'ai', fixed: true, weight: 1, launchWeight: 3 }

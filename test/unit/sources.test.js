@@ -5,12 +5,21 @@ import { TOPICS } from '../../site/brief.js'
 import { classify } from '../../src/classify.js'
 
 // Guards config/sources.json, the one file a reader is invited to edit by hand.
-const sources = JSON.parse(await readFile(new URL('../../config/sources.json', import.meta.url), 'utf8'))
+const readConfig = async name => JSON.parse(await readFile(new URL(`../../config/${name}.json`, import.meta.url), 'utf8'))
+const [sources, trusted] = [await readConfig('sources'), await readConfig('trusted-sites')]
+const KINDS = ['official', 'news', 'trade', 'research']
 
 it('has a different id for every source', () => assert.equal(new Set(sources.map(s => s.id)).size, sources.length))
 it('covers every topic with at least one specialist source', () => {
   const missing = TOPICS.map(t => t.id).filter(id => id !== 'models' && !sources.some(s => s.topic === id && s.enabled !== false))
   assert.deepEqual(missing, [])
+})
+it('says what kind of outlet every source and trusted site is', () => {
+  for (const { name, kind, via } of [...sources, ...trusted]) assert.ok(via || KINDS.includes(kind), name)
+})
+it('lists trusted sites as bare hosts, each once', () => {
+  for (const { host } of trusted) assert.equal(new URL(`https://${host}`).host, host)
+  assert.equal(new Set(trusted.map(t => t.host)).size, trusted.length)
 })
 for (const source of sources) {
   it(`${source.name} is filled in correctly`, () => {

@@ -13,7 +13,9 @@ A short daily brief of technology news that ends. It collects headlines from off
 - Electrical industry and grid
 - Electronics and chips
 
-There are no accounts, adverts, images, notifications or endless scrolling, and no story links to social media. Read marks, saved stories and settings stay on your own device.
+A headline opens a summary inside the site: a few key points, the report's own picture when there is one, and the source by name with a link to the original.
+
+There are no accounts, adverts, notifications or endless scrolling, and no story links to social media. Read marks, saved stories and settings stay on your own device.
 
 ## Put it online for free
 
@@ -51,11 +53,12 @@ Edit `config/sources.json`. Each source has:
 |---|---|
 | `url` | Address of its RSS or Atom feed |
 | `topic` | Topic to use when the headline doesn't settle it. Leave it out for general news sites, and only stories that match a topic are kept |
+| `kind` | What the summary says about the source: `official` (the organisation itself), `news`, `trade` or `research` |
 | `fixed` | `true` keeps every story in that topic |
 | `mixed` | `true` for a specialist source that also prints other things. A story is dropped when no word places it, instead of falling back to `topic` |
 | `weight` | 0 to 3. Higher ranks higher |
 | `launchWeight` | Weight for new models and features only. The AI labs have 3, so launches rank high and their customer stories don't |
-| `via` | `true` for link collections such as Hacker News, to show the original site's name |
+| `via` | `true` for link collections such as Hacker News, to show the original outlet's name. Only links to a source in this file or a site in `config/trusted-sites.json` are kept |
 | `skip` | Headlines to leave out, as a pattern. NASA's leaves out daily photos and award notices |
 | `summary` | `false` to leave summaries out. Google's AI blog sends descriptions of its pictures instead |
 | `enabled` | `false` switches it off |
@@ -63,6 +66,14 @@ Edit `config/sources.json`. Each source has:
 The arXiv feed is off to begin with: it lists hundreds of papers a day with no sign of which matter.
 
 If a source fails, the rest carry on and Settings shows which one failed. If every source fails, the last good brief stays up.
+
+## How summaries are made
+
+Everything in a summary comes from the feed the outlet sends out. The site never collects the outlet's web pages, because some, such as TechCrunch, forbid that in their terms.
+
+- **Key points** are up to four sentences picked by rules in `src/key-points.js` and shown word for word. No AI writes or rewords them, so they can't say anything the report doesn't. When an outlet sends only an introduction, that is what the summary shows, and it says so.
+- **Pictures** are the first one the outlet sent with the report, loaded from the outlet's own address when a summary is opened. Pictures marked as stock photos, drawings or AI-generated are left out (`src/picture.js`). The marks are in file names, descriptions and captions, so an unmarked one can still slip through.
+- **Sources** are only the outlets in `config/sources.json` and `config/trusted-sites.json`. Hacker News links to any other site, such as personal blogs, are dropped.
 
 ## How stories are chosen
 

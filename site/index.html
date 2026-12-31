@@ -5,7 +5,7 @@
 <title>Tech Brief</title>
 <meta name="claude:search" content="A short daily brief of technology news: new AI models, AI, SpaceX and space, Tesla, Neuralink, solar and energy, the electrical industry, and electronics. The reader works down a list that ends, marks stories read, saves some for later, searches the past week and picks topics. Steel-grey panel with a red gauge beside a white list of headlines. Like an RSS reader or news digest.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="A short daily brief of AI, space, energy and electronics news. It ends.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#d5dbe0" media="(prefers-color-scheme: light)">
@@ -21,6 +21,7 @@
 <svg hidden>
   <symbol id="icon-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
   <symbol id="icon-save" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-4-5 4z"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 </svg>
 <header>
   <p class="top"><b>Tech Brief</b> <span id="date"></span></p>
@@ -36,6 +37,10 @@
   </nav>
 </header>
 <main id="main"></main>
+<dialog id="summary" aria-labelledby="summary-title">
+  <div class="summary-bar"><button type="button" id="summary-save"><svg aria-hidden="true"><use href="#icon-save"/></svg></button><button type="button" id="summary-close" aria-label="Close"><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+  <article id="summary-body"></article>
+</dialog>
 <noscript><p class="warning">This page needs JavaScript to show the news.</p></noscript>
 </body>
 </html>
