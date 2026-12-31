@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:17:14.763Z",
+ "generatedAt": "2026-12-31T01:21:51.003Z",
  "sources": [
   {
    "id": "openai",
@@ -3274,9 +3274,9 @@
    },
    "publishedAt": "2026-12-28T20:36:56.000Z",
    "also": [],
-   "weight": 0,
+   "weight": 2,
    "points": 1150,
-   "score": 1.5
+   "score": 3.5
   },
   {
    "id": "a66954c91b74",
