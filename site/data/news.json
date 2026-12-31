@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:07:48.649Z",
+ "generatedAt": "2026-12-31T00:12:06.460Z",
  "sources": [
   {
    "id": "openai",
@@ -69,10 +69,9 @@
    "id": "hn-ai",
    "name": "Hacker News: AI",
    "homepage": "https://news.ycombinator.com/",
-   "ok": false,
-   "count": 0,
-   "newest": null,
-   "error": "The site took too long to answer"
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-30T18:09:34.000Z"
   },
   {
    "id": "hn-companies",
@@ -86,10 +85,9 @@
    "id": "hn-hardware",
    "name": "Hacker News: energy and chips",
    "homepage": "https://news.ycombinator.com/",
-   "ok": false,
-   "count": 0,
-   "newest": null,
-   "error": "The site answered with error 502"
+   "ok": true,
+   "count": 20,
+   "newest": "2026-12-29T20:13:52.000Z"
   },
   {
    "id": "nasa",
@@ -288,7 +286,7 @@
    "title": "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
    "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
    "summary": "Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in…",
-   "topic": "ai",
+   "topic": "grid",
    "companies": [],
    "publisher": "POWER Magazine",
    "publishedAt": "2026-12-30T19:01:31.000Z",
@@ -312,7 +310,7 @@
    "publishedAt": "2026-12-30T18:09:34.000Z",
    "also": [],
    "weight": 0,
-   "points": 416,
+   "points": 417,
    "score": 1.3
   },
   {
@@ -497,20 +495,6 @@
    "score": 2
   },
   {
-   "id": "7d1544073148",
-   "title": "New Year’s Resolutions",
-   "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/new-years-resolutions-2026-12/",
-   "summary": "Saving more money tops the list of New Year Resolutions for Americans according to a Statista Consumer Survey. Saving more money – at 46% – is closely followed by eating […]",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "Electronics Weekly",
-   "publishedAt": "2026-12-30T14:18:53.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
    "id": "c8e793367fe6",
    "title": "DERs Shaping Future of Critical Grid Infrastructure",
    "url": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/",
@@ -529,7 +513,7 @@
    "title": "AI Changing O&M for Operators of Generation Assets",
    "url": "https://www.powermag.com/ai-changing-om-for-operators-of-generation-assets/",
    "summary": "The use of artificial intelligence (AI) is supporting new ways for power generators to identify problems and take a proactive approach to operations and maintenance (O&M). Technology upgrades in the power",
-   "topic": "ai",
+   "topic": "grid",
    "companies": [],
    "publisher": "POWER Magazine",
    "publishedAt": "2026-12-30T14:11:43.000Z",
@@ -561,20 +545,6 @@
    "companies": [],
    "publisher": "Electrek",
    "publishedAt": "2026-12-30T13:54:50.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "3e6b1d8bc0d5",
-   "title": "Top Tech 2027",
-   "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
-   "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "IEEE Spectrum",
-   "publishedAt": "2026-12-30T13:51:35.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
@@ -873,7 +843,7 @@
    "title": "Moore Threads presents ICs for AI training and inference",
    "url": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
    "summary": "Moore Threads, the Beijing AI fabless startup, presented new AI ICs at MDC 2026 in Beijing on Tuesday. One of the chips – the MTT S6000 for AI model training […]",
-   "topic": "ai",
+   "topic": "chips",
    "companies": [],
    "publisher": "Electronics Weekly",
    "publishedAt": "2026-12-30T06:14:44.000Z",
@@ -931,7 +901,7 @@
    "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
    "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
    "summary": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the…",
-   "topic": "energy",
+   "topic": "ev",
    "companies": [],
    "publisher": "Electrek",
    "publishedAt": "2026-12-30T01:47:41.000Z",
@@ -1005,7 +975,7 @@
    "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
    "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
    "summary": "This article is brought to you by Spotfire. Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but…",
-   "topic": "ai",
+   "topic": "chips",
    "companies": [],
    "publisher": "IEEE Spectrum",
    "publishedAt": "2026-12-29T23:09:36.000Z",
@@ -1291,20 +1261,6 @@
    "score": 2
   },
   {
-   "id": "bc74f7cbfcee",
-   "title": "Kitchen Costs",
-   "url": "https://www.electronicsweekly.com/blogs/mannerisms/consumer/kitchen-costs-2026-12/",
-   "summary": "Over the next 12 months, rising energy prices are seen as the most important external economic factor affecting commercial kitchens. 67% of hotels and restaurants cite them. Inflation and the […]",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "Electronics Weekly",
-   "publishedAt": "2026-12-29T14:20:13.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
    "id": "a21e7a361871",
    "title": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
    "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
@@ -1421,7 +1377,7 @@
    "publishedAt": "2026-12-29T01:18:53.000Z",
    "also": [],
    "weight": 0,
-   "points": 1122,
+   "points": 1125,
    "score": 1.5
   },
   {
@@ -1429,7 +1385,7 @@
    "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
    "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
    "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue…",
-   "topic": "ai",
+   "topic": "chips",
    "companies": [],
    "publisher": "Semiconductor Engineering",
    "publishedAt": "2026-12-28T22:41:38.000Z",
@@ -1443,7 +1399,7 @@
    "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
    "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
    "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this…",
-   "topic": "ai",
+   "topic": "chips",
    "companies": [],
    "publisher": "Semiconductor Engineering",
    "publishedAt": "2026-12-28T22:32:18.000Z",
@@ -1513,7 +1469,7 @@
    "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
    "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
    "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the…",
-   "topic": "ai",
+   "topic": "chips",
    "companies": [
     "Meta"
    ],
@@ -1543,7 +1499,7 @@
    "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
    "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
    "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large…",
-   "topic": "ai",
+   "topic": "chips",
    "companies": [],
    "publisher": "Semiconductor Engineering",
    "publishedAt": "2026-12-28T21:46:35.000Z",
@@ -1825,7 +1781,7 @@
    "title": "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
    "url": "https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/",
    "summary": "Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet…",
-   "topic": "energy",
+   "topic": "ev",
    "companies": [],
    "publisher": "Electrek",
    "publishedAt": "2026-12-28T13:50:22.000Z",
@@ -2028,20 +1984,6 @@
    "score": 2
   },
   {
-   "id": "b1e5c66eea62",
-   "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-   "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-   "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero, a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "IEEE Spectrum",
-   "publishedAt": "2026-12-27T15:00:02.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
    "id": "cf4cc7519daf",
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -2233,7 +2175,7 @@
    "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
    "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
    "summary": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas. more…",
-   "topic": "ev",
+   "topic": "energy",
    "companies": [],
    "publisher": "Electrek",
    "publishedAt": "2026-12-24T23:00:00.000Z",
