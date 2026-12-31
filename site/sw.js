@@ -1,5 +1,5 @@
 // Keeps a copy of the site on the phone, so the last brief opens without a connection.
-const CACHE = 'tech-brief-2'
+const CACHE = 'tech-brief-3'
 const PATIENCE = 5000
 const FILES = ['./', 'app.js', 'brief.js', 'store.js', 'summary.js', 'style.css', 'manifest.webmanifest', 'data/news.json', 'fonts/inter-tight-latin-wght-normal.woff2', 'icons/icon-180.png', 'icons/icon-192.png']
 

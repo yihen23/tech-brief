@@ -72,7 +72,7 @@ If a source fails, the rest carry on and Settings shows which one failed. If eve
 Everything in a summary comes from the feed the outlet sends out. The site never collects the outlet's web pages, because some, such as TechCrunch, forbid that in their terms.
 
 - **Key points** are up to four sentences picked by rules in `src/key-points.js` and shown word for word. No AI writes or rewords them, so they can't say anything the report doesn't. When an outlet sends only an introduction, that is what the summary shows, and it says so.
-- **Pictures** are the first one the outlet sent with the report, loaded from the outlet's own address when a summary is opened. Pictures marked as stock photos, drawings or AI-generated are left out (`src/picture.js`). The marks are in file names, descriptions and captions, so an unmarked one can still slip through.
+- **Pictures** are the first one the outlet sent with the report, loaded from the outlet's own address. A small one stands beside the headline and a large one in the summary, and the outlet isn't told which page asked for it. A story without a picture shows only its text. Pictures marked as stock photos, drawings or AI-generated are left out (`src/picture.js`). The marks are in file names, descriptions and captions, so an unmarked one can still slip through.
 - **Sources** are only the outlets in `config/sources.json` and `config/trusted-sites.json`. Hacker News links to any other site, such as personal blogs, are dropped.
 
 ## How stories are chosen
