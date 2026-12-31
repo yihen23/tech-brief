@@ -45,6 +45,15 @@ const view = () => {
 
 /* Stories */
 
+/** The headline beside it says what the picture is about, so screen readers skip it. A picture that fails gives its place to the text. */
+const thumbnail = story => {
+  const url = story.brief?.picture?.url
+  if (!url) return null
+  const image = el('img', { class: 'thumb', alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: () => image.remove() })
+  image.src = url
+  return image
+}
+
 const storyRow = story => {
   const row = el('article', { class: 'story' })
   const show = () => {
@@ -59,16 +68,29 @@ const storyRow = story => {
 
   row.append(
     el('div', { class: 'text' },
+      el('p', { class: 'outlet' }, story.publisher),
       el('h3', {}, link),
-      story.summary && el('p', { class: 'summary' }, story.summary),
-      el('p', { class: 'meta' }, el('strong', {}, story.publisher), ` ${timeAgo(story.publishedAt)}`,
+      story.summary && el('p', { class: 'summary' }, story.summary)),
+    thumbnail(story) ?? '',
+    el('div', { class: 'foot' },
+      el('p', { class: 'meta' }, timeAgo(story.publishedAt),
         story.also.length > 0 && el('span', {}, 'Also in ', story.also.slice(0, 3).flatMap((outlet, i) => [i ? ', ' : null, outside(outlet.url, outlet.name)]),
-          story.also.length > 3 && ` and ${story.also.length - 3} more`))),
-    el('div', { class: 'actions' }, readButton, saveButton))
+          story.also.length > 3 && ` and ${story.also.length - 3} more`)),
+      el('div', { class: 'actions' }, readButton, saveButton)))
   show()
   return row
 }
-const section = (title, stories) => el('section', {}, el('h2', {}, title), stories.map(storyRow))
+const section = (title, stories) => el('section', { class: 'card' }, el('h2', {}, title), stories.map(storyRow))
+/** Tells the grid how tall each card is, so cards of different lengths stack without gaps between them. */
+const CARD_GAP = 20
+const heights = new ResizeObserver(entries => {
+  for (const { target } of entries) target.style.gridRowEnd = `span ${Math.ceil(target.offsetHeight) + CARD_GAP}`
+})
+const cardGrid = cards => {
+  heights.disconnect()
+  for (const card of cards) heights.observe(card)
+  return el('div', { class: 'cards' }, cards)
+}
 const note = (title, text, ...more) => el('div', { class: 'note' }, el('p', { class: 'note-title' }, title), text && el('p', {}, text), more)
 
 /* Views: each returns what the main column shows */
@@ -80,7 +102,7 @@ const views = {
     const stories = selectBrief(news, store.settings)
     if (!store.settings.topics.length) return [noTopics()]
     if (!stories.length) return [note('Nothing new in the past day', 'The week view still has earlier stories.', el('a', { class: 'button', href: '#week' }, 'Open the week'))]
-    return [...groupByTopic(stories).map(group => section(group.topic.name, group.stories)), el('div', { id: 'end', class: 'note' })]
+    return [cardGrid(groupByTopic(stories).map(group => section(group.topic.name, group.stories))), el('div', { id: 'end', class: 'note' })]
   },
   week() {
     if (!store.settings.topics.length) return [noTopics()]
@@ -116,7 +138,7 @@ const views = {
       el('fieldset', {}, el('legend', {}, 'Topics'), toggles('topics', TOPICS)),
       el('fieldset', { class: 'compact' }, el('legend', {}, 'Companies to put first'), toggles('companies', COMPANIES.map(name => ({ id: name, name })))),
       el('fieldset', {}, el('legend', {}, 'Longest brief'), lengths),
-      el('section', {}, el('h2', {}, 'Where the news comes from'),
+      el('section', { class: 'card' }, el('h2', {}, 'Where the news comes from'),
         el('ul', { class: 'sources' }, news.sources.map(source => el('li', {}, outside(source.homepage, source.name), el('span', { class: source.ok ? '' : 'fault' }, source.ok ? plural(source.count, 'item', 'items') : source.error))))),
       el('p', { class: 'small' }, 'Your settings, read marks and saved stories stay on this device.')
     ]
