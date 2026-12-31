@@ -66,6 +66,8 @@ If a source fails, the rest carry on and Settings shows which one failed. If eve
 
 ## How stories are chosen
 
+Reports from different outlets are joined into one story when they came out within three days of each other and share enough telling words in the headline, summary and address. Rare words count more than common ones, and at least two must say what happened, not just which company or product it is about. Near-identical headlines that name another place, company or number stay separate. When in doubt the reports stay apart, so a repeat can still slip through when two outlets describe an event in quite different words.
+
 A story scores higher when more outlets carry it, when an AI lab announces a launch, and, by a little, when many Hacker News readers voted for it. It also rises when it names a company you follow. Every topic gets up to two places before the rest are filled by score, and no outlet gets more than a fifth of the brief. The topic rules are word lists in `src/classify.js`, so a headline sometimes lands in the wrong topic.
 
 ## Tests

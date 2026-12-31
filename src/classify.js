@@ -20,6 +20,11 @@ const COMPANIES = {
   xAI: /\b(xAI|Grok)\b/, Nvidia: /\bNvidia\b/i, NASA: /\bNASA\b/
 }
 
+const SUBJECTS = [...Object.values(TOPICS).flatMap(patterns => patterns.map(([pattern]) => pattern)), ...Object.values(COMPANIES), /\b(Elon|Musk|data cent(er|re)s?|Vandenberg|Cape Canaveral|Kennedy Space Center)\b/]
+  .map(pattern => new RegExp(pattern.source, 'gi'))
+/** The names and words in a text that only tell which company, product or field it is about, not what happened. */
+export const subjectWordsIn = text => SUBJECTS.flatMap(pattern => text.match(pattern) ?? []).join(' ')
+
 const MODEL = String.raw`\b(?:GPT-?\d[\w.]*|ChatGPT|Claude|Gemini|Gemma|Llama|Grok|Mistral|DeepSeek|Qwen|Kimi|Sora|Veo|Codex|Copilot|Midjourney|Stable Diffusion|Perplexity|(?:language|AI|reasoning|video|image|open|voice) models?|AI (?:assistant|agent|feature)s?)\b`
 const LAUNCH = /\b(introduc(es?|ing)|(?<!\b(?:at|since|after) )launch(es|ed|ing)?|releas(es?|ed|ing)|unveil(s|ed|ing)?|debuts?|roll(s|ed|ing)? out|now available|(is|are) here|open[- ]sourc(es?|ed|ing)|new features?)\b/i
 const MENTIONS_MODEL = new RegExp(MODEL)
