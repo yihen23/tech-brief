@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:25:40.411Z",
+ "generatedAt": "2026-12-31T01:27:07.497Z",
  "sources": [
   {
    "id": "openai",
@@ -197,9 +197,10 @@
    "id": "electronics-weekly",
    "name": "Electronics Weekly",
    "homepage": "https://www.electronicsweekly.com/",
-   "ok": true,
-   "count": 10,
-   "newest": "2026-12-30T14:18:53.000Z"
+   "ok": false,
+   "count": 0,
+   "newest": null,
+   "error": "The site answered with error 403"
   },
   {
    "id": "semiengineering",
@@ -1018,11 +1019,7 @@
      "Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed."
     ],
     "full": true,
-    "picture": {
-     "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "alt": "",
-     "caption": ""
-    },
+    "picture": null,
     "author": "Jess Weatherbed"
    },
    "publishedAt": "2026-12-30T14:28:47.000Z",
@@ -5068,11 +5065,7 @@
      "The largest trade group for investor-owned utilities said it is reviewing the proposal."
     ],
     "full": false,
-    "picture": {
-     "url": "https://imgproxy.divecdn.com/Jzty4be_wn0QCwQKrR33NPAf8d_9uld9-cu-hXVS9xo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcyNDAyNTIwLmpwZw==.webp",
-     "alt": "",
-     "caption": ""
-    },
+    "picture": null,
     "author": "Robert Walton"
    },
    "publishedAt": "2026-12-24T14:52:44.000Z",
