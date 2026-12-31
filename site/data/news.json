@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:44:49.034Z",
+ "generatedAt": "2026-12-31T19:58:40.783Z",
  "sources": [
   {
    "id": "openai",
@@ -31,7 +31,7 @@
    "homepage": "https://huggingface.co/blog",
    "ok": true,
    "count": 100,
-   "newest": "2026-12-21T18:12:39.000Z"
+   "newest": "2026-12-30T00:00:00.000Z"
   },
   {
    "id": "techcrunch-ai",
@@ -39,7 +39,7 @@
    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-30T15:27:00.000Z"
+   "newest": "2026-12-31T19:27:58.000Z"
   },
   {
    "id": "verge",
@@ -47,7 +47,7 @@
    "homepage": "https://www.theverge.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T22:59:07.000Z"
+   "newest": "2026-12-31T19:24:54.000Z"
   },
   {
    "id": "ars",
@@ -55,7 +55,7 @@
    "homepage": "https://arstechnica.com/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-30T21:07:58.000Z"
+   "newest": "2026-12-31T13:00:55.000Z"
   },
   {
    "id": "tech-review",
@@ -63,7 +63,7 @@
    "homepage": "https://www.technologyreview.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T10:00:00.000Z"
+   "newest": "2026-12-31T10:00:00.000Z"
   },
   {
    "id": "hn-ai",
@@ -71,7 +71,7 @@
    "homepage": "https://news.ycombinator.com/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-31T04:22:03.000Z"
+   "newest": "2026-12-31T19:00:34.000Z"
   },
   {
    "id": "hn-companies",
@@ -95,14 +95,14 @@
    "homepage": "https://www.nasa.gov/news/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T05:05:00.000Z"
+   "newest": "2026-12-31T17:00:05.000Z"
   },
   {
    "id": "spacenews",
    "name": "SpaceNews",
    "homepage": "https://spacenews.com/",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "newest": "2026-12-22T17:24:28.000Z"
   },
   {
@@ -119,7 +119,7 @@
    "homepage": "https://www.teslarati.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T00:56:58.000Z"
+   "newest": "2026-12-31T16:52:33.000Z"
   },
   {
    "id": "electrek",
@@ -127,7 +127,7 @@
    "homepage": "https://electrek.co/",
    "ok": true,
    "count": 150,
-   "newest": "2026-12-30T23:13:41.000Z"
+   "newest": "2026-12-31T13:55:47.000Z"
   },
   {
    "id": "sciencedaily-brain",
@@ -143,7 +143,7 @@
    "homepage": "https://www.pv-magazine.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T16:50:00.000Z"
+   "newest": "2026-12-31T13:00:00.000Z"
   },
   {
    "id": "energy-storage",
@@ -183,7 +183,7 @@
    "homepage": "https://eepower.com/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-30T18:00:00.000Z"
+   "newest": "2026-12-31T12:00:00.000Z"
   },
   {
    "id": "ieee-spectrum",
@@ -191,7 +191,7 @@
    "homepage": "https://spectrum.ieee.org/",
    "ok": true,
    "count": 30,
-   "newest": "2026-12-30T15:00:03.000Z"
+   "newest": "2026-12-31T19:00:02.000Z"
   },
   {
    "id": "electronics-weekly",
@@ -199,7 +199,7 @@
    "homepage": "https://www.electronicsweekly.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T01:01:07.000Z"
+   "newest": "2026-12-31T14:11:36.000Z"
   },
   {
    "id": "semiengineering",
@@ -207,7 +207,7 @@
    "homepage": "https://semiengineering.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T08:01:20.000Z"
+   "newest": "2026-12-31T08:01:40.000Z"
   },
   {
    "id": "all-about-circuits",
@@ -215,7 +215,7 @@
    "homepage": "https://www.allaboutcircuits.com/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-30T08:00:00.000Z"
+   "newest": "2026-12-31T08:00:00.000Z"
   },
   {
    "id": "edn",
@@ -223,7 +223,7 @@
    "homepage": "https://www.edn.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T17:52:27.000Z"
+   "newest": "2026-12-31T13:36:54.000Z"
   },
   {
    "id": "power-electronics-news",
@@ -231,7 +231,7 @@
    "homepage": "https://www.powerelectronicsnews.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T13:00:00.000Z"
+   "newest": "2026-12-31T13:00:00.000Z"
   },
   {
    "id": "embedded",
@@ -239,7 +239,7 @@
    "homepage": "https://www.embedded.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T20:00:00.000Z"
+   "newest": "2026-12-31T13:00:00.000Z"
   },
   {
    "id": "cnx-software",
@@ -247,10 +247,786 @@
    "homepage": "https://www.cnx-software.com/",
    "ok": true,
    "count": 32,
-   "newest": "2026-12-31T04:46:11.000Z"
+   "newest": "2026-12-31T09:48:54.000Z"
   }
  ],
  "stories": [
+  {
+   "id": "e383b51e9ebb",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "topic": "ai",
+   "companies": [],
+   "publisher": "TechCrunch",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    ],
+    "full": false,
+    "picture": null,
+    "author": "Connie Loizos"
+   },
+   "publishedAt": "2026-12-31T19:27:58.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "81b294ade6c0",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "topic": "ai",
+   "companies": [],
+   "publisher": "TechCrunch",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    ],
+    "full": false,
+    "picture": null,
+    "author": "Lauren Forristal, TechCrunch Staff"
+   },
+   "publishedAt": "2026-12-31T18:30:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "7ff44323d630",
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights…",
+   "topic": "space",
+   "companies": [
+    "NASA"
+   ],
+   "publisher": "NASA",
+   "kind": "official",
+   "brief": {
+    "points": [
+     "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon.",
+     "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+     "Before sunrise on January 3rd, look southeast for the crescent Moon.",
+     "To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
+     "alt": "Wide-angle night photograph of a bright green-and-white Quadrantid fireball streaking diagonally across a starry sky above snow-dusted scrubland and distant mountains in New Mexico.",
+     "caption": ""
+    },
+    "author": ""
+   },
+   "publishedAt": "2026-12-31T17:00:05.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "04d619b30507",
+   "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+   "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+   "summary": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation.",
+   "topic": "ev",
+   "companies": [
+    "Tesla"
+   ],
+   "publisher": "Teslarati",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Tesla Optimus Gen 3 made its official debut Thursday in a 159 second video showing the humanoid robot handling autonomous tasks without teleoperation.",
+     "Tesla said every clip runs purely on onboard cameras and AI compute, and invited engineers to join the team via @Tesla_Optimus.",
+     "Later clips show two robots lifting and carrying a blue couch across a factory floor, followed by training inside an illuminated Optimus Academy space.",
+     "The video confirms the cleaner exterior first spotted in Tesla app files in September, replacing exposed hardware seen on Optimus Gen 2 in December 2023."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-carrying-couch.jpg",
+     "alt": "Two Tesla Optimus Gen 3 humanoid robots carrying a blue couch across a factory floor",
+     "caption": "Two Tesla Optimus Gen 3 robots carry a blue couch across a factory floor. (Credit: Tesla/X)"
+    },
+    "author": "Gene"
+   },
+   "publishedAt": "2026-12-31T16:52:33.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "f59bcfc63ceb",
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space…",
+   "topic": "space",
+   "companies": [],
+   "publisher": "NASA",
+   "kind": "official",
+   "brief": {
+    "points": [
+     "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
+     "The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+     "alt": "A black and white photo of the Artemis III rocket inside of the Vehicle Assembly Building (VAB) at NASA's Kennedy Space Center. The entrance to the VAB is open. The rocket is in a short stack configuration, meaning it only includes the orange core stage and the white solid rocket boosters on either side.",
+     "caption": ""
+    },
+    "author": "HQ Web Team"
+   },
+   "publishedAt": "2026-12-31T15:38:20.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "254fef93cedb",
+   "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+   "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+   "summary": "Electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testing just about anything with an electric motor and a battery, I get to ride and drive some pretty…",
+   "topic": "ev",
+   "companies": [],
+   "publisher": "Electrek",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Electric vehicles extend so far beyond just electric cars.",
+     "As someone who has become known around the internet for testing just about anything with an electric motor and a battery, I get to ride and drive some pretty interesting vehicles.",
+     "And while e-bikes make up a large portion of my testing each year, it’s often the stuff that falls somewhere outside the traditional e-bike category that makes for some of the most memorable experiences."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/2026-wildest-videos-lead.jpg?quality=82&strip=all&w=1600",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Micah Toll"
+   },
+   "publishedAt": "2026-12-31T13:55:47.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "51d8d7bca11e",
+   "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+   "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+   "summary": "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and their switch to EV is saving them nearly €20 for every 100 km driven.",
+   "topic": "ev",
+   "companies": [],
+   "publisher": "Electrek",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros 600 electric trucks: and their switch to EV is saving them nearly €20 for every 100 km driven."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/ditching-diesel.jpg?quality=82&strip=all&w=1408",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Jo Borrás"
+   },
+   "publishedAt": "2026-12-31T13:52:56.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "4d6fb7f02982",
+   "title": "High-stakes electronics behind commercial aircraft squib firing circuits",
+   "url": "https://www.edn.com/high-stakes-electronics-behind-commercial-aircraft-squib-firing-circuits/",
+   "summary": "Aircraft squib reliability depends on controlled firing circuits, application-specific qualification, and traceable components.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Commercial aircraft squib-firing circuits present a demanding engineering brief to preserve electrical isolation until an authorized command initiates deployment within the specified response window.",
+     "Manufacturers qualifying the firing loop and supply chain teams sourcing cutter cartridges for commercial aircraft share those priorities.",
+     "Finding the best value cutter cartridges for commercial aircraft requires considering the continued airworthiness, shifting attention from a cartridge’s deployment function to its condition and remaining life.",
+     "When qualifying cutter cartridges for commercial aircraft, manufacturers should consider those trade-offs without treating them as substitutes for application approval."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.edn.com/wp-content/uploads/Hero-image-aerospace.jpg?fit=1170%2C780",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Majeed Ahmad"
+   },
+   "publishedAt": "2026-12-31T13:36:54.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "9cb2c61dc36f",
+   "title": "2027: Will AI’s deception endgame be a “meatbag” Armageddon?",
+   "url": "https://www.edn.com/2027-will-ais-deception-endgame-be-a-meatbag-armageddon/",
+   "summary": "Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "EDN",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Read on for this intrepid engineer’s latest set of predictions for the year(s) to come, many (but not all) of which involve AI.",
+     "At least until CES starts in a week, that is, at which time today’s 2027 forecast will hopefully not be scrambled too badly as a result by the announcements made there!",
+     "Last month’s mid-Presidential term elections in the United States resulted in a wholesale shift of political power from the Republican to Democratic Party, all the way from the national to the local level and including not only both branches of Congress but also a suite of state Governor’s mansions.",
+     "One likely upside of these slowdowns, along with a broader cloud-to-edge inference migration, is the potential for redirection of at least some the semiconductor capacity currently allocated there back to traditional applications such as computers, smartphones, tablets and a host of other widgets."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.edn.com/wp-content/uploads/Bender_Rodriguez.png?fit=264%2C384",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Brian Dipert"
+   },
+   "publishedAt": "2026-12-31T13:00:53.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "2cd9b6915121",
+   "title": "Wide Bandgap Monthly Insights – December 2026",
+   "url": "https://www.powerelectronicsnews.com/wide-bandgap-monthly-insights-december-2026/",
+   "summary": "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials!",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Power Electronics News",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Here’s a RoundUp of this month’s must-read news about silicon carbide (SiC), gallium nitride (GaN), and Wide Bandgap Materials!",
+     "NoMIS Power Corporation, a frontrunner in cutting-edge Silicon Carbide (SiC) power semiconductor technology, announced it received an accolade from PowerAmerica, a U.S. Department of Energy Manufacturing USA Institute, to advance 6.5 kV SiC MOSFETs and Junction Barrier Schottky FETs (JBSFETs) to production readiness.",
+     "At PCIM Europe 2026, USI unveiled a power packaging architecture with embedded chips that integrates wide-bandgap semiconductor components, ceramic insulation technologies, and wire-bondless interconnects into conventional power packages.",
+     "By incorporating SiC and/or GaN bare dies into a tightly controlled molded framework before module assembly, USI develops a highly integrated power unit that combines electrical connectivity, mechanical protection, dimensional consistency, and thermal management in a compact design."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.powerelectronicsnews.com/wp-content/uploads/sites/3/2024/04/Weekly_SiC_GaN_WBG.jpg?fit=1000%2C667",
+     "alt": "Wide Bandgap Monthly Insights",
+     "caption": ""
+    },
+    "author": "Christa Paul"
+   },
+   "publishedAt": "2026-12-31T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "891013cc4dc7",
+   "title": "Embedded.com: Top 10 Products of 2026",
+   "url": "https://www.embedded.com/embedded-com-top-10-products-of-2026/",
+   "summary": "The top 10 products highlight AI's role in hardware and software development and the need to reduce development complexity in embedded systems.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Embedded.com's top 10 products in 2026 indicates the growing importance of AI's role on hardware and software development and the need to reduce development complexity in embedded systems.",
+     "The VectorBlox 3.0 SDK integrates with the CoreVectorBlox IP and provides a unified toolchain for optimizing, compiling, and deploying neural network models on PolarFire FPGA and SoC platforms, helping engineers accelerate FPGA-based AI implementation while reducing design complexity and shortening development time.",
+     "Three other top products also highlight how AI is driving innovation from development tools and memory architectures to specialized processors.",
+     "The top 10 products are based on the highest page views in 2026, solely looking at new product introductions launched during the year."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Ginaroos"
+   },
+   "publishedAt": "2026-12-31T13:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "a071f493f9a7",
+   "title": "Italian capacity market winners detail awards ahead of Terna report",
+   "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+   "summary": "Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners.",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Spanish developer Zelestra and Italian energy company Edison said they have won storage contracts in Italy’s 2028 capacity market auction, held by grid operator Terna on Dec. 21 and 22.",
+     "Zelestra said it secured 15-year contracts for more than 1 GW/4 GWh of battery energy storage capacity across five projects.",
+     "GreenGo said it won three standalone battery energy storage systems in the main auction, with a combined nominal capacity of 219.5 MW.",
+     "Terna said on Dec. 22 that the auction awarded 44 GW in total, including 6.4 GW of new authorized capacity."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Brian Publicover"
+   },
+   "publishedAt": "2026-12-31T13:00:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "38c939bd819d",
+   "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+   "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+   "summary": "If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was entirely down to sluggish EV demand. There’s just one problem with that: the plants Stellantis will have…",
+   "topic": "ev",
+   "companies": [],
+   "publisher": "Electrek",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was entirely down to sluggish EV demand.",
+     "There’s just one problem with that: the plants Stellantis will have idled for weeks don’t just build EVs.",
+     "They build gas- and diesel-powered cars, trucks, and SUVs, too.",
+     "And nobody is buying those, either."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Windsor_Assembly_Plant_1.jpg?quality=82&strip=all&w=1600",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Jo Borrás"
+   },
+   "publishedAt": "2026-12-31T12:47:08.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "eb6765e40416",
+   "title": "Swiss energy communities could unlock 650 MW of additional solar",
+   "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+   "summary": "Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that electricity sharing…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Researchers from the University of Applied Sciences and Arts of Southern Switzerland (SUPSI) and ETH Zurich have investigated how renewable energy communities could influence residential photovoltaic deployment across Switzerland.",
+     "The study, “ Energy communities foster solar energy diffusion and distributive justice: Insights from a System Dynamics transition model, ” was published in Energy Research & Social Science.",
+     "Compared with a scenario without energy communities, the model estimated approximately 26,000 additional photovoltaic installations and 650 MW of extra capacity by 2050.",
+     "The researchers also examined virtual energy communities (VECs), introduced in Switzerland in 2025, which allow neighboring buildings to share electricity without requiring a single physical connection point."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Emiliano Bellini"
+   },
+   "publishedAt": "2026-12-31T12:30:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "15c5db0706a0",
+   "title": "2026 Research in Review: Reporting on the Edge of Discovery",
+   "url": "https://eepower.com/news/2026-research-in-review-reporting-on-the-edge-of-discovery/",
+   "summary": "This year, our writers brought us research on improving batteries, electric vehicles, grid modernization, renewable energy, nuclear fusion, and much more.",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "EEPower",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "This year, our writers brought us research on improving batteries, electric vehicles, grid modernization, renewable energy, nuclear fusion, and much more."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://eepower.com/uploads/thumbnails/2026_research_could_lead_to_breakthroughs_in_energy_generation_and_power_efficiency.jpg",
+     "alt": "",
+     "caption": ""
+    },
+    "author": ""
+   },
+   "publishedAt": "2026-12-31T12:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "271db8855a87",
+   "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+   "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+   "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Italy’s solar market regained momentum in 2026, driven by larger photovoltaic projects, renewed government support and rapidly expanding battery storage.",
+     "According to industry association Italia Solare, commercial and industrial installations grew 19% year on year during the first 10 months, while utility-scale additions increased 35%.",
+     "Figures from grid operator Terna showed that Italy added approximately 6.4 GW of photovoltaic capacity in 2025, bringing cumulative installations to 43.5 GW.",
+     "The market remained below its 2024 installation peak, but industry representatives expected renewed growth in 2026 and 2027, supported by renewable energy auctions and a growing utility-scale pipeline."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Emiliano Bellini"
+   },
+   "publishedAt": "2026-12-31T12:00:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "45db01c2462a",
+   "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+   "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+   "summary": "Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show.",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Iron-air batteries, which store energy for up to 100 hours, moved from pilots to gigawatt-hour agreements in 2026, led by Form Energy in the United States and Ore Energy in Europe.",
+     "In March, Form Energy and FuturEnergy Ireland, a joint venture of ESB and Coillte, also announced a 10 MW/1 GWh iron-air project in Ireland due online in 2029.",
+     "The Amsterdam-based company signed an agreement in June with Budget Thuis, which it described as one of the largest Dutch energy suppliers, to deploy up to 1 GWh of iron-air storage in the Netherlands.",
+     "Ore called the agreement the first of its kind between an iron-air provider and a European energy supplier."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Brian Publicover"
+   },
+   "publishedAt": "2026-12-31T11:15:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "e0ef4af2c139",
+   "title": "Waaree expands solar glass supply with new manufacturing venture in India",
+   "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+   "summary": "Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production.",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Waaree Energies’ board of directors has approved a joint venture with Vishakha Renewables to establish and operate a solar glass manufacturing facility in India with a production capacity of 900 metric tons per day (tpd).",
+     "The proposed joint venture facility is expected to provide Waaree with a committed solar glass supply sufficient to support 6 GW of solar module manufacturing capacity annually.",
+     "Under the proposed arrangement, Waaree Energies will hold a 26% equity stake in the joint venture company, while Vishakha Renewables will own the remaining 74%.",
+     "The board also approved the sale of Waaree Energies’ 49% equity stake in Waasang Solar One Private Limited, a step-down subsidiary, to Waaree Renewable Technologies."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Brian Publicover"
+   },
+   "publishedAt": "2026-12-31T10:45:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "c6d64feee986",
+   "title": "South Korea designates 14 microgrid zones, four with flow batteries",
+   "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+   "summary": "The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "South Korea’s Ministry of Climate, Energy and Environment (MCEE) said that it has designated 14 areas in eight provinces and cities as community microgrid-type distributed energy zones, each pairing solar generation with energy storage.",
+     "The zones are led by local governments and residents and aim to produce and supply at least 70% of local power demand within the zone.",
+     "Under the zone rules, distributed energy operators can sell power directly to consumers, which the ministry said would let residents and businesses buy clean electricity at lower prices than Korea Electric Power Corp. (Kepco) tariffs.",
+     "Four list flow batteries as the storage technology: an apartment complex in Jocheon-eup, a village in Gangjeong and an industrial park in Gujwa-eup, all on Jeju Island, and three villages in Napo-myeon, Gunsan."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Brian Publicover"
+   },
+   "publishedAt": "2026-12-31T10:00:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "5122b1bd63ea",
+   "title": "Year 2026 in review, CNX Software stats, and what to expect in 2027",
+   "url": "https://www.cnx-software.com/2026/12/31/year-2026-in-review-cnx-software-stats-and-what-to-expect-in-2027/",
+   "summary": "Last day of 2026 and last post of the year on CNX Software. It’s time to look back at key developments and notable products launched in 2026, share some CNX Software website traffic statistics, and look ahead to 2027…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Last day of 2026 and last post of the year on CNX Software.",
+     "Year 2026 in Review When I published the year 2025 in review post, I wrote: “I don’t think it’s a good time for the Raspberry Pi 6, especially with the high RAM prices expected to linger for the rest of the year”."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/CNX-Software-Happy-New-Year-2027-720x444.jpg",
+     "alt": "CNX Software Happy New Year 2027",
+     "caption": ""
+    },
+    "author": "Jean-Luc Aufranc (CNXSoft)"
+   },
+   "publishedAt": "2026-12-31T09:48:54.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "e03dabf73cf3",
+   "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+   "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+   "summary": "Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a system in Doha, the approach…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "A research team at Qatar’s Hamad Bin Khalifa University (HBKU) has developed a methodology to improve the accuracy of solar energy yield estimates in desert climates.",
+     "The approach uses retrospective simulations to systematically evaluate irradiance transposition models, thermal configurations, module degradation, and time-dependent soiling losses, providing practical guidance for PV performance modelers and plant operators in arid regions.",
+     "The methodology combines irradiance and temperature modeling with site-specific estimates of soiling and module degradation to improve PV energy yield assessments.",
+     "The researchers first evaluated existing irradiance transposition and thermal models to identify suitable simulation configurations for desert conditions."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Lior Kahana"
+   },
+   "publishedAt": "2026-12-31T09:45:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "65014a2f6536",
+   "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+   "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+   "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Spain’s solar market reached a turning point in 2026 as rapid photovoltaic expansion collided with falling electricity prices, growing curtailment and insufficient storage capacity.",
+     "By early December 2026, Spain had recorded more than 1,000 hours of zero or negative prices, with solar capture prices falling well below average wholesale electricity prices.",
+     "Prices for operational photovoltaic assets stabilized at approximately €596,000/MW after declining by around 50% over two years, while standalone solar PPA prices fell to €30.93/MWh in the third quarter.",
+     "Spain allocated more than €818 million to energy storage projects totaling 2.2 GW/9.4 GWh, introduced a capacity market framework and increased planned electricity grid investment through 2030 to more than €17 billion."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Emiliano Bellini"
+   },
+   "publishedAt": "2026-12-31T08:00:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "b3fbfa6e9781",
+   "title": "Your Top Research Stories of 2026: Heart Monitors, Chip Stacking, and More",
+   "url": "https://www.allaboutcircuits.com/news/your-top-research-stories-of-2026-heart-monitors-chip-stacking-and-more/",
+   "summary": "Take a look back at the most compelling research news we covered on All About Circuits throughout 2026.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "All About Circuits",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Take a look back at the most compelling research news we covered on All About Circuits throughout 2026."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://www.allaboutcircuits.com/uploads/thumbnails/Jeff_AAC_2026_Top_Research_THUMB.jpeg",
+     "alt": "",
+     "caption": ""
+    },
+    "author": ""
+   },
+   "publishedAt": "2026-12-31T08:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "b70b5f85b84e",
+   "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+   "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+   "summary": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "China exported just 15 silicon crystal pullers to the United States in the 18 months through June 2026.",
+     "SemiAnalysis reported on Dec. 17 that China shipped 2,102 pullers worth $624 million to the US market from July through October.",
+     "Assuming 76 pullers per gigawatt, SemiAnalysis now estimates the machines could support 30 GW of annual ingot capacity, up from 28 GW.",
+     "From July through October, China shipped 86 ingot squaring and grinding machines and 507 wire saws to the US, but no semiconductor wafer polishers."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.pv-magazine.com/wp-content/uploads/2026/12/China_Crystal_Puller_Exports_by_Exporter_Provinces-1024x578.jpg",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Vincent Shaw"
+   },
+   "publishedAt": "2026-12-31T07:30:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "02318823dedf",
+   "title": "Electronics figures in New Year Honours",
+   "url": "https://www.electronicsweekly.com/news/business/electronics-figures-in-new-year-honours-2026-12/",
+   "summary": "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […]",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Electronics Weekly",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "The New Years Honours List includes a number of people from the electronics industry including: Professor Qammer Abbasi (OBE): Professor at the University of Glasgow, honoured for services to communication […]"
+    ],
+    "full": false,
+    "picture": null,
+    "author": "David Manners"
+   },
+   "publishedAt": "2026-12-31T06:48:08.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "6e84400f12a1",
+   "title": "Intel said to be looking at buying CPU startup Rosaic Labs",
+   "url": "https://www.electronicsweekly.com/news/business/intel-said-to-be-looking-at-buying-cpu-startup-rosaic-2026-12/",
+   "summary": "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information. Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan. […]",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Electronics Weekly",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Six month-old Rosaic Labs is said to be in the acquisition sights of Intel, reports The Information.",
+     "Its CEO is Amarjit Gill who has co-invested with Intel CEO Lip-Bu Tan."
+    ],
+    "full": false,
+    "picture": null,
+    "author": "David Manners"
+   },
+   "publishedAt": "2026-12-31T06:16:13.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "1083b5ef9c1a",
+   "title": "Huawei revenues hit $150bn",
+   "url": "https://www.electronicsweekly.com/news/business/huawei-revenues-hit-150bn-2026-12/",
+   "summary": "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […]",
+   "topic": "ai",
+   "companies": [],
+   "publisher": "Electronics Weekly",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Huawei had sales of $150 billion in 2026 and is “off to a good start” on AI, according to Rotating Chairman Eric Xu (pictured), “Geopolitical uncertainty will keep the supply […]"
+    ],
+    "full": false,
+    "picture": null,
+    "author": "David Manners"
+   },
+   "publishedAt": "2026-12-31T06:14:15.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "a9a22da4a0be",
+   "title": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "url": "https://www.electronicsweekly.com/news/business/tsmc-bags-up-9-of-every-10-of-2026-foundry-market-growth-2026-12/",
+   "summary": "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […]",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Electronics Weekly",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Of every $10 added to Q4 foundry market sales, this year, almost $9 will go to TSMC, says Counterpoint Research. 2026 foundry sales are estimated at $236 billion and TSMC’s […]"
+    ],
+    "full": false,
+    "picture": null,
+    "author": "David Manners"
+   },
+   "publishedAt": "2026-12-31T06:11:26.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "348021dcd9d0",
+   "title": "Diamond interposers route heat away from processor hot spots",
+   "url": "https://www.electronicsweekly.com/news/business/diamond-interposers-2026-12/",
+   "summary": "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027. The interposer is designed to route heat away from hot spots that can […]",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Electronics Weekly",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Diamond Quanta, developer of the Adamantine Platform, will demonstrate its Adamantine Thermal diamond-glass interposer at CES 2027."
+    ],
+    "full": false,
+    "picture": null,
+    "author": "David Manners"
+   },
+   "publishedAt": "2026-12-31T06:06:11.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
   {
    "id": "f6136d119934",
    "title": "Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485",
@@ -614,10 +1390,15 @@
     "author": "Susan Nordyk"
    },
    "publishedAt": "2026-12-30T17:52:27.000Z",
-   "also": [],
+   "also": [
+    {
+     "name": "Semiconductor Engineering",
+     "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/"
+    }
+   ],
    "weight": 1,
    "points": 0,
-   "score": 1
+   "score": 3
   },
   {
    "id": "4d51d0b1b7c9",
@@ -804,9 +1585,9 @@
    "kind": "trade",
    "brief": {
     "points": [
-     "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists.",
-     "Eleven were in effect as of Dec. 30, 2026.",
-     "Two more are scheduled to take effect by Jan. 1, 2027."
+     "Since May 2025, the U.S. Department of Energy (DOE) has issued 98 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists.",
+     "Thirteen were in effect as of Dec. 31, 2026.",
+     "One more is scheduled to take effect on Jan. 1, 2027."
     ],
     "full": false,
     "picture": null,
@@ -855,8 +1636,8 @@
     }
    ],
    "weight": 2,
-   "points": 500,
-   "score": 5.3
+   "points": 553,
+   "score": 5.4
   },
   {
    "id": "7ac42cc48ad8",
@@ -2044,6 +2825,27 @@
    "score": 1
   },
   {
+   "id": "a0e472e479eb",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "topic": "ai",
+   "companies": [],
+   "publisher": "Hugging Face",
+   "kind": "official",
+   "brief": {
+    "points": [],
+    "full": false,
+    "picture": null,
+    "author": ""
+   },
+   "publishedAt": "2026-12-30T00:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
    "id": "0a9626b2619c",
    "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
    "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/",
@@ -2323,31 +3125,34 @@
   },
   {
    "id": "c82e6509e368",
-   "title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
-   "url": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/",
-   "summary": "Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world’s…",
+   "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+   "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+   "summary": "Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.",
    "topic": "energy",
    "companies": [],
-   "publisher": "POWER Magazine",
+   "publisher": "pv magazine",
    "kind": "trade",
    "brief": {
     "points": [
-     "Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities.",
-     "The world’s biggest EV battery and utility-scale energy storage company is looking to break that hold through sodium-ion alternatives."
+     "Lithium prices reached a two-year high in early 2026, and sodium-ion batteries, long pitched as a cheaper and more secure alternative, were back in the spotlight.",
+     "By December, the chemistry had what CATL called the largest sodium-ion supply agreement to date, its first storage systems shipping in China, and a cathode supply chain taking shape in Europe.",
+     "CATL and Beijing HyperStrong Technology signed that agreement in late April, covering 60 GWh of sodium-ion batteries, to be delivered over three years, according to CATL.",
+     "In February, Energy Vault signed a 1.5 GWh supply agreement with Peak Energy."
     ],
-    "full": false,
-    "picture": {
-     "url": "https://www.powermag.com/wp-content/uploads/2026/12/catl-tener-sodium-ion.png",
-     "alt": "CATL TENER Sodium ion",
-     "caption": ""
-    },
-    "author": "Rod Walton"
+    "full": true,
+    "picture": null,
+    "author": "Brian Publicover"
    },
    "publishedAt": "2026-12-29T17:48:00.000Z",
-   "also": [],
-   "weight": 1,
+   "also": [
+    {
+     "name": "POWER Magazine",
+     "url": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/"
+    }
+   ],
+   "weight": 2,
    "points": 0,
-   "score": 1
+   "score": 4
   },
   {
    "id": "4a21baf9f703",
@@ -3003,7 +3808,7 @@
    "publishedAt": "2026-12-29T01:18:53.000Z",
    "also": [],
    "weight": 0,
-   "points": 1126,
+   "points": 1130,
    "score": 1.5
   },
   {
@@ -4370,7 +5175,11 @@
    "brief": {
     "points": [],
     "full": false,
-    "picture": null,
+    "picture": {
+     "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+     "alt": "",
+     "caption": ""
+    },
     "author": ""
    },
    "publishedAt": "2026-12-27T14:50:31.000Z",
@@ -4861,502 +5670,6 @@
    "weight": 2,
    "points": 0,
    "score": 2
-  },
-  {
-   "id": "14e268998977",
-   "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
-   "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
-   "summary": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside. more…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Hyundai-IONIQ-1-EV-back.jpeg?quality=82&strip=all&w=1400",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Peter Johnson"
-   },
-   "publishedAt": "2026-12-24T18:40:01.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "e2749a92e3ee",
-   "title": "SpaceX employee died after pressured to work 80 hrs/wk, denied medical leave",
-   "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169",
-   "summary": "",
-   "topic": "space",
-   "companies": [
-    "SpaceX"
-   ],
-   "publisher": "NBC News",
-   "kind": "news",
-   "brief": {
-    "points": [],
-    "full": false,
-    "picture": null,
-    "author": ""
-   },
-   "publishedAt": "2026-12-24T16:31:38.000Z",
-   "also": [],
-   "weight": 0,
-   "points": 81,
-   "score": 1
-  },
-  {
-   "id": "72c7eb0da3a9",
-   "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
-   "url": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/",
-   "summary": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Toyota-electric-minivan-Previa.jpg?quality=82&strip=all&w=1600",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Peter Johnson"
-   },
-   "publishedAt": "2026-12-24T16:06:01.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "6334f4a34cb4",
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "topic": "ai",
-   "companies": [],
-   "publisher": "TechCrunch",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-    ],
-    "full": false,
-    "picture": null,
-    "author": "Amanda Silberling"
-   },
-   "publishedAt": "2026-12-24T16:01:28.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "8234b062c169",
-   "title": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
-   "url": "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/",
-   "summary": "There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "There are a lot of e-bikes out there that teenagers would love to get their hands on.",
-     "The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on.",
-     "The Juiced Scrambler Mini feels like it was designed to bridge that gap.",
-     "This e-bike has the cool moped-style look and surprisingly punchy performance that young riders want, but it also gives parents an important tool to keep that performance under control."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/juiced-scrambler-mini-header.jpg?quality=82&strip=all&w=1600",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Micah Toll"
-   },
-   "publishedAt": "2026-12-24T15:24:48.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "074c952df2c3",
-   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-   "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-   "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-   "topic": "space",
-   "companies": [],
-   "publisher": "Ars Technica",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away.",
-     "Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-     "alt": "",
-     "caption": "NASA"
-    },
-    "author": "Jacek Krywko"
-   },
-   "publishedAt": "2026-12-24T15:00:23.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "3030234dfc0f",
-   "title": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification",
-   "url": "https://www.powerelectronicsnews.com/novosense-led-drivers-achieve-asil-b-functional-safety-certification/",
-   "summary": "NOVOSENSE’s ASIL B-certified LED drivers combine multi-channel control and fail-safe features for safety-critical automotive lighting.",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "Power Electronics News",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "The series supports automotive lighting systems with demanding safety and reliability requirements.",
-     "Alongside the certified components, NOVOSENSE provides functional safety documentation and technical support for automotive OEMs and Tier 1 suppliers.",
-     "The NSL21912/16/24FS certification adds to NOVOSENSE’s portfolio of functional safety-related products across automotive applications.",
-     "The latest certification extends the company’s safety-focused portfolio into multi-channel automotive LED driving, supporting lighting designs that combine increasingly sophisticated functionality with defined safety requirements."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://www.powerelectronicsnews.com/wp-content/uploads/sites/3/2026/12/Novosense.jpg?fit=2023%2C902",
-     "alt": "NOVOSENSE LED Drivers Achieve ASIL B Functional Safety Certification.",
-     "caption": ""
-    },
-    "author": "Christa Paul"
-   },
-   "publishedAt": "2026-12-24T15:00:00.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "74049cd3f658",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "topic": "ai",
-   "companies": [
-    "OpenAI",
-    "Anthropic"
-   ],
-   "publisher": "TechCrunch",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    ],
-    "full": false,
-    "picture": null,
-    "author": "Sarah Perez"
-   },
-   "publishedAt": "2026-12-24T15:00:00.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "57746c646af8",
-   "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
-   "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
-   "summary": "One attorney called the proposal “half-baked.” The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule. The largest trade group for investor-owned utilities…",
-   "topic": "grid",
-   "companies": [],
-   "publisher": "Utility Dive",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "One attorney called the proposal “half-baked.”",
-     "The National Electrical Manufacturers Association said “it’s clear the details will really matter” in the final rule.",
-     "The largest trade group for investor-owned utilities said it is reviewing the proposal."
-    ],
-    "full": false,
-    "picture": null,
-    "author": "Robert Walton"
-   },
-   "publishedAt": "2026-12-24T14:52:44.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "77cb441c4e60",
-   "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-   "url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/",
-   "summary": "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for. Despite what…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Nissan just took the wraps off its next-generation Skyline, and with its turbocharged six-cylinder engine, manual transmission, and rear-wheel drive, it is everything the JDM gatekeepers could ever ask for.",
-     "Despite what a deep dive into my past lives might tell you, though, I am not a GT-R purist.",
-     "I want an electric Nissan halo car – but I agree that it shouldn’t be a GT-R.",
-     "It should be a Z."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/electric_Z_car.png?w=1408",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Jo Borrás"
-   },
-   "publishedAt": "2026-12-24T14:46:54.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "8aa9be66c30e",
-   "title": "Humanoid Robots Take a Step Back From Legs",
-   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-   "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy…",
-   "topic": "ev",
-   "companies": [],
-   "publisher": "IEEE Spectrum",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
-     "Apptronik, a spin-off of the Human Centered Robotics Lab at the University of Texas at Austin, has been developing legged humanoid robots since 2016 but is now also pursuing wheeled robots.",
-     "The company’s most recent humanoid robot, Apollo 2, can use either legs or a wheeled base.",
-     "Even Agility Robotics, which deployed the first commercial bipedal humanoid robot in 2024, is starting to consider alternatives to legs, showing an artistic concept of a wheeled base as part of its September 2026 announcement of Digit 5."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=980",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Evan Ackerman"
-   },
-   "publishedAt": "2026-12-24T14:00:03.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "31b6652918b0",
-   "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
-   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-   "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two…",
-   "topic": "space",
-   "companies": [],
-   "publisher": "Spaceflight Now",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk to replace a failed coolant pump.",
-     "Four hours into the spacewalk, flight controllers reluctantly opted to delay additional attempts until an already planned spacewalk Saturday, after more extended troubleshooting on the ground to come up with a better way to free the stuck connector.",
-     "In the meantime, the spacewalkers — NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk — were told to carry out other “get ahead” preparations for the pump swap out before calling it a day.",
-     "To prepare the failed 780-pound pump for removal, Menon and Kutryk needed to disconnect five electrical lines, three 1.5-inch-wide ammonia coolant lines and another half-inch ammonia line."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
-     "alt": "",
-     "caption": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk work outside the space station Dec,. 24, 2026 to replace a failed coolant pump. Image: NASA."
-    },
-    "author": "William Harwood"
-   },
-   "publishedAt": "2026-12-24T13:35:32.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "8651158a19be",
-   "title": "Avalue RIPAC-1039 – An Intel N150 mini POS terminal with dual display, built-in thermal printer",
-   "url": "https://www.cnx-software.com/2026/12/24/avalue-ripac-1039-an-intel-n150-mini-pos-terminal-with-dual-display-built-in-thermal-printer/",
-   "summary": "Avalue Technology RIPAC-1039 is a fanless all-in-one mini POS (Point-of-Sale) terminal built around an Intel N150 quad-core “Twin Lake” processor. The system features a 10.1-inch touchscreen, an adjustable 5-inch…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "CNX Software",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Avalue Technology RIPAC-1039 is a fanless all-in-one mini POS (Point-of-Sale) terminal built around an Intel N150 quad-core “Twin Lake” processor.",
-     "The system features a 10.1-inch touchscreen, an adjustable 5-inch customer-facing display, and an integrated Seiko thermal receipt printer supporting 58mm and 80mm paper rolls."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/Avalue-RIPAC-1039-front-and-rear-views-showing-the-dual-displays-and-integrated-thermal-printer-720x480.jpg",
-     "alt": "Avalue RIPAC 1039 front and rear views showing the dual displays and integrated thermal printer",
-     "caption": ""
-    },
-    "author": "Debashis Das"
-   },
-   "publishedAt": "2026-12-24T13:00:59.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "93d15094c77b",
-   "title": "Synaptics Launches Ultra-Low-Power Dual-Frequency GNSS IC",
-   "url": "https://www.embedded.com/synaptics-launches-ultra-low-power-dual-frequency-gnss-ic/",
-   "summary": "Synaptics Inc. has introduced the SYN4780, a dual-frequency global navigation satellite system (GNSS) IC designed for wearables and other battery-powered devices. Manufactured using a 5-nm process, the device combines L1…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "Embedded.com",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Synaptics Inc. has introduced the SYN4780, a dual-frequency global navigation satellite system (GNSS) IC designed for wearables and other battery-powered devices.",
-     "The device also supports newer signals, including Galileo E5b, BeiDou B2b, and NavIC L1C, to improve positioning accuracy and reduce Time to First Fix (TTFF), particularly in challenging environments.",
-     "The IC also supports L5-only operation from acquisition through tracking, improving resistance to interference and signal reflections while reducing tracking power under applicable conditions.",
-     "Synaptics reports that deep-urban testing showed an approximately 30% reduction in 95th-percentile position error compared with its predecessor, the SYN4778."
-    ],
-    "full": true,
-    "picture": null,
-    "author": "Embedded Staff"
-   },
-   "publishedAt": "2026-12-24T13:00:00.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "da599f7b62ec",
-   "title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
-   "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
-   "summary": "Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years. His latest project, called Thames, brings an open-source NPU driver to the 4 TOPS…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "CNX Software",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Tomeu Vizoso has been working on open-source NPU drivers for accelerators found in the Rockchip RK3588 and Amlogic A311 for several years.",
-     "Thames offers a Mesa driver (userspace), Linux driver (kernel), and firmware, all open-source."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/Open-source-NPU-driver-BeagleY-AI-SBC-720x445.jpg",
-     "alt": "Open source NPU driver BeagleY AI SBC",
-     "caption": ""
-    },
-    "author": "Jean-Luc Aufranc (CNXSoft)"
-   },
-   "publishedAt": "2026-12-24T10:13:22.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "b061f8be3a7c",
-   "title": "AI is giving people an extreme case of future shock",
-   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software…",
-   "topic": "ai",
-   "companies": [],
-   "publisher": "MIT Technology Review",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession.",
-     "Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened.",
-     "Recent books, like Cory Doctorow’s The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late and Christopher Kelty’s The Internet We Could Have Had, make clear that these concerns reflect deeper issues around how societies adopt technologies.",
-     "Perhaps even more important, it is never clear how people—or organizations, like governments, that can foist systems on the public whether they like it or not—will end up using a new technology."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-     "alt": "book cover",
-     "caption": "The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late Cory Doctorow"
-    },
-    "author": "Lee Vinsel"
-   },
-   "publishedAt": "2026-12-24T10:00:00.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "152d67bdb827",
-   "title": "Creality Falcon T1C review – A dual laser (15W Diode + 5.5W IR) engraver with a high-speed galvo system",
-   "url": "https://www.cnx-software.com/2026/12/24/creality-falcon-t1c-review-a-dual-laser-15w-diode-5-5w-ir-engraver-with-a-high-speed-galvo-system/",
-   "summary": "Creality sent us a review sample of the Falcon T1C desktop laser engraver featuring dual laser technology: a 15W blue diode laser for cutting and engraving non-metal materials such as wood, paper, leather, and acrylic…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "CNX Software",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Creality sent us a review sample of the Falcon T1C desktop laser engraver featuring dual laser technology: a 15W blue diode laser for cutting and engraving non-metal materials such as wood, paper, leather, and acrylic, and a 5.5W infrared laser for engraving metal materials such as stainless steel, aluminum, brass, and titanium.",
-     "Like the higher-end Falcon T1, the fully enclosed machine features a Galvo system, which controls the laser beam direction by adjusting the angle of reflective mirrors instead of moving the laser head along the X and Y axes like conventional laser machines."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/creality-falcon-t1c-review-cover-with-accessories-720x478.webp",
-     "alt": "creality falcon t1c review cover with accessories",
-     "caption": ""
-    },
-    "author": "Jean-Luc Aufranc (CNXSoft)"
-   },
-   "publishedAt": "2026-12-24T07:50:15.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "9cd66c343033",
-   "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
-   "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
-   "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Energy-Storage.news",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://www.energy-storage.news/wp-content/uploads/2026/02/Twaice_battery-Lab_people-768x512.jpg",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "April Bonner"
-   },
-   "publishedAt": "2026-12-24T07:09:39.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
   }
  ]
 }
