@@ -20,7 +20,8 @@ describe('classify: topics', () => {
     ['Neuralink implants its brain chip in tenth patient', 'neuro'],
     ['Perovskite solar panels pass 25-year durability test', 'energy'],
     ['Utilities plan new high-voltage transmission lines', 'grid'],
-    ['TSMC begins 1.4nm semiconductor production', 'chips']
+    ['TSMC begins 1.4nm semiconductor production', 'chips'],
+    ['New 1,200 V SiC MOSFETs cut switching losses', 'chips']
   ]
   for (const [title, topic] of cases) it(`${title} → ${topic}`, () => assert.equal(topicOf(title), topic))
 

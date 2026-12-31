@@ -20,8 +20,15 @@
   { "id": "energy-storage", "name": "Energy-Storage.news", "url": "https://www.energy-storage.news/feed/", "homepage": "https://www.energy-storage.news/", "topic": "energy", "weight": 1 },
   { "id": "utility-dive", "name": "Utility Dive", "url": "https://www.utilitydive.com/feeds/news/", "homepage": "https://www.utilitydive.com/", "topic": "grid", "weight": 2 },
   { "id": "power-mag", "name": "POWER Magazine", "url": "https://www.powermag.com/feed/", "homepage": "https://www.powermag.com/", "topic": "grid", "weight": 1 },
+  { "id": "td-world", "name": "T&D World", "url": "https://www.tdworld.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "homepage": "https://www.tdworld.com/", "topic": "grid", "weight": 2, "skip": "^ICYMI\\b|\\bTop (\\d+ )?(News )?Stories\\b" },
+  { "id": "eepower", "name": "EEPower", "url": "https://eepower.com/rss/", "homepage": "https://eepower.com/", "topic": "grid", "weight": 1, "skip": "\\bEEPower\\b|Tradeshow Previews|Interviewing Experts" },
   { "id": "ieee-spectrum", "name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/feed.rss", "homepage": "https://spectrum.ieee.org/", "topic": "chips", "mixed": true, "weight": 2, "skip": "^IEEE\\b|\\bSTEM\\b" },
   { "id": "electronics-weekly", "name": "Electronics Weekly", "url": "https://www.electronicsweekly.com/feed/", "homepage": "https://www.electronicsweekly.com/", "topic": "chips", "mixed": true, "weight": 1 },
   { "id": "semiengineering", "name": "Semiconductor Engineering", "url": "https://semiengineering.com/feed/", "homepage": "https://semiengineering.com/", "topic": "chips", "weight": 1 },
+  { "id": "all-about-circuits", "name": "All About Circuits", "url": "https://www.allaboutcircuits.com/rss/", "homepage": "https://www.allaboutcircuits.com/", "topic": "chips", "fixed": true, "weight": 1, "skip": "\\bYour 20\\d\\d\\b|Editors[’'] Favorites|^Retro Register Rewind" },
+  { "id": "edn", "name": "EDN", "url": "https://www.edn.com/feed/", "homepage": "https://www.edn.com/", "topic": "chips", "fixed": true, "weight": 1 },
+  { "id": "power-electronics-news", "name": "Power Electronics News", "url": "https://www.powerelectronicsnews.com/feed/", "homepage": "https://www.powerelectronicsnews.com/", "topic": "chips", "fixed": true, "weight": 1, "skip": "^Power Electronics Course" },
+  { "id": "embedded", "name": "Embedded.com", "url": "https://www.embedded.com/feed/", "homepage": "https://www.embedded.com/", "topic": "chips", "fixed": true, "weight": 1, "skip": "Embedded Week Insights" },
+  { "id": "cnx-software", "name": "CNX Software", "url": "https://www.cnx-software.com/feed/", "homepage": "https://www.cnx-software.com/", "topic": "chips", "fixed": true, "weight": 1 },
   { "id": "arxiv-ai", "name": "arXiv: AI papers", "url": "https://export.arxiv.org/rss/cs.AI", "homepage": "https://arxiv.org/list/cs.AI/recent", "topic": "ai", "fixed": true, "weight": 0, "enabled": false }
 ]
