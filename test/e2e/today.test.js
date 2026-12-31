@@ -1,7 +1,6 @@
 import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
 import { useReader } from '../helpers/browser.js'
-import { makeNews } from '../helpers/news.js'
 
 const reader = useReader()
 
@@ -19,14 +18,6 @@ describe('today’s brief', () => {
     await lead.getByText('Outlet m1').waitFor()
     await lead.getByText('3 hours ago').waitFor()
     assert.equal(await lead.getByRole('link', { name: 'The Verge' }).getAttribute('href'), 'https://verge.example/1')
-  })
-  it('opens the original article and counts the story as read', async () => {
-    const news = makeNews()
-    const address = news.stories[1].url = `${reader.base}icons/icon-192.png`
-    await reader.open({ news })
-    const [article] = await Promise.all([reader.context.waitForEvent('page'), reader.page.getByRole('link', { name: 'Starship reaches orbit' }).click()])
-    await article.waitForURL(address)
-    await reader.seesTitle('3 stories left')
   })
   it('lets the reader skip a story and change their mind', async () => {
     await reader.open()

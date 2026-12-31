@@ -11,7 +11,8 @@ describe('parseFeed', () => {
       <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate><description>A record for silicon.</description></item>`))
     assert.deepEqual(item, {
       title: 'New solar cell hits 35%', url: 'https://a.example/solar',
-      publishedAt: '2026-12-29T10:00:00.000Z', summary: 'A record for silicon.', points: 0
+      publishedAt: '2026-12-29T10:00:00.000Z', summary: 'A record for silicon.', points: 0,
+      brief: { points: ['A record for silicon.'], full: false, picture: null, author: '' }
     })
   })
 
@@ -67,6 +68,13 @@ describe('parseFeed', () => {
       <p>Article URL: <a href="https://a.example/1">https://a.example/1</a></p><p>Comments URL: <a href="#">x</a></p><p>Points: 312</p><p># Comments: 40</p>]]></description></item>`))
     assert.equal(item.points, 312)
     assert.equal(item.summary, '')
+  })
+
+  it('keeps the author, but never an email address', () => {
+    const [named, address] = parseFeed(rss(`<item><title>T</title><link>https://a.example/1</link><dc:creator><![CDATA[Ana Ruiz]]></dc:creator></item>
+      <item><title>T</title><link>https://a.example/2</link><author>desk@a.example (Desk)</author></item>`))
+    assert.equal(named.brief.author, 'Ana Ruiz')
+    assert.equal(address.brief.author, '')
   })
 
   it('returns nothing for a valid feed that is empty', () => assert.deepEqual(parseFeed(rss('')), []))

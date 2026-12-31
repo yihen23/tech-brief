@@ -126,8 +126,10 @@ const merge = (story, item) => {
   const [lead, other] = item.weight > story.weight ? [item, story] : [story, item]
   const seen = new Set([hostOf(lead.url)])
   const also = [...outletsOf(lead), ...outletsOf(other)].filter(({ url }) => !seen.has(hostOf(url)) && seen.add(hostOf(url)))
+  // Key points and picture belong to one report, so they never pass to another outlet's.
+  const brief = [item, story].find(({ url, brief }) => brief && canonicalUrl(url) === canonicalUrl(lead.url))?.brief
   return {
-    ...lead, id: story.id, also, reports: [...story.reports, ...item.reports],
+    ...lead, id: story.id, also, brief, reports: [...story.reports, ...item.reports],
     summary: lead.summary || other.summary,
     points: Math.max(story.points, item.points),
     publishedAt: story.publishedAt < item.publishedAt ? story.publishedAt : item.publishedAt,
@@ -153,6 +155,6 @@ export const buildStories = (items, { now, previous = [] }) => {
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.id.localeCompare(b.id))
     .map(story => ({
       id: story.id, title: story.title, url: story.url, summary: story.summary, topic: story.topic, companies: story.companies,
-      publisher: story.publisher, publishedAt: story.publishedAt, also: story.also, weight: story.weight, points: story.points, score: scoreOf(story)
+      publisher: story.publisher, kind: story.kind, brief: story.brief, publishedAt: story.publishedAt, also: story.also, weight: story.weight, points: story.points, score: scoreOf(story)
     }))
 }

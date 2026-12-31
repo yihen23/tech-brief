@@ -1,5 +1,6 @@
 import { TOPICS, COMPANIES, LENGTHS, selectBrief, selectWeek, search, groupByTopic, timeAgo, readingMinutes, isStale } from './brief.js'
 import { createStore } from './store.js'
+import { summaryOf } from './summary.js'
 
 const RECHECK_AFTER = 10 * 60_000
 const VIEWS = ['today', 'week', 'saved', 'search', 'setup']
@@ -34,7 +35,13 @@ const icon = name => {
 }
 const plural = (count, one, many) => `${count} ${count === 1 ? one : many}`
 const outside = (url, text, props = {}) => el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', ...props }, text)
-const view = () => VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today'
+const storyIn = address => new URL(address).hash.match(/^#story-(.+)$/)?.[1] ?? null
+/** A story opens on top of a view, so the address of a story leaves the view as it was. */
+let lastView = 'today'
+const view = () => {
+  if (!storyIn(location.href)) lastView = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today'
+  return lastView
+}
 
 /* Stories */
 
@@ -48,7 +55,7 @@ const storyRow = story => {
   const setRead = value => { store.setRead([story.id], value); undo = null; show(); showReadout() }
   const readButton = el('button', { type: 'button', 'aria-label': `Mark as read: ${story.title}`, onclick: () => setRead(!store.isRead(story.id)) }, icon('check'))
   const saveButton = el('button', { type: 'button', 'aria-label': `Save: ${story.title}`, onclick: () => { store.toggleSaved(story); show(); showReadout() } }, icon('save'))
-  const link = outside(story.url, story.title, { onclick: () => setRead(true), onauxclick: event => event.button === 1 && setRead(true) })
+  const link = el('a', { href: `#story-${story.id}`, onclick: () => setRead(true), onauxclick: event => event.button === 1 && setRead(true) }, story.title)
 
   row.append(
     el('div', { class: 'text' },
@@ -154,6 +161,40 @@ const showEnd = (brief, left) => {
   ).filter(Boolean))
 }
 
+/* The summary of one story. It has its own address, so the back button closes it. */
+
+let openedHere = false
+
+const openSummary = () => {
+  const id = storyIn(location.href)
+  const story = news?.stories?.find(known => known.id === id) ?? store.saved().find(known => known.id === id)
+  if (!story) return leaveSummary()
+  const save = $('summary-save')
+  const show = () => {
+    save.setAttribute('aria-pressed', store.isSaved(id))
+    save.setAttribute('aria-label', `Save: ${story.title}`)
+  }
+  save.onclick = () => { store.toggleSaved(story); show(); render() }
+  show()
+  $('summary-body').replaceChildren(...summaryOf(story, { el, outside }).filter(Boolean))
+  $('summary').dataset.story = id
+  if (!$('summary').open) $('summary').showModal()
+  $('summary').scrollTop = 0
+  $('summary-title').focus()
+}
+const leaveSummary = () => {
+  if (openedHere) return history.back()
+  history.replaceState(null, '', `#${lastView}`)
+}
+$('summary-close').addEventListener('click', () => $('summary').close())
+$('summary').addEventListener('click', event => { if (event.target === $('summary')) $('summary').close() })
+$('summary').addEventListener('close', () => {
+  const id = $('summary').dataset.story
+  // Saving redraws the list, so the browser can't always find the headline to return to by itself.
+  document.querySelector(`main a[href="#story-${CSS.escape(id)}"]`)?.focus({ preventScroll: true })
+  if (storyIn(location.href)) leaveSummary()
+})
+
 /* Page */
 
 const render = () => {
@@ -162,6 +203,7 @@ const render = () => {
     else link.removeAttribute('aria-current')
   }
   if (!news) return
+  $('main').dataset.view = view()
   const needsNews = view() !== 'saved' && view() !== 'setup'
   $('gauge').hidden = true
   if (!news.generatedAt) setReadout(needsNews ? 'No news yet' : view() === 'saved' ? 'Saved stories' : 'Settings', '')
@@ -185,13 +227,22 @@ async function load() {
     const changed = latest.generatedAt !== news?.generatedAt
     news = latest
     if (changed) render()
+    if (storyIn(location.href) && !$('summary').open) openSummary()
   } catch {
     // Keep showing the stories already on screen when only the re-check failed.
     if (!news) showLoadError()
   }
 }
 
-addEventListener('hashchange', () => { undo = null; render(); if (news) scrollTo(0, 0) })
+addEventListener('hashchange', event => {
+  if (storyIn(location.href)) { openedHere = true; return openSummary() }
+  $('summary').close()
+  // Back from a story to the list it was opened from: keep the reader's place.
+  if (storyIn(event.oldURL) && $('main').dataset.view === view()) return
+  undo = null
+  render()
+  if (news) scrollTo(0, 0)
+})
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && Date.now() - lastCheck > RECHECK_AFTER) load()
 })

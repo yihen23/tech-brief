@@ -1,4 +1,6 @@
 import { XMLParser } from 'fast-xml-parser'
+import { keyPoints } from './key-points.js'
+import { pictureOf } from './picture.js'
 import { plainText, shorten } from './text.js'
 
 const SUMMARY_LENGTH = 220
@@ -32,6 +34,17 @@ const describe = entry => {
   return { summary: shorten(text.replace(/\s*The post .{1,300} appeared first on .*$|\s*\bmore…$/, ''), SUMMARY_LENGTH), points: 0 }
 }
 
+const authorOf = entry => {
+  const names = list(entry.creator ?? entry.author).map(author => plainText(textOf(author?.name ?? author))).filter(name => name && !/[@<]|https?:/.test(name))
+  return [...new Set(names)].join(', ').slice(0, 80)
+}
+/** What the summary view shows. It uses only what the outlet sends out in its feed, never its web pages. */
+const briefOf = (entry, title, { summary, points }) => {
+  if (!summary && points) return { points: [], full: false, picture: null, author: '' }
+  const [content, description] = [textOf(entry.encoded) || textOf(entry.content), textOf(entry.description) || textOf(entry.summary)]
+  return { ...keyPoints({ title, content, description }), picture: pictureOf(entry, content, description), author: authorOf(entry) }
+}
+
 /** Reads RSS, Atom or RDF. Throws when the text is not a feed, for example a "prove you are human" page. */
 export const parseFeed = xml => {
   let doc
@@ -41,6 +54,8 @@ export const parseFeed = xml => {
   return list(root.item ?? root.entry).flatMap(entry => {
     const title = plainText(textOf(entry.title))
     const url = linkOf(entry)
-    return title && url ? [{ title, url, publishedAt: dateOf(entry), ...describe(entry) }] : []
+    if (!title || !url) return []
+    const described = describe(entry)
+    return [{ title, url, publishedAt: dateOf(entry), ...described, brief: briefOf(entry, title, described) }]
   })
 }
