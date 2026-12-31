@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:27:07.497Z",
+ "generatedAt": "2026-12-31T06:44:49.034Z",
  "sources": [
   {
    "id": "openai",
@@ -71,7 +71,7 @@
    "homepage": "https://news.ycombinator.com/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-30T18:09:34.000Z"
+   "newest": "2026-12-31T04:22:03.000Z"
   },
   {
    "id": "hn-companies",
@@ -95,7 +95,7 @@
    "homepage": "https://www.nasa.gov/news/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T20:20:27.000Z"
+   "newest": "2026-12-31T05:05:00.000Z"
   },
   {
    "id": "spacenews",
@@ -197,10 +197,9 @@
    "id": "electronics-weekly",
    "name": "Electronics Weekly",
    "homepage": "https://www.electronicsweekly.com/",
-   "ok": false,
-   "count": 0,
-   "newest": null,
-   "error": "The site answered with error 403"
+   "ok": true,
+   "count": 10,
+   "newest": "2026-12-31T01:01:07.000Z"
   },
   {
    "id": "semiengineering",
@@ -248,10 +247,38 @@
    "homepage": "https://www.cnx-software.com/",
    "ok": true,
    "count": 32,
-   "newest": "2026-12-31T00:00:50.000Z"
+   "newest": "2026-12-31T04:46:11.000Z"
   }
  ],
  "stories": [
+  {
+   "id": "f6136d119934",
+   "title": "Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485",
+   "url": "https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/",
+   "summary": "Waveshare ESP32-C5-Relay-1CH-U is an industrial-grade ESP32-C5-based 1-channel DIN rail relay with an RS485 interface and dual-band WiFi 6 + Bluetooth LE (BLE) connectivity. The device is based on an…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Waveshare ESP32-C5-Relay-1CH-U is an industrial-grade ESP32-C5-based 1-channel DIN rail relay with an RS485 interface and dual-band WiFi 6 + Bluetooth LE (BLE) connectivity.",
+     "The device is based on an ESP32-C5-WROOM-1U-N32R8 module with 8MB PSRAM and 32MB flash, and features terminal blocks for RS485, relay, and power (5-36V DC), an SMA antenna connector, an RTC with backup battery support, and a USB-C port for programming."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/Waveshare-ESP32-C5-Relay-1CH-720x495.jpg",
+     "alt": "Waveshare ESP32-C5-Relay-1CH-U",
+     "caption": ""
+    },
+    "author": "Jean-Luc Aufranc (CNXSoft)"
+   },
+   "publishedAt": "2026-12-31T04:46:11.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
   {
    "id": "90c41f59069a",
    "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
@@ -828,7 +855,7 @@
     }
    ],
    "weight": 2,
-   "points": 449,
+   "points": 500,
    "score": 5.3
   },
   {
@@ -2976,7 +3003,7 @@
    "publishedAt": "2026-12-29T01:18:53.000Z",
    "also": [],
    "weight": 0,
-   "points": 1125,
+   "points": 1126,
    "score": 1.5
   },
   {
@@ -5330,93 +5357,6 @@
    "weight": 1,
    "points": 0,
    "score": 1
-  },
-  {
-   "id": "7f6569053384",
-   "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
-   "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
-   "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Energy-Storage.news",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://www.energy-storage.news/wp-content/uploads/2026/12/REPT-low-res.jpg",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Carrie Xiao"
-   },
-   "publishedAt": "2026-12-24T06:07:40.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "9b7c258fc701",
-   "title": "CIX P1 SoC gets faster LLM inference, improved hardware video decoding/encoding performance",
-   "url": "https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/",
-   "summary": "Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC. One of the projects also…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "CNX Software",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "Two separate projects have optimized LLM performance on the CIX P1 12-core Armv9 processor found in products such as the Orion O6/O6N boards, Orange Pi 6/6+ SBCs, and Minisforum MS-R1 mini PC.",
-     "One of the projects also worked on the VPU and further improved hardware video decoding and encoding performance."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/CIX-P1-LLM-acceleration-720x367.webp",
-     "alt": "CIX P1 LLM acceleration",
-     "caption": ""
-    },
-    "author": "Jean-Luc Aufranc (CNXSoft)"
-   },
-   "publishedAt": "2026-12-24T03:39:49.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "7215edae6256",
-   "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
-   "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
-   "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response…",
-   "topic": "space",
-   "companies": [
-    "NASA"
-   ],
-   "publisher": "Spaceflight Now",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "An ammonia pump in one of the International Space Station’s two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating.",
-     "NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
-     "At least two and possibly three spacewalks will be required to remove the failed pump and install a 780-pound replacement, one of three spares aboard the lab complex.",
-     "A second spacewalk to connect the replacement pump to the coolant loop is expected on Dec. 26 with a third outing, if needed on Dec. 29."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
-     "alt": "",
-     "caption": "NASA astronaut and Expedition 75 flight engineer Anil Menon pictured during a spacewalk on Aug. 6, 2026. Image: NASA"
-    },
-    "author": "William Harwood"
-   },
-   "publishedAt": "2026-12-24T01:34:58.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
   }
  ]
 }
