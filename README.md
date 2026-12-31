@@ -52,6 +52,7 @@ Edit `config/sources.json`. Each source has:
 | `url` | Address of its RSS or Atom feed |
 | `topic` | Topic to use when the headline doesn't settle it. Leave it out for general news sites, and only stories that match a topic are kept |
 | `fixed` | `true` keeps every story in that topic |
+| `mixed` | `true` for a specialist source that also prints other things. A story is dropped when no word places it, instead of falling back to `topic` |
 | `weight` | 0 to 3. Higher ranks higher |
 | `launchWeight` | Weight for new models and features only. The AI labs have 3, so launches rank high and their customer stories don't |
 | `via` | `true` for link collections such as Hacker News, to show the original site's name |
