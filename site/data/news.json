@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:58:40.783Z",
+ "generatedAt": "2027-01-01T07:10:52.505Z",
  "sources": [
   {
    "id": "openai",
@@ -71,7 +71,7 @@
    "homepage": "https://news.ycombinator.com/",
    "ok": true,
    "count": 20,
-   "newest": "2026-12-31T19:00:34.000Z"
+   "newest": "2026-12-31T22:05:00.000Z"
   },
   {
    "id": "hn-companies",
@@ -95,7 +95,7 @@
    "homepage": "https://www.nasa.gov/news/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T17:00:05.000Z"
+   "newest": "2027-01-01T05:05:00.000Z"
   },
   {
    "id": "spacenews",
@@ -119,7 +119,7 @@
    "homepage": "https://www.teslarati.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T16:52:33.000Z"
+   "newest": "2026-12-31T20:21:17.000Z"
   },
   {
    "id": "electrek",
@@ -127,7 +127,7 @@
    "homepage": "https://electrek.co/",
    "ok": true,
    "count": 150,
-   "newest": "2026-12-31T13:55:47.000Z"
+   "newest": "2027-01-01T00:08:33.000Z"
   },
   {
    "id": "sciencedaily-brain",
@@ -167,7 +167,7 @@
    "homepage": "https://www.powermag.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-30T19:01:31.000Z"
+   "newest": "2026-12-31T21:00:00.000Z"
   },
   {
    "id": "td-world",
@@ -199,7 +199,7 @@
    "homepage": "https://www.electronicsweekly.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T14:11:36.000Z"
+   "newest": "2027-01-01T06:05:57.000Z"
   },
   {
    "id": "semiengineering",
@@ -239,7 +239,7 @@
    "homepage": "https://www.embedded.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T13:00:00.000Z"
+   "newest": "2026-12-31T20:00:00.000Z"
   },
   {
    "id": "cnx-software",
@@ -251,6 +251,167 @@
   }
  ],
  "stories": [
+  {
+   "id": "5b3357c44225",
+   "title": "Opto shortages driving 1.6T transceiver prices higher",
+   "url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
+   "summary": "Shortages of indium phosphide (InP) substrates and lasers, DSP chips, and mSAP PCBs for high-speed optical transceivers are driving up the cost of 1.6T optical transceivers used in AI optical […]",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Electronics Weekly",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Shortages of indium phosphide (InP) substrates and lasers, DSP chips, and mSAP PCBs for high-speed optical transceivers are driving up the cost of 1.6T optical transceivers used in AI optical […]"
+    ],
+    "full": false,
+    "picture": null,
+    "author": "David Manners"
+   },
+   "publishedAt": "2027-01-01T06:05:57.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "67314ca49d9a",
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation…",
+   "topic": "space",
+   "companies": [
+    "NASA"
+   ],
+   "publisher": "NASA",
+   "kind": "official",
+   "brief": {
+    "points": [
+     "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.",
+     "The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base.",
+     "NASA’s Moon Base, will support science, technology, and exploration missions and will further cement American leadership in space while driving innovation with industry and international partners.",
+     "Closer to Earth, the authorization act extends U.S. policy to utilize the International Space Station through 2032, while preserving NASA’s flexibility to transition to commercial space stations."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+     "alt": "Image of NASA meatball logo",
+     "caption": ""
+    },
+    "author": "Jennifer M. Dooren"
+   },
+   "publishedAt": "2027-01-01T03:02:03.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "2509dd5740eb",
+   "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+   "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+   "summary": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq. It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not perfect, though…",
+   "topic": "ev",
+   "companies": [],
+   "publisher": "Electrek",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq.",
+     "It’s the one I preferred: well balanced, comfortable, and seriously quick.",
+     "It’s not perfect, though, starting with its efficiency."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/11/IMG_4541_00-e1794500646618.jpeg?quality=82&strip=all&w=1600",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Bastien Theron"
+   },
+   "publishedAt": "2027-01-01T00:08:33.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "edb6782d22cf",
+   "title": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027",
+   "url": "https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/",
+   "summary": "If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz. Coming just four years after Russia’s full-scale invasion of Ukraine",
+   "topic": "grid",
+   "companies": [],
+   "publisher": "POWER Magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz."
+    ],
+    "full": false,
+    "picture": null,
+    "author": "Sonal C. Patel"
+   },
+   "publishedAt": "2026-12-31T21:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "246482a6d4f5",
+   "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+   "url": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+   "summary": "Tesla’s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I’ve had my Tesla for about a year and a half now, I’ve…",
+   "topic": "ev",
+   "companies": [
+    "Tesla"
+   ],
+   "publisher": "Teslarati",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Tesla’s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite.",
+     "For the most part, pulling into a parking lot of any kind gave me sufficient notice that it was time to take over and find a spot myself.",
+     "I very rarely relied on FSD to find my spot for me, because a lot of the time, I didn’t want to park where it decided to park.",
+     "You point to any location that Reality View can see, and the car will go there, as long it is under 15 MPH."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Joey Klender"
+   },
+   "publishedAt": "2026-12-31T20:21:17.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "875d4d74cf5f",
+   "title": "MIPI Alliance Explores Standardized Die-to-Die Interface Solutions",
+   "url": "https://www.embedded.com/mipi-alliance-explores-standardized-die-to-die-interface-solutions/",
+   "summary": "MIPI Alliance has established a new Die-to-Die Birds of a Feather (BoF) group to evaluate potential standardized interface solutions for multi-die semiconductor architectures. The initiative will investigate connectivity…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "Embedded.com",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "MIPI Alliance has established a new Die-to-Die Birds of a Feather (BoF) group to evaluate potential standardized interface solutions for multi-die semiconductor architectures.",
+     "The initiative will investigate connectivity requirements not currently addressed by existing standards organizations, with participation open to companies across the semiconductor, embedded systems, IP, mobile, and peripheral industries.",
+     "The group follows a member poll in which 58% of respondents supported exploring the development of a new MIPI solution for die-to-die connectivity.",
+     "The Die-to-Die BoF is part of MIPI's Emerging Technologies Initiative, which enables both MIPI members and non-member companies to explore emerging technologies and markets."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Embedded Staff"
+   },
+   "publishedAt": "2026-12-31T20:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
   {
    "id": "e383b51e9ebb",
    "title": "AI is coming up with math that even experts find strange",
@@ -1636,7 +1797,7 @@
     }
    ],
    "weight": 2,
-   "points": 553,
+   "points": 562,
    "score": 5.4
   },
   {
@@ -3808,7 +3969,7 @@
    "publishedAt": "2026-12-29T01:18:53.000Z",
    "also": [],
    "weight": 0,
-   "points": 1130,
+   "points": 1131,
    "score": 1.5
   },
   {
@@ -5591,85 +5752,6 @@
    "weight": 1,
    "points": 0,
    "score": 1
-  },
-  {
-   "id": "f35ba70534db",
-   "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
-   "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
-   "summary": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas. more…",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/CTC1.jpg?quality=82&strip=all&w=1500",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Sponsored Post"
-   },
-   "publishedAt": "2026-12-24T23:00:00.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "63631329e789",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "topic": "ai",
-   "companies": [
-    "OpenAI"
-   ],
-   "publisher": "TechCrunch",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
-    ],
-    "full": false,
-    "picture": null,
-    "author": "Amanda Silberling"
-   },
-   "publishedAt": "2026-12-24T22:32:42.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "f90cdee73599",
-   "title": "One of the US’s largest solar farms just added 2 million panels",
-   "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
-   "summary": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW). more…",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW)."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Mammoth-Solar_5-1.jpg?quality=82&strip=all&w=1600",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Michelle Lewis"
-   },
-   "publishedAt": "2026-12-24T22:31:06.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
   }
  ]
 }
