@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:59:20.364Z",
+ "generatedAt": "2027-01-02T06:41:47.511Z",
  "sources": [
   {
    "id": "openai",
@@ -47,7 +47,7 @@
    "homepage": "https://www.theverge.com/",
    "ok": true,
    "count": 10,
-   "newest": "2027-01-01T18:03:32.000Z"
+   "newest": "2027-01-01T21:08:31.000Z"
   },
   {
    "id": "ars",
@@ -71,7 +71,7 @@
    "homepage": "https://news.ycombinator.com/",
    "ok": true,
    "count": 20,
-   "newest": "2027-01-01T12:02:37.000Z"
+   "newest": "2027-01-01T16:38:30.000Z"
   },
   {
    "id": "hn-companies",
@@ -95,7 +95,7 @@
    "homepage": "https://www.nasa.gov/news/",
    "ok": true,
    "count": 10,
-   "newest": "2027-01-01T05:05:00.000Z"
+   "newest": "2027-01-02T05:05:00.000Z"
   },
   {
    "id": "spacenews",
@@ -119,7 +119,7 @@
    "homepage": "https://www.teslarati.com/",
    "ok": true,
    "count": 10,
-   "newest": "2026-12-31T20:21:17.000Z"
+   "newest": "2027-01-01T20:05:05.000Z"
   },
   {
    "id": "electrek",
@@ -191,7 +191,7 @@
    "homepage": "https://spectrum.ieee.org/",
    "ok": true,
    "count": 30,
-   "newest": "2026-12-31T19:00:02.000Z"
+   "newest": "2027-01-01T14:00:02.000Z"
   },
   {
    "id": "electronics-weekly",
@@ -239,7 +239,7 @@
    "homepage": "https://www.embedded.com/",
    "ok": true,
    "count": 10,
-   "newest": "2027-01-01T13:00:00.000Z"
+   "newest": "2027-01-01T20:00:00.000Z"
   },
   {
    "id": "cnx-software",
@@ -247,10 +247,70 @@
    "homepage": "https://www.cnx-software.com/",
    "ok": true,
    "count": 32,
-   "newest": "2026-12-31T09:48:54.000Z"
+   "newest": "2027-01-02T04:55:39.000Z"
   }
  ],
  "stories": [
+  {
+   "id": "475814bbc760",
+   "title": "NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core",
+   "url": "https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/",
+   "summary": "NUCODE NU-54V DK is a Nordic Semiconductor nRF54L15 board based on the company’s NU-54V wireless module offering Bluetooth LE (BLE) 6.0, NFC, Thread, Zigbee, and Matter connectivity. The Arduino-programmable board…",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "CNX Software",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "NUCODE NU-54V DK is a Nordic Semiconductor nRF54L15 board based on the company’s NU-54V wireless module offering Bluetooth LE (BLE) 6.0, NFC, Thread, Zigbee, and Matter connectivity.",
+     "The Arduino-programmable board features two 30-pin GPIO headers, a Qwiic I2C connector, a Cortex Debug connector, SWD through holes, a USB-C port for power and programming, and a few buttons and LEDs."
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.cnx-software.com/wp-content/uploads/2027/01/NUCODE-NU-54V-DK-board-720x622.jpg",
+     "alt": "NUCODE NU-54V DK board",
+     "caption": ""
+    },
+    "author": "Jean-Luc Aufranc (CNXSoft)"
+   },
+   "publishedAt": "2027-01-02T04:55:39.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "6bf5f9e0f090",
+   "title": "Tesla seat patent reveals a quieter way to build cars faster",
+   "url": "https://www.teslarati.com/tesla-seat-patent-wiring-assembly/",
+   "summary": "Tesla seat patent shows wiring built into the frame to save manufacturing time and cost",
+   "topic": "ev",
+   "companies": [
+    "Tesla"
+   ],
+   "publisher": "Teslarati",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Tesla has published a patent application for a vehicle seat that carries its electrical wiring inside the frame, a design the filing says can save manufacturing time and cost.",
+     "The Tesla seat patent, application US 2026/0420073 A1, titled “Vehicle Seat with Integrated Electrical Distribution,” was published on December 31, 2026.",
+     "The application describes a continuous frame joining the seat portion and backrest, with a conductive layer embedded between structural layers to deliver power or electrical signals to components on the frame.",
+     "The filing says typical seat assemblies “can be relatively time consuming to build and assemble,” and that reducing the wiring bundles or harnesses that power sensors, actuators or heaters can “save space, time, and cost.”"
+    ],
+    "full": true,
+    "picture": {
+     "url": "https://www.teslarati.com/wp-content/uploads/2027/01/tesla-seat-patent-integrated-electrical-distribution-conductors.jpg",
+     "alt": "Tesla patent drawing of a vehicle seat frame with two embedded conductors running from the seat base up the backrest",
+     "caption": "Figure 7 of Tesla’s patent application shows two conductors embedded in the seat frame, running from the base up the backrest. (Credit: USPTO/Tesla filing)"
+    },
+    "author": "Gene"
+   },
+   "publishedAt": "2027-01-01T20:05:05.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
   {
    "id": "0766e752331b",
    "title": "How to regain control of your feed if you’re sticking with social media",
@@ -2269,7 +2329,7 @@
     }
    ],
    "weight": 2,
-   "points": 569,
+   "points": 571,
    "score": 5.4
   },
   {
@@ -4441,7 +4501,7 @@
    "publishedAt": "2026-12-29T01:18:53.000Z",
    "also": [],
    "weight": 0,
-   "points": 1131,
+   "points": 1132,
    "score": 1.5
   },
   {
@@ -6089,57 +6149,6 @@
     "author": "Michelle Lewis"
    },
    "publishedAt": "2026-12-26T15:00:00.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "931524397be5",
-   "title": "VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread",
-   "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
-   "summary": "After introducing one of the first ESP32-S31-based display development boards, VIEWE has now launched the DeskNob, a battery-powered programmable rotary knob also based on the Espressif ESP32-S31. It features a 2.1-inch…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "CNX Software",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "After introducing one of the first ESP32-S31-based display development boards, VIEWE has now launched the DeskNob, a battery-powered programmable rotary knob also based on the Espressif ESP32-S31.",
-     "The device also features 16MB of PSRAM, 16MB of flash, a microSD card slot, a built-in microphone and speaker, twelve addressable RGB LEDs, a 750 mAh rechargeable battery, and a USB Type-C port for power and programming."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://www.cnx-software.com/wp-content/uploads/2026/12/DeskNob-sample-interfaces-for-music-playback-temperature-control-timers-and-weather-monitoring-720x480.jpg",
-     "alt": "DeskNob sample interfaces for music playback, temperature control, timers, and weather monitoring",
-     "caption": ""
-    },
-    "author": "Debashis Das"
-   },
-   "publishedAt": "2026-12-26T04:00:46.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "cc01c77e04ba",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "topic": "ai",
-   "companies": [],
-   "publisher": "TechCrunch",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-    ],
-    "full": false,
-    "picture": null,
-    "author": "Rebecca Bellan"
-   },
-   "publishedAt": "2026-12-25T23:25:29.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
