@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:41:47.511Z",
+ "generatedAt": "2027-01-02T18:32:42.447Z",
  "sources": [
   {
    "id": "openai",
@@ -39,7 +39,7 @@
    "homepage": "https://techcrunch.com/category/artificial-intelligence/",
    "ok": true,
    "count": 20,
-   "newest": "2027-01-01T18:00:00.000Z"
+   "newest": "2027-01-02T18:12:30.000Z"
   },
   {
    "id": "verge",
@@ -119,7 +119,7 @@
    "homepage": "https://www.teslarati.com/",
    "ok": true,
    "count": 10,
-   "newest": "2027-01-01T20:05:05.000Z"
+   "newest": "2027-01-02T16:25:18.000Z"
   },
   {
    "id": "electrek",
@@ -127,7 +127,7 @@
    "homepage": "https://electrek.co/",
    "ok": true,
    "count": 150,
-   "newest": "2027-01-01T00:08:33.000Z"
+   "newest": "2027-01-02T15:13:42.000Z"
   },
   {
    "id": "sciencedaily-brain",
@@ -143,7 +143,7 @@
    "homepage": "https://www.pv-magazine.com/",
    "ok": true,
    "count": 10,
-   "newest": "2027-01-01T15:00:00.000Z"
+   "newest": "2027-01-02T15:00:00.000Z"
   },
   {
    "id": "energy-storage",
@@ -191,7 +191,7 @@
    "homepage": "https://spectrum.ieee.org/",
    "ok": true,
    "count": 30,
-   "newest": "2027-01-01T14:00:02.000Z"
+   "newest": "2027-01-02T13:00:02.000Z"
   },
   {
    "id": "electronics-weekly",
@@ -199,7 +199,7 @@
    "homepage": "https://www.electronicsweekly.com/",
    "ok": true,
    "count": 10,
-   "newest": "2027-01-01T06:05:57.000Z"
+   "newest": "2026-12-31T14:11:36.000Z"
   },
   {
    "id": "semiengineering",
@@ -215,7 +215,7 @@
    "homepage": "https://www.allaboutcircuits.com/",
    "ok": true,
    "count": 20,
-   "newest": "2027-01-01T08:00:00.000Z"
+   "newest": "2027-01-02T08:00:00.000Z"
   },
   {
    "id": "edn",
@@ -251,6 +251,201 @@
   }
  ],
  "stories": [
+  {
+   "id": "fcd511be57f8",
+   "title": "A bad week for Anthropic and privacy",
+   "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+   "summary": "Oops.",
+   "topic": "ai",
+   "companies": [
+    "Anthropic"
+   ],
+   "publisher": "TechCrunch",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Oops."
+    ],
+    "full": false,
+    "picture": null,
+    "author": "Anthony Ha"
+   },
+   "publishedAt": "2027-01-02T18:12:30.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "9e612b736f71",
+   "title": "Tesla (TSLA) Q4 2026 deliveries hit record 511,037, beating estimates",
+   "url": "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record/",
+   "summary": "Tesla (TSLA) delivered 511,037 vehicles in the fourth quarter of 2026, up 22% from a year ago. It’s the company’s first quarter above 500,000. That brings the full year to 1,835,718 deliveries, a new annual record after…",
+   "topic": "ev",
+   "companies": [
+    "Tesla"
+   ],
+   "publisher": "Electrek",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Tesla (TSLA) delivered 511,037 vehicles in the fourth quarter of 2026, up 22% from a year ago.",
+     "It’s the company’s first quarter above 500,000.",
+     "That brings the full year to 1,835,718 deliveries, a new annual record after two straight years of decline."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&strip=all&w=1600",
+     "alt": "",
+     "caption": ""
+    },
+    "author": "Fred Lambert"
+   },
+   "publishedAt": "2027-01-02T15:13:42.000Z",
+   "also": [
+    {
+     "name": "Teslarati",
+     "url": "https://www.teslarati.com/tesla-q4-deliveries-record-annual-high/"
+    }
+   ],
+   "weight": 2,
+   "points": 0,
+   "score": 4
+  },
+  {
+   "id": "5c2d3349fc69",
+   "title": "Solar Yearbook 2026: Germany’s solar growth stabilizes as battery storage gains momentum",
+   "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-germanys-solar-growth-stabilizes-as-battery-storage-gains-momentum/",
+   "summary": "Germany’s solar market continued to grow at a modest pace in 2026, with installations forecast to reach 18.5 GW and photovoltaic electricity generation exceeding 100 TWh for the first time. Utility-scale projects…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Germany’s solar market continued to expand in 2026, but the pace of growth stabilized after several years of rapid deployment.",
+     "Germany’s three major ground-mounted photovoltaic tenders in February, May and August awarded approximately 6.76 GW of capacity, with average tariffs close to €0.05/kWh.",
+     "Germany awarded almost 1 GW of solar-plus-storage capacity across two innovation tenders, while new market rules improved opportunities for batteries to combine renewable generation with electricity purchased from the grid.",
+     "Germany therefore ended 2026 with a mature and still-expanding solar market, increasingly focused on storage integration, project profitability and grid flexibility rather than rapid growth in installation volumes alone."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Emiliano Bellini"
+   },
+   "publishedAt": "2027-01-02T15:00:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "de8d64caabc6",
+   "title": "Solar Yearbook 2026: Australia’s solar investment hits record highs",
+   "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates/",
+   "summary": "Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Australia’s solar market continued to expand in 2026, supported by record investment decisions for utility-scale projects, strong rooftop photovoltaic installations and rapid growth in battery energy storage.",
+     "By October, large-scale solar projects totaling 3.5 GW had reached final investment decision during the year, surpassing the previous annual record by approximately 30%.",
+     "In May, the government selected 19 renewable energy projects totaling 7.8 GW of generation capacity and 7.9 GWh of storage under one tender round.",
+     "According to the Australian Energy Market Operator (AEMO), a record 9.1 GW of new generation and storage capacity reached full output in the 2025–26 financial year, more than double the previous year’s total."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Emiliano Bellini"
+   },
+   "publishedAt": "2027-01-02T10:30:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "25448f52038c",
+   "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
+   "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum/",
+   "summary": "Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment. Meanwhile, energy storage gained momentum, with the country’s first…",
+   "topic": "energy",
+   "companies": [],
+   "publisher": "pv magazine",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "Brazil’s solar market faced mounting challenges in 2026 as widespread generation curtailment, grid constraints and high financing costs weighed on utility-scale investment.",
+     "Brazil added approximately 4.4 GW of solar capacity in the first quarter of 2026, including 2.3 GW of utility-scale installations, but demand for new large-scale projects weakened considerably.",
+     "Brazil approved its first co-located solar and battery project in April, while new regulations and capacity reserve auctions established a framework for larger storage investments.",
+     "While solar development remains constrained by curtailment, financing conditions and regulatory uncertainty, storage is attracting investment as a means of improving grid reliability and renewable energy integration."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Emiliano Bellini"
+   },
+   "publishedAt": "2027-01-02T09:00:00.000Z",
+   "also": [],
+   "weight": 2,
+   "points": 0,
+   "score": 2
+  },
+  {
+   "id": "bc167ae44613",
+   "title": "Understanding the Transmission Bandwidth of Pulse-Code Modulated Signals",
+   "url": "https://www.allaboutcircuits.com/technical-articles/understanding-the-transmission-bandwidth-of-pulse-code-modulated-signals/",
+   "summary": "The shape of the pulse representing each bit determines the bandwidth a PCM signal occupies. See how replacing rectangular pulses with sinc pulses cuts that bandwidth in half.",
+   "topic": "chips",
+   "companies": [],
+   "publisher": "All About Circuits",
+   "kind": "trade",
+   "brief": {
+    "points": [
+     "The shape of the pulse representing each bit determines the bandwidth a PCM signal occupies.",
+     "See how replacing rectangular pulses with sinc pulses cuts that bandwidth in half."
+    ],
+    "full": false,
+    "picture": {
+     "url": "https://www.allaboutcircuits.com/uploads/thumbnails/Arar_423_800x450.jpeg",
+     "alt": "",
+     "caption": ""
+    },
+    "author": ""
+   },
+   "publishedAt": "2027-01-02T08:00:00.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
+  {
+   "id": "5e5c27098b37",
+   "title": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+   "url": "https://www.teslarati.com/tesla-fsd-v15-2-1-heavy-rain/",
+   "summary": "Tesla FSD v15.2.1 is drawing strong owner reviews in heavy rain as its rollout widens.",
+   "topic": "ev",
+   "companies": [
+    "Tesla"
+   ],
+   "publisher": "Teslarati",
+   "kind": "news",
+   "brief": {
+    "points": [
+     "Tesla FSD v15.2.1 is drawing strong reviews from owners driving in severe weather as the update continues reaching more cars.",
+     "Zack, who posts on X as @BLKMDL3, wrote Friday night that v15.2.1 drove him through heavy rain, downpours and thunderstorms, and said FSD can see better than people can in severe weather.",
+     "In thick mountain fog, he said, FSD kept driving and knew not to use the high beams.",
+     "Teslarati previously reported that Tesla Director of Engineering for FSD and Robotaxi Phil Duan said he had finalized the FSD v15.2.1 model with further improvements to speed, especially on the Model Y L, and parking."
+    ],
+    "full": true,
+    "picture": null,
+    "author": "Gene"
+   },
+   "publishedAt": "2027-01-02T07:41:54.000Z",
+   "also": [],
+   "weight": 1,
+   "points": 0,
+   "score": 1
+  },
   {
    "id": "475814bbc760",
    "title": "NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core",
@@ -2329,7 +2524,7 @@
     }
    ],
    "weight": 2,
-   "points": 571,
+   "points": 574,
    "score": 5.4
   },
   {
@@ -6018,137 +6213,6 @@
     "author": "Anthony Ha"
    },
    "publishedAt": "2026-12-26T21:30:32.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "58df1afe6e3b",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "topic": "ai",
-   "companies": [],
-   "publisher": "TechCrunch",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-    ],
-    "full": false,
-    "picture": null,
-    "author": "Anthony Ha"
-   },
-   "publishedAt": "2026-12-26T18:25:12.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "a046c85159da",
-   "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
-   "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
-   "summary": "Tesla FSD turns Grok into a professional chauffeur while adding garage parking orientation for owners.",
-   "topic": "ev",
-   "companies": [
-    "Tesla",
-    "xAI"
-   ],
-   "publisher": "Teslarati",
-   "kind": "news",
-   "publishedAt": "2026-12-26T16:56:27.000Z",
-   "also": [],
-   "weight": 1,
-   "points": 0,
-   "score": 1
-  },
-  {
-   "id": "1589b8506886",
-   "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
-   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-   "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation…",
-   "topic": "space",
-   "companies": [
-    "SpaceX",
-    "Starlink"
-   ],
-   "publisher": "Spaceflight Now",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Update Dec. 26, 7:57 p.m. EST (0057 UTC): SpaceX confirms deployment of the satellites.",
-     "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday afternoon, adding another 27 satellites to the company’s Starlink constellation.",
-     "Liftoff of the Falcon 9 rocket from Space Launch Complex 4 East happened at 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
-     "Since that launch, SpaceX has placed 50 Version 3 Starlink satellites into orbit aboard its Starship vehicle."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
-     "alt": "",
-     "caption": "A SpaceX Falcon 9 rocket soars away from Vandenberg Space Force Base during the Starlink 15-21 mission on Dec. 26, 2026. Image: SpaceX"
-    },
-    "author": "Steven Young"
-   },
-   "publishedAt": "2026-12-26T16:07:23.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "5fd4f95d2347",
-   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-   "url": "https://spectrum.ieee.org/analog-ai-chips",
-   "summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t…",
-   "topic": "chips",
-   "companies": [],
-   "publisher": "IEEE Spectrum",
-   "kind": "trade",
-   "brief": {
-    "points": [
-     "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models.",
-     "Traditional GPUs lose energy and time moving data between memory and processors.",
-     "If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time.",
-     "For these reasons, engineers at Syntiant, in Irvine, Calif., who had initially hoped to carry out analog computing within flash memory, shifted to a purely digital design in 2019."
-    ],
-    "full": true,
-    "picture": {
-     "url": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Rahul Rao"
-   },
-   "publishedAt": "2026-12-26T15:00:02.000Z",
-   "also": [],
-   "weight": 2,
-   "points": 0,
-   "score": 2
-  },
-  {
-   "id": "3e486478a1f8",
-   "title": "The world’s largest offshore wind farm just generated its first power",
-   "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-   "summary": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
-   "topic": "energy",
-   "companies": [],
-   "publisher": "Electrek",
-   "kind": "news",
-   "brief": {
-    "points": [
-     "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid."
-    ],
-    "full": false,
-    "picture": {
-     "url": "https://electrek.co/wp-content/uploads/sites/3/2026/12/First-turbines-on-Hornsea-3-Credit-rsted.jpg?quality=82&strip=all&w=1440",
-     "alt": "",
-     "caption": ""
-    },
-    "author": "Michelle Lewis"
-   },
-   "publishedAt": "2026-12-26T15:00:00.000Z",
    "also": [],
    "weight": 2,
    "points": 0,
